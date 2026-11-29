@@ -1,54 +1,80 @@
+ 
+
+[Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light)
+
+[e^(iθ) in Space [C.8]](https://seoulinside.substack.com/p/ei-in-space)
+
+[The Question Without a Subject - What I learned while translating a Korean song title into English](https://seoulinside.substack.com/p/the-question-without-a-subject-what)
+
+[Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step)
+
+[Korea Pulse | Memes & Issues from Korean Online Communities (Update 2026.11.28)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from)
+
+[The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings)
+
+[Brief [2026.11.23]: A 3.9% Growth Forecast and a KOSPI Below 5,000: Which One Will the BoK Listen To?](https://seoulinside.substack.com/p/brief-20261123-a-39-growth-forecast)
+
+[Did Interest Rates Move Seoul Home Prices? 22 Years Through Sales, Jeonse, and Loan Rates (Nov 2003 – Oct 2026) [I.9]](https://seoulinside.substack.com/p/did-interest-rates-move-seoul-home)
+
+[A Mathematical Stroll Starting from (x+y)² | From Pascal’s Triangle to the Normal Distribution and Entropy [B.1]](https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from)
+
+[Jeonse and Interest Rates: How Did Seoul Apartment Jeonse Prices Move Relative to the Policy Rate and Loan Rates, and With What Lag? (2003.11–2026.10) [I.8]](https://seoulinside.substack.com/p/jeonse-and-interest-rates-how-did)
+
+[Brief [2026.11.18]: Melon Chart: Upset or Just Fun?](https://seoulinside.substack.com/p/melon-chart-upset-or-just-fun)
+
+[Esteemed fellow Substack writers](https://seoulinside.substack.com/p/esteemed-fellow-substack-writers)
+
 [Brief [2026.11.16]: Recent Issues in Korea | Top Scorer on the Tax Accountant Exam Admits Using a Miniature Camera and Generative AI. Two Proctors, Seated Right in Front of Him, Never Caught It](https://seoulinside.substack.com/p/brief-20261116-recent-issues-in-korea)
 
-[A 3D Random Walk Under Gravity: What Happens When You Give the Drunken Sailor Gravity (Part 4)](https://seoulinside.substack.com/p/a-3d-random-walk-under-gravity-what)
+[A 3D Random Walk Under Gravity: What Happens When You Give the Drunken Sailor Gravity [R.4]](https://seoulinside.substack.com/p/a-3d-random-walk-under-gravity-what)
 
-[The Drunken Sailor Walks in 3D | Random Walks (Part 3)](https://seoulinside.substack.com/p/the-drunken-sailor-walks-in-3d)
+[The Drunken Sailor Walks in 3D | Random Walks [R.3]](https://seoulinside.substack.com/p/the-drunken-sailor-walks-in-3d)
 
-[22 Years of Seoul Jeonse: M2, the Gangnam 3 Districts, Speed by Administration, and Weekly Turning Points](https://seoulinside.substack.com/p/22-years-of-seoul-jeonse-m2-the-gangnam)
+[22 Years of Seoul Jeonse: M2, the Gangnam 3 Districts, Speed by Administration, and Weekly Turning Points [I.7]](https://seoulinside.substack.com/p/22-years-of-seoul-jeonse-m2-the-gangnam)
 
-[Linear Algebra and Its Applications: The Mathematics of Splitting Vectors and Transforming Space [V.2]](https://seoulinside.substack.com/p/linear-algebra-and-its-applications)
+[Linear Algebra and Its Applications: The Mathematics of Splitting Vectors and Transforming Space [C.7]](https://seoulinside.substack.com/p/linear-algebra-and-its-applications)
 
-[Sigma and Integral: What a Sum of Vectors Tells You Is “Displacement” [V.1]](https://seoulinside.substack.com/p/sigma-and-integral-what-a-sum-of)
+[Sigma and Integral: What a Sum of Vectors Tells You Is “Displacement” [C.6]](https://seoulinside.substack.com/p/sigma-and-integral-what-a-sum-of)
 
 [How to Get Your Substack Listed on Google Search](https://seoulinside.substack.com/p/how-to-get-your-substack-listed-on)
 
-[Live : Kpop BG | J.S. Von (Update 2026.11.14) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111)
+[K-pop Boy Groups (BG) | Chart Watch, New Releases & Idol News (Update 2026.11.29)](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111)
 
-[Live : Kpop GG | J.S. Von (2026.11.14) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart)
+[K-pop Girl Groups (GG) | Chart Watch, New Releases & Idol News (2026.11.25)](https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart)
 
-[Why Does Inflation Happen? [Part 3]](https://seoulinside.substack.com/p/why-does-inflation-happen)
+[Why Does Inflation Happen? [i.4]](https://seoulinside.substack.com/p/why-does-inflation-happen)
 
-[What Does It Feel Like to Add Complex Functions (e^it)? [Part 1-a]](https://seoulinside.substack.com/p/what-does-it-feel-like-to-add-complex)
+[What Does It Feel Like to Add Complex Functions (e^it)? [C.5]](https://seoulinside.substack.com/p/what-does-it-feel-like-to-add-complex)
 
-[Complex Functions, Made Easy to Follow [Part 0-3] — Trigonometry with Just e^(ix)](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-73d)
+[Complex Functions, Made Easy to Follow [C.4] — Trigonometry with Just e^(ix)](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-73d)
 
-[Complex Functions, Made Easy to Follow [Part 0-2]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-d5d)
+[Complex Functions, Made Easy to Follow [C.3]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-d5d)
 
-[Seoul Housing Prices and M2 Money Supply by Administration (2003–2026)](https://seoulinside.substack.com/p/seoul-housing-prices-and-m2-money)
+[Seoul Housing Prices and M2 Money Supply by Administration (2003–2026) [I.6]](https://seoulinside.substack.com/p/seoul-housing-prices-and-m2-money)
 
-[Complex Functions, Made Easy to Follow [Part 0-1]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-21d)
+[Complex Functions, Made Easy to Follow [C.2]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-21d)
 
-[The M2 Archive [Part 2.5]](https://seoulinside.substack.com/p/the-m2-archive-part-25)
+[The M2 Archive [i.3]](https://seoulinside.substack.com/p/the-m2-archive-part-25)
 
-[The Deflation Archive [Part 2]](https://seoulinside.substack.com/p/the-deflation-archive-part-2)
+[The Deflation Archive [i.2]](https://seoulinside.substack.com/p/the-deflation-archive-part-2)
 
 [A Photo for Your Poem: Free to Use, No Credit Needed](https://seoulinside.substack.com/p/a-photo-for-your-poem-free-to-use)
 
-[The Hyperinflation Archive [Part 1]](https://seoulinside.substack.com/p/the-hyperinflation-archive-part-1)
+[The Hyperinflation Archive [i.1]](https://seoulinside.substack.com/p/the-hyperinflation-archive-part-1)
 
-[The quadratic function, and one very similar-looking formula [Part 0.5, Side B]](https://seoulinside.substack.com/p/the-quadratic-function-and-one-very)
+[The quadratic function, and one very similar-looking formula - Logistic Map [S.11]](https://seoulinside.substack.com/p/the-quadratic-function-and-one-very)
 
-[Same x² + c, Completely Different Creature: What Happens When You Keep Feeding a Quadratic Its Own Output](https://seoulinside.substack.com/p/same-x-c-completely-different-creature)
+[Same x² + c, Completely Different Creature: What Happens When You Keep Feeding a Quadratic Its Own Output - Mandelbrot set [S.10]](https://seoulinside.substack.com/p/same-x-c-completely-different-creature)
 
-[Quadratic Functions, Revisited — Much Easier Than You Remember](https://seoulinside.substack.com/p/quadratic-functions-revisited-much)
+[Quadratic Functions, Revisited — Much Easier Than You Remember [S.2]](https://seoulinside.substack.com/p/quadratic-functions-revisited-much)
 
 [Why Do We Learn Matrices in Textbooks?](https://seoulinside.substack.com/p/why-do-we-learn-matrices-in-textbooks)
 
-[Is Urban Growth Entropy or a Random Walk?](https://seoulinside.substack.com/p/is-urban-growth-entropy-or-a-random)
+[Is Urban Growth Entropy or a Random Walk? [R.6]](https://seoulinside.substack.com/p/is-urban-growth-entropy-or-a-random)
 
-[The 2 Percent Target in the Face of Supply Shocks: How Flexible Is Inflation Targeting?](https://seoulinside.substack.com/p/the-2-percent-target-in-the-face)
+[The 2 Percent Target in the Face of Supply Shocks: How Flexible Is Inflation Targeting?[i.5]](https://seoulinside.substack.com/p/the-2-percent-target-in-the-face)
 
-[Complex Functions, Made Easy to Follow [Part 0]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow)
+[Complex Functions, Made Easy to Follow [C.1]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow)
 
 [On Magnetism: Charge, Field, Monopoles, and the Magnets Inside Atoms](https://seoulinside.substack.com/p/on-magnetism-charge-field-monopoles)
 
@@ -88,23 +114,23 @@
 
 [Maxwell's Equations: Differential and Integral Forms](https://seoulinside.substack.com/p/maxwells-equations-differential-and)
 
-[Symmetry and Ratios in Cubic Functions — Why Does This Happen?](https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions)
+[Symmetry and Ratios in Cubic Functions — Why Does This Happen? [S.3]](https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions)
 
 [The Three-Body (and N-Body) Problem: Concepts and Formulas](https://seoulinside.substack.com/p/the-three-body-and-n-body-problem)
 
-[Chaos Theory: Concepts and Formulas](https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas)
+[Chaos Theory: Concepts and Formulas [S.12]](https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas)
 
-[Entropy Across Physics and Information: A Structured Guide](https://seoulinside.substack.com/p/entropy-across-physics-and-information)
+[Entropy Across Physics and Information: A Structured Guide [R.5]](https://seoulinside.substack.com/p/entropy-across-physics-and-information)
 
-[Ways to Compute the Natural Constant e — and a Few Coincidences](https://seoulinside.substack.com/p/ways-to-compute-the-natural-constant)
+[Ways to Compute the Natural Constant e — and a Few Coincidences [S.9]](https://seoulinside.substack.com/p/ways-to-compute-the-natural-constant)
 
-[The Geometric Series: From Savings Accounts to Option Pricing](https://seoulinside.substack.com/p/the-geometric-series-from-savings)
+[The Geometric Series: From Savings Accounts to Option Pricing [S.4]](https://seoulinside.substack.com/p/the-geometric-series-from-savings)
 
-[The Arithmetic Mean–Geometric Mean (AM-GM) Inequality](https://seoulinside.substack.com/p/the-arithmetic-meangeometric-mean)
+[The Arithmetic Mean–Geometric Mean (AM-GM) Inequality [S.6]](https://seoulinside.substack.com/p/the-arithmetic-meangeometric-mean)
 
-[How Do You Compute Irrational Numbers? — How Is √2 Calculated?](https://seoulinside.substack.com/p/how-do-you-compute-irrational-numbers)
+[How Do You Compute Irrational Numbers? — How Is √2 Calculated? [S.7]](https://seoulinside.substack.com/p/how-do-you-compute-irrational-numbers)
 
-[Formulas for Calculating π and an Interactive Page](https://seoulinside.substack.com/p/formulas-for-calculating-and-an-interactive)
+[Formulas for Calculating π and an Interactive Page [S.8]](https://seoulinside.substack.com/p/formulas-for-calculating-and-an-interactive)
 
 [Yi Sun-sin (1545–1598) | War Diary in Four Lines](https://seoulinside.substack.com/p/not-a-sacred-hero-but-a-human-being)
 
@@ -122,9 +148,9 @@
 
 [Made some light tweaks so it works great right out of the box on mobile, and it now starts in simple mode by default. You can also tap 💻 anytime to bring up the full control panel. | LHCkerr.html](https://seoulinside.substack.com/p/made-some-light-tweaks-so-it-works)
 
-[From Coins to Compasses: The 2D Random Walk — Why the Drunkard Stays Near the Pub, According to Rayleigh (Part 2)](https://seoulinside.substack.com/p/from-coins-to-compasses-the-2d-random)
+[From Coins to Compasses: The 2D Random Walk — Why the Drunkard Stays Near the Pub, According to Rayleigh [R.2]](https://seoulinside.substack.com/p/from-coins-to-compasses-the-2d-random)
 
-[Coin Flips and Random Walks: The Basics (Part 1)](https://seoulinside.substack.com/p/coin-flips-and-random-walks-the-basics)
+[Coin Flips and Random Walks: The Basics [R.1]](https://seoulinside.substack.com/p/coin-flips-and-random-walks-the-basics)
 
 [Quantum Mechanical Modeling of the Hydrogen Atom: Formulas, Corrections, and Simulation](https://seoulinside.substack.com/p/quantum-mechanical-modeling-of-the)
 
@@ -673,194 +699,4 @@
 [Industry : Samsung vs. SK Hynix | The Chip War Nobody Saw Coming: How a Once-Bankrupt Underdog Quietly Dethroned the World’s Largest Memory Maker [Part 1]](https://seoulinside.substack.com/p/the-chip-war-nobody-saw-coming-how)
 
 [Jeonse 전세 (jeon-se): The Korean Housing System That Makes No Sense — Until It Does](https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing)
-
-
-----
-Passive Layer — Essential Citations (Central Hub) | https://seoulinside.substack.com/p/passive-layer-essential-citations
-
-
-High-Energy Particle Generation and Dynamic Gravity Systems Near Black Hives | https://seoulinside.substack.com/p/high-energy-particle-generation-and
-
-
-A Unified Technical Framework — Simulation Evidence and Theoretical Foundations | https://seoulinside.substack.com/p/a-unified-technical-framework-simulation
-
-
-Black Hole Displacement and the Default State of Spiral Galaxies | https://seoulinside.substack.com/p/black-hole-displacement-and-the-default
-
-
-Vacuum Fluctuations, Delayed Gravity, and the Statistical Mass of the Universe | https://seoulinside.substack.com/p/vacuum-fluctuations-delayed-gravity
-
-
-Pair Annihilation as a Special Case | https://seoulinside.substack.com/p/pair-annihilation-as-a-special-case
-
-
-Long-Term Survival of Antimatter and the Matter-Antimatter Asymmetry | https://seoulinside.substack.com/p/long-term-survival-of-antimatter
-
-
-The Connected Framework: How the Suppression of Pair Annihilation Links the Big Bang, the CMB, and Black Hole Mass Variability | https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
-
-
-The Black Hole Mass Variability — Complete Research Archive | https://seoulinside.substack.com/p/the-black-hole-mass-variability-complete
-
-----
-# Passive Layer — Physics Series
-
-&gt; B. Sun | Seoul Inside  
-&gt; A browser-based particle collider simulation that led to a new framework for delayed gravity, black hole mass variability, and the matter-antimatter asymmetry.
-
----
-
-## Part 0: Building the Collider
-
-| # | Title | URL |
-|---|-------|-----|
-| 0-1 | A Relativistic Particle Collider, Built in Pure JavaScript | [Read](https://seoulinside.substack.com/p/i-built-an-lhc-in-the-browser-making) |
-| 0-2 | Yang-Mills Collider v3.0 — A Technical Inventory | [Read](https://seoulinside.substack.com/p/yang-mills-collider-v30-a-technical) |
-| 0-3 | LHC Simulation: Physics Formulas and Explanations | [Read](https://seoulinside.substack.com/p/lhc-simulation-physics-formulas-and) |
-| 0-4 | Black Hole Physics in Yang-Mills Collider v3.2 | [Read](https://seoulinside.substack.com/p/black-hole-physics-in-yang-mills) |
-| 0-5 | I Added a Black Hole to the LHC — and Something Unexpected Happened | [Read](https://seoulinside.substack.com/p/i-added-a-black-hole-to-the-lhc-and) |
-| 0-6 | Delayed Gravitational Interaction as a Mechanism for Spiral Arm Formation | [Read](https://seoulinside.substack.com/p/delayed-gravitational-interaction) |
-
----
-
-## Part 1: Core Framework
-
-| # | Title | URL |
-|---|-------|-----|
-| 1-1 | Black Hole Displacement and the Default State of Spiral Galaxies | [Read](https://seoulinside.substack.com/p/black-hole-displacement-and-the-default) |
-| 1-2 | A Unified Technical Framework — Simulation Evidence and Theoretical Foundations | [Read](https://seoulinside.substack.com/p/a-unified-technical-framework-simulation) |
-| 1-3 | Vacuum Fluctuations, Delayed Gravity, and the Statistical Mass of the Universe | [Read](https://seoulinside.substack.com/p/vacuum-fluctuations-delayed-gravity) |
-| 1-4 | High-Energy Particle Generation and Dynamic Gravity Systems Near Black Holes | [Read](https://seoulinside.substack.com/p/high-energy-particle-generation-and) |
-
----
-
-## Central Documents
-
-| ID | Title | URL |
-|----|-------|-----|
-| a | Passive Layer — Essential Citations | [Read](https://seoulinside.substack.com/p/passive-layer-essential-citations) |
-| b | The Passive Layer — Core Document | [Read](https://seoulinside.substack.com/p/the-passive-layer-core-document) |
-| c | Physics Series Full (Index) | [Read](https://seoulinside.substack.com/p/physics-series-full) |
-| d | The Passive Layer (Missing Term) | [Read](https://seoulinside.substack.com/p/the-passive-layer) |
-| e | The Passive Layer and the Reversal of the Burden of Proof | [Read](https://seoulinside.substack.com/p/the-passive-layer-and-the-reversal) |
-
----
-
-## Part 2: Cosmological Implications
-
-| # | Title | URL |
-|---|-------|-----|
-| 2-1 | Long-Term Survival of Antimatter and the Matter-Antimatter Asymmetry | [Read](https://seoulinside.substack.com/p/long-term-survival-of-antimatter) |
-| 2-2 | Dark Energy Reinterpreted — Cosmic Expansion as the Relaxation of Curvature | [Read](https://seoulinside.substack.com/p/dark-energy-reinterpreted-cosmic) |
-| 2-3 | The Black Hole Mass Variability — Complete Research Archive | [Read](https://seoulinside.substack.com/p/the-black-hole-mass-variability-complete) |
-| 2-4 | A Numerical Confirmation of General Relativity | [Read](https://seoulinside.substack.com/p/a-numerical-confirmation-of-general) |
-| 2-5 | Pair Annihilation as a Special Case | [Read](https://seoulinside.substack.com/p/pair-annihilation-as-a-special-case) |
-| 2-6 | The Connected Framework: How the Suppression of Pair Annihilation Links the Big Bang, the CMB, and Black Hole Mass Variability | [Read](https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression) |
-
----
-
-## Reading Order
-
-
-----
-
-
-
-[01] A Relativistic Particle Collider, Built in Pure JavaScript
-https://seoulinside.substack.com/p/i-built-an-lhc-in-the-browser-making
-
-[02] Yang-Mills Collider v3.0 — A technical inventory
-https://seoulinside.substack.com/p/yang-mills-collider-v30-a-technical
-
-[03] LHC Simulation: Physics Formulas and Explanations
-https://seoulinside.substack.com/p/lhc-simulation-physics-formulas-and
-
-[04] Black Hole Physics in Yang-Mills Collider v3.2
-https://seoulinside.substack.com/p/black-hole-physics-in-yang-mills
-
-[05] I Added a Black Hole to the LHC — and Something Unexpected Happened
-https://seoulinside.substack.com/p/i-added-a-black-hole-to-the-lhc-and
-
-[06] Delayed Gravitational Interaction as a Mechanism for Spiral Arm Formation
-https://seoulinside.substack.com/p/delayed-gravitational-interaction
-
-[07] Black Hole Displacement and the Default State of Spiral Galaxies
-https://seoulinside.substack.com/p/black-hole-displacement-and-the-default
-
-[08] A Unified Technical Framework — Simulation Evidence and Theoretical Foundations
-https://seoulinside.substack.com/p/a-unified-technical-framework-simulation
-
-[09] Vacuum Fluctuations, Delayed Gravity, and the Statistical Mass of the Universe
-https://seoulinside.substack.com/p/vacuum-fluctuations-delayed-gravity
-
-[10] High-Energy Particle Generation and Dynamic Gravity Systems Near Black Holes
-https://seoulinside.substack.com/p/high-energy-particle-generation-and
-
-[11] Passive Layer — Essential Citations
-https://seoulinside.substack.com/p/passive-layer-essential-citations
-
-[12] The Passive Layer — Core Document
-https://seoulinside.substack.com/p/the-passive-layer-core-document
-
-[13] Physics Series Full (Index)
-https://seoulinside.substack.com/p/physics-series-full
-
-[14] The Passive Layer (missing term)
-https://seoulinside.substack.com/p/the-passive-layer
-
-[15] The Passive Layer and the Reversal of the Burden of Proof
-https://seoulinside.substack.com/p/the-passive-layer-and-the-reversal
-
-[16] Long-Term Survival of Antimatter and the Matter-Antimatter Asymmetry
-https://seoulinside.substack.com/p/long-term-survival-of-antimatter
-
-[17] Dark Energy Reinterpreted — Cosmic Expansion as the Relaxation of Curvature
-https://seoulinside.substack.com/p/dark-energy-reinterpreted-cosmic
-
-[18] The Black Hole Mass Variability — Complete Research Archive
-https://seoulinside.substack.com/p/the-black-hole-mass-variability-complete
-
-[19] A Numerical Confirmation of General Relativity
-https://seoulinside.substack.com/p/a-numerical-confirmation-of-general
-
-[20] Pair Annihilation as a Special Case
-https://seoulinside.substack.com/p/pair-annihilation-as-a-special-case
-
-[21] The Connected Framework: How the Suppression of Pair Annihilation Links the Big Bang, the CMB, and Black Hole Mass Variability
-https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
-
-----
-
-<!-- BLOG-POST-LIST:START -->
-### [Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [R.4]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step) `2026.11.26`
-Part 1: What Is a Recurrence Relation?
-
-### [Korea Pulse | Memes & Issues from Korean Online Communities](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from) `2026.11.25`
-Bus Stop Arrival Boards These Days , Overdose on Romance: The Lights-Out Line 1 Subway
-
-### [The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [R.3]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings) `2026.11.24`
-Same =, different jobs: five ways to read the equals sign
-
-### [Brief [2026.11.23]: A 3.9% Growth Forecast and a KOSPI Below 5,000: Which One Will the BoK Listen To?](https://seoulinside.substack.com/p/brief-20261123-a-39-growth-forecast) `2026.11.22`
-Bank of Korea Poised to Resume Rate Hikes at Year-End Meeting on Nov.
-
-### [Did Interest Rates Move Seoul Home Prices? 22 Years Through Sales, Jeonse, and Loan Rates (Nov 2003 – Oct 2026)](https://seoulinside.substack.com/p/did-interest-rates-move-seoul-home) `2026.11.21`
-1.
-
-### [A Mathematical Stroll Starting from (x+y)² | From Pascal’s Triangle to the Normal Distribution and Entropy [i.1]](https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from) `2026.11.20`
-Interactive Page : from-coefficients-to-bell-curve.html
-
-### [Jeonse and Interest Rates: How Did Seoul Apartment Jeonse Prices Move Relative to the Policy Rate and Loan Rates, and With What Lag? (2003.11–2026.10)](https://seoulinside.substack.com/p/jeonse-and-interest-rates-how-did) `2026.11.19`
-Data as of 2026.11.19 | Seoul apartment jeonse price index (monthly), base rate, and deposit-bank mortgage and jeonse-loan rates (new-business basis)
-
-### [Brief [2026.11.18]: Melon Chart: Upset or Just Fun?](https://seoulinside.substack.com/p/melon-chart-upset-or-just-fun) `2026.11.18`
-An AI song at No. 1, a 13-year-old track at No. 5: a closer look at the Nov. 18 Top 10
-
-### [Esteemed fellow Substack writers](https://seoulinside.substack.com/p/esteemed-fellow-substack-writers) `2026.11.16`
-Six months ago, I came to Substack. Before that, I had written only in online communities in my own country.
-
-### [Brief [2026.11.16]: Recent Issues in Korea | Top Scorer on the Tax Accountant Exam Admits Using a Miniature Camera and Generative AI. Two Proctors, Seated Right in Front of Him, Never Caught It](https://seoulinside.substack.com/p/brief-20261116-recent-issues-in-korea) `2026.11.16`
-AI Cheating That Got Through the Tax Accountant Exam
-
-> 🔄 마지막 업데이트: 2026-11-28 05:28 UTC
-<!-- BLOG-POST-LIST:END -->
+ 
