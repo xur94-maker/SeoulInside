@@ -211,7 +211,128 @@ https://seoulinside.substack.com/p/pair-annihilation-as-a-special-case
 [21] The Connected Framework: How the Suppression of Pair Annihilation Links the Big Bang, the CMB, and Black Hole Mass Variability
 https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ---
+  
+
+[Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light)
+
+[e^(iθ) in Space [C.8]](https://seoulinside.substack.com/p/ei-in-space)
+
+[The Question Without a Subject - What I learned while translating a Korean song title into English](https://seoulinside.substack.com/p/the-question-without-a-subject-what)
+
+[Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step)
+
+[Korea Pulse | Memes & Issues from Korean Online Communities (Update 2026.11.28)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from)
+
+[The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings)
+
+[Brief [2026.11.23]: A 3.9% Growth Forecast and a KOSPI Below 5,000: Which One Will the BoK Listen To?](https://seoulinside.substack.com/p/brief-20261123-a-39-growth-forecast)
+
+[Did Interest Rates Move Seoul Home Prices? 22 Years Through Sales, Jeonse, and Loan Rates (Nov 2003 – Oct 2026) [I.9]](https://seoulinside.substack.com/p/did-interest-rates-move-seoul-home)
+
+[A Mathematical Stroll Starting from (x+y)² | From Pascal’s Triangle to the Normal Distribution and Entropy [B.1]](https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from)
+
+[Jeonse and Interest Rates: How Did Seoul Apartment Jeonse Prices Move Relative to the Policy Rate and Loan Rates, and With What Lag? (2003.11–2026.10) [I.8]](https://seoulinside.substack.com/p/jeonse-and-interest-rates-how-did)
+
+[Brief [2026.11.18]: Melon Chart: Upset or Just Fun?](https://seoulinside.substack.com/p/melon-chart-upset-or-just-fun)
+
+[Esteemed fellow Substack writers](https://seoulinside.substack.com/p/esteemed-fellow-substack-writers)
+
+[Brief [2026.11.16]: Recent Issues in Korea | Top Scorer on the Tax Accountant Exam Admits Using a Miniature Camera and Generative AI. Two Proctors, Seated Right in Front of Him, Never Caught It](https://seoulinside.substack.com/p/brief-20261116-recent-issues-in-korea)
+
+[A 3D Random Walk Under Gravity: What Happens When You Give the Drunken Sailor Gravity [R.4]](https://seoulinside.substack.com/p/a-3d-random-walk-under-gravity-what)
+
+[The Drunken Sailor Walks in 3D | Random Walks [R.3]](https://seoulinside.substack.com/p/the-drunken-sailor-walks-in-3d)
+
+[22 Years of Seoul Jeonse: M2, the Gangnam 3 Districts, Speed by Administration, and Weekly Turning Points [I.7]](https://seoulinside.substack.com/p/22-years-of-seoul-jeonse-m2-the-gangnam)
+
+[Linear Algebra and Its Applications: The Mathematics of Splitting Vectors and Transforming Space [C.7]](https://seoulinside.substack.com/p/linear-algebra-and-its-applications)
+
+[Sigma and Integral: What a Sum of Vectors Tells You Is “Displacement” [C.6]](https://seoulinside.substack.com/p/sigma-and-integral-what-a-sum-of)
+
+[How to Get Your Substack Listed on Google Search](https://seoulinside.substack.com/p/how-to-get-your-substack-listed-on)
+
+[K-pop Boy Groups (BG) | Chart Watch, New Releases & Idol News (Update 2026.11.29)](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111)
+
+[K-pop Girl Groups (GG) | Chart Watch, New Releases & Idol News (2026.11.25)](https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart)
+
+[Why Does Inflation Happen? [i.4]](https://seoulinside.substack.com/p/why-does-inflation-happen)
+
+[What Does It Feel Like to Add Complex Functions (e^it)? [C.5]](https://seoulinside.substack.com/p/what-does-it-feel-like-to-add-complex)
+
+[Complex Functions, Made Easy to Follow [C.4] — Trigonometry with Just e^(ix)](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-73d)
+
+[Complex Functions, Made Easy to Follow [C.3]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-d5d)
+
+[Seoul Housing Prices and M2 Money Supply by Administration (2003–2026) [I.6]](https://seoulinside.substack.com/p/seoul-housing-prices-and-m2-money)
+
+[Complex Functions, Made Easy to Follow [C.2]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-21d)
+
+[The M2 Archive [i.3]](https://seoulinside.substack.com/p/the-m2-archive-part-25)
+
+[The Deflation Archive [i.2]](https://seoulinside.substack.com/p/the-deflation-archive-part-2)
+
+[A Photo for Your Poem: Free to Use, No Credit Needed](https://seoulinside.substack.com/p/a-photo-for-your-poem-free-to-use)
+
+[The Hyperinflation Archive [i.1]](https://seoulinside.substack.com/p/the-hyperinflation-archive-part-1)
+
+[The quadratic function, and one very similar-looking formula - Logistic Map [S.11]](https://seoulinside.substack.com/p/the-quadratic-function-and-one-very)
+
+[Same x² + c, Completely Different Creature: What Happens When You Keep Feeding a Quadratic Its Own Output - Mandelbrot set [S.10]](https://seoulinside.substack.com/p/same-x-c-completely-different-creature)
+
+[Quadratic Functions, Revisited — Much Easier Than You Remember [S.2]](https://seoulinside.substack.com/p/quadratic-functions-revisited-much)
+
+[Why Do We Learn Matrices in Textbooks?](https://seoulinside.substack.com/p/why-do-we-learn-matrices-in-textbooks)
+
+[Is Urban Growth Entropy or a Random Walk? [R.6]](https://seoulinside.substack.com/p/is-urban-growth-entropy-or-a-random)
+
+[The 2 Percent Target in the Face of Supply Shocks: How Flexible Is Inflation Targeting?[i.5]](https://seoulinside.substack.com/p/the-2-percent-target-in-the-face)
+
+[Complex Functions, Made Easy to Follow [C.1]](https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow)
+
+[On Magnetism: Charge, Field, Monopoles, and the Magnets Inside Atoms](https://seoulinside.substack.com/p/on-magnetism-charge-field-monopoles)
+
+[An Introduction to the Navier–Stokes Equations: The Million-Dollar Question in a Coffee Cup](https://seoulinside.substack.com/p/an-introduction-to-the-navierstokes)
+
+[An Introduction to the Yang–Mills Problem](https://seoulinside.substack.com/p/an-introduction-to-the-yangmills)
+
+[Riemann Hypothesis: What Does Re(s) = 1/2 Actually Mean?](https://seoulinside.substack.com/p/riemann-hypothesis-what-does-res)
+
+[P vs. NP: The Missing Key](https://seoulinside.substack.com/p/p-vs-np-the-missing-key)
+
+[The Equation That Counts Rational Points - The Birch–Swinnerton-Dyer (BSD) Conjecture · An Introduction for Newcomers](https://seoulinside.substack.com/p/the-equation-that-counts-rational)
+
+[The Moment a Third Star Arrives, the Formula Disappears](https://seoulinside.substack.com/p/the-moment-a-third-star-arrives-the)
+
+[What Is a Vacuum? — Volume 1 From "Nature Abhors a Vacuum" to the Exit of the Aether, and Beyond](https://seoulinside.substack.com/p/what-is-a-vacuum-volume-1-from-nature)
+
+[Map: Reconstruction | Part 12 — Cash Settlement Casebook (7 Complexes + Case Law & Statutes + Practice Guide, October 2026)](https://seoulinside.substack.com/p/map-reconstruction-part-12-cash-settlement)
+
+[Live : Kpop GG | J.S. Von (2026.10) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-gg-js-von-26101-chart-watch)
+
+[Live : Kpop BG | J.S. Von (Update 2026.10) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2609-chart)
+
+[What Is Light? — From Maxwell to QED](https://seoulinside.substack.com/p/what-is-light-from-maxwell-to-qed)
+
+[Substack Weekly: This Week's Must-Reads, Our Picks — September 29, 2026](https://seoulinside.substack.com/p/substack-weekly-this-weeks-must-reads)
+
 [Methods for Deriving the Volume of a Sphere V = ⁴⁄₃π r³](https://seoulinside.substack.com/p/methods-for-deriving-the-volume-of)
 
 [Map: Reconstruction | Part 10 — Right-Value & Appraisal Dispute Casebook (31 Cases + 8 Principles, March 2026)](https://seoulinside.substack.com/p/map-reconstruction-part-10-right)
@@ -224,23 +345,23 @@ https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 
 [Maxwell's Equations: Differential and Integral Forms](https://seoulinside.substack.com/p/maxwells-equations-differential-and)
 
-[Symmetry and Ratios in Cubic Functions — Why Does This Happen?](https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions)
+[Symmetry and Ratios in Cubic Functions — Why Does This Happen? [S.3]](https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions)
 
 [The Three-Body (and N-Body) Problem: Concepts and Formulas](https://seoulinside.substack.com/p/the-three-body-and-n-body-problem)
 
-[Chaos Theory: Concepts and Formulas](https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas)
+[Chaos Theory: Concepts and Formulas [S.12]](https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas)
 
-[Entropy Across Physics and Information: A Structured Guide](https://seoulinside.substack.com/p/entropy-across-physics-and-information)
+[Entropy Across Physics and Information: A Structured Guide [R.5]](https://seoulinside.substack.com/p/entropy-across-physics-and-information)
 
-[Ways to Compute the Natural Constant e — and a Few Coincidences](https://seoulinside.substack.com/p/ways-to-compute-the-natural-constant)
+[Ways to Compute the Natural Constant e — and a Few Coincidences [S.9]](https://seoulinside.substack.com/p/ways-to-compute-the-natural-constant)
 
-[The Geometric Series: From Savings Accounts to Option Pricing](https://seoulinside.substack.com/p/the-geometric-series-from-savings)
+[The Geometric Series: From Savings Accounts to Option Pricing [S.4]](https://seoulinside.substack.com/p/the-geometric-series-from-savings)
 
-[The Arithmetic Mean–Geometric Mean (AM-GM) Inequality](https://seoulinside.substack.com/p/the-arithmetic-meangeometric-mean)
+[The Arithmetic Mean–Geometric Mean (AM-GM) Inequality [S.6]](https://seoulinside.substack.com/p/the-arithmetic-meangeometric-mean)
 
-[How Do You Compute Irrational Numbers? — How Is √2 Calculated?](https://seoulinside.substack.com/p/how-do-you-compute-irrational-numbers)
+[How Do You Compute Irrational Numbers? — How Is √2 Calculated? [S.7]](https://seoulinside.substack.com/p/how-do-you-compute-irrational-numbers)
 
-[Formulas for Calculating π and an Interactive Page](https://seoulinside.substack.com/p/formulas-for-calculating-and-an-interactive)
+[Formulas for Calculating π and an Interactive Page [S.8]](https://seoulinside.substack.com/p/formulas-for-calculating-and-an-interactive)
 
 [Yi Sun-sin (1545–1598) | War Diary in Four Lines](https://seoulinside.substack.com/p/not-a-sacred-hero-but-a-human-being)
 
@@ -258,15 +379,15 @@ https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 
 [Made some light tweaks so it works great right out of the box on mobile, and it now starts in simple mode by default. You can also tap 💻 anytime to bring up the full control panel. | LHCkerr.html](https://seoulinside.substack.com/p/made-some-light-tweaks-so-it-works)
 
-[From Coins to Compasses: The 2D Random Walk — Why the Drunkard Stays Near the Pub, According to Rayleigh](https://seoulinside.substack.com/p/from-coins-to-compasses-the-2d-random)
+[From Coins to Compasses: The 2D Random Walk — Why the Drunkard Stays Near the Pub, According to Rayleigh [R.2]](https://seoulinside.substack.com/p/from-coins-to-compasses-the-2d-random)
 
-[Coin Flips and Random Walks: The Basics (Part 1)](https://seoulinside.substack.com/p/coin-flips-and-random-walks-the-basics)
+[Coin Flips and Random Walks: The Basics [R.1]](https://seoulinside.substack.com/p/coin-flips-and-random-walks-the-basics)
 
 [Quantum Mechanical Modeling of the Hydrogen Atom: Formulas, Corrections, and Simulation](https://seoulinside.substack.com/p/quantum-mechanical-modeling-of-the)
 
-[Live : Kpop GG | J.S. Von (26.09.21) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-gg-js-von-260903-chart)
+[Live : Kpop GG | J.S. Von (26.09) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-gg-js-von-260903-chart)
 
-[Live : Kpop BG | J.S. Von (Update 26.09.21) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-260903)
+[Live : Kpop BG | J.S. Von (Update 26.09) | Chart Watch , New Releases , Idol News](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-260903)
 
 [Live : Issue | J.S. Von (Update 26.09.11)](https://seoulinside.substack.com/p/live-korea-as-it-happens-memes-and)
 
@@ -664,13 +785,13 @@ https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 
 [Seoul Inside: Millennium Problems & Scientific Technology Archive Index](https://seoulinside.substack.com/p/seoul-inside-millennium-problems)
 
-[YANG-MILLS THEORY ARCHIVE. B. Sun | Seoul Inside](https://seoulinside.substack.com/p/yang-mills-theory-archive)
+[Yang-Mills Existence and Mass Gap](https://seoulinside.substack.com/p/yang-mills-theory-archive)
 
 [[Korea Markets] KOSPI June 2, 2026 - Analysis Report](https://seoulinside.substack.com/p/kospi-june-2-2026-analysis-report)
 
 [I Thought About Quantum Mechanics Over Lunch (Part 2)](https://seoulinside.substack.com/p/i-thought-about-quantum-mechanics-310)
 
-[The Equation That Counts What Cannot Be Counted](https://seoulinside.substack.com/p/the-equation-that-counts-what-cannot)
+[The Equation That Counts What Cannot Be Counted [BSD]](https://seoulinside.substack.com/p/the-equation-that-counts-what-cannot)
 
 [BSD Conjecture Reference](https://seoulinside.substack.com/p/bsd-conjecture-reference-complete)
 
@@ -692,7 +813,7 @@ https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 
 [The Problem That Could Break Everything — Or Prove It Was Never Breakable P vs. NP](https://seoulinside.substack.com/p/the-problem-that-could-break-everything)
 
-[The Problem That Has Defeated Every Mathematician for 162 Years — and What That Actually Means[The Riemann Hypothesis] B. Sun | Seoul Inside](https://seoulinside.substack.com/p/the-problem-that-has-defeated-every)
+[The Problem That Has Defeated Every Mathematician for 167 Years — and What That Actually Means [The Riemann Hypothesis]](https://seoulinside.substack.com/p/the-problem-that-has-defeated-every)
 
 [Map : Mokdong | Complex 6 A 40-Year-Old Apartment Block Just Cleared Seoul’s Toughest Bureaucratic Hurdle — and the Whole Country Is Watching](https://seoulinside.substack.com/p/a-40-year-old-apartment-block-just)
 
@@ -809,3 +930,4 @@ https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression
 [Industry : Samsung vs. SK Hynix | The Chip War Nobody Saw Coming: How a Once-Bankrupt Underdog Quietly Dethroned the World’s Largest Memory Maker [Part 1]](https://seoulinside.substack.com/p/the-chip-war-nobody-saw-coming-how)
 
 [Jeonse 전세 (jeon-se): The Korean Housing System That Makes No Sense — Until It Does](https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing)
+ 
