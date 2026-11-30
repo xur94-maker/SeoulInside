@@ -1,54 +1,60 @@
 {
   "globalNews": [
     {
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 02:00:50 GMT",
-      "desc": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 14:47:03 GMT",
-      "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
-    },
-    {
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 23:19:35 GMT",
-      "desc": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 17:36:28 GMT",
-      "desc": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
-    },
-    {
       "title": "Kim Jong Un to visit China, says state media",
       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 02:41:45 GMT",
+      "date": "Mon, 30 Nov 2026 09:53:36 GMT",
       "desc": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+    },
+    {
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 10:07:27 GMT",
+      "desc": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
+    },
+    {
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 10:37:42 GMT",
+      "desc": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time."
+    },
+    {
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 06:29:34 GMT",
+      "desc": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
+    },
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 23:53:23 GMT",
+      "desc": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title."
     }
   ],
   "koreaNews": [
     {
-      "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-      "date": "Sun, 29 Nov 2026 09:33:35 GMT",
-      "desc": "South Korea's Lee says North Korea-China summit hard to predict, though desirable&nbsp;&nbsp;Reuters"
-    },
-    {
-      "title": "North Korea - Economy, Resources, Trade - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VTXhQUUpxWlRfam1mb2JmZEVlc0dXeklTUkpWc2MwWkR1eUpSRWZodUVHY25EU0hDTlNacVhJb3o1aXBfTGlwUEdVV3ZxaHpWUFVCSUNkSDFkSlV1al9hM1l3?oc=5",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "desc": "North Korea - Economy, Resources, Trade&nbsp;&nbsp;Britannica"
-    },
-    {
       "title": "Korea economy hit by October triple decline - Korea JoongAng Daily",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1OdGVITXBzLVNleDNoMUNmd2lSSWFMUHBnN2dJRmpHc0FQVm8yM2dqWHFPdkxINTFQSnVYV3lNX1lnUjU3VHcyNGFzWlVjM05nTFdjcWJYQnpGT1p5aGo3RGFjdHhodkZZakVsV3VNNnJBdm11SldYQ1czYnluRDY5T21BdVE2S1Ffb1YwZl9KRGE3aXljSC1LSU8?oc=5",
-      "date": "Sun, 29 Nov 2026 23:45:31 GMT",
+      "date": "Mon, 30 Nov 2026 08:46:34 GMT",
       "desc": "Korea economy hit by October triple decline&nbsp;&nbsp;Korea JoongAng Daily"
+    },
+    {
+      "title": "Is the North Korean Economy Really ‘Booming’? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVZXZ1JTY1BfeDlhMkN0Y2NDQ015dHA4cWR0R3YzUEZaVUpvOVhTSV9TVE5MLUlMQmpiRDh0TEFEaWNsZlBVcm9UU1cyWE03NURTQ1c0VzRhUUY1SHlKRUNmNm9DaVJ2M3EzSkpFMTZ2SFoxR3VnYU01VV9rcUNwcQ?oc=5",
+      "date": "Wed, 25 Nov 2026 19:43:35 GMT",
+      "desc": "Is the North Korean Economy Really ‘Booming’?&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
+    },
+    {
+      "title": "South Korean, Japanese lawmakers adopt first joint economic resolution - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZRTZpVHZQdjdla0dWZzlDampVYm51YTBXclR5cmpsVEt5U2hEMDBKcnVVaEZLSWpHSDZCS051QnV4Q0VoaE9pRkR6d0NueFhCOXBxYzZKVQ?oc=5",
+      "date": "Mon, 30 Nov 2026 09:52:57 GMT",
+      "desc": "South Korean, Japanese lawmakers adopt first joint economic resolution&nbsp;&nbsp;The Korea Herald"
+    },
+    {
+      "title": "South Korea Favorability Remains Stable Overall as Partisan Views Diverge - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS1NWZURKbkFUVk1nRnRjM2F5YkVWRlpncE5pQjRhb0VhQVRMNThvSGdNcjhNNnpVemRjMFlnc0RVekdBRXlGRzNQSDJkUG9hakdwQllfRnM5NnBycW82amVZVG9rMFhrQjNSRi1uTEZvLUhMVTRyRmFZYlZ2OHBPNU1UOVNUMF8wemYySmNlSFpDNmxaNzI2RG8tMzBDZ1lfN3c?oc=5",
+      "date": "Wed, 25 Nov 2026 20:50:37 GMT",
+      "desc": "South Korea Favorability Remains Stable Overall as Partisan Views Diverge&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
       "title": "Memory Chips Are Completely Distorting South Korea’s Economy - Asociación Almendrón",
@@ -57,10 +63,10 @@
       "desc": "Memory Chips Are Completely Distorting South Korea’s Economy&nbsp;&nbsp;Asociación Almendrón"
     },
     {
-      "title": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05NcHBTOGJOdzhpejZjaklGdzJqSjRTVHRpZlRPNDd4UkNsNDdpRnhXeW9OUk94T0FCU0stT0pETVczQ3oyYjFGRlhDRHR1c1JneEpQQ0pCcnpHd20tOHhvVE80N00zZGN3RnY4RlpvU1M2eXIyVHdTZUVXTjJodFBueXd3X1ZqaG9xbTFHZFVkWkNrYjF0OXE3RVR4bTJWTk5FUW53?oc=5",
-      "date": "Sat, 28 Nov 2026 20:21:11 GMT",
-      "desc": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity&nbsp;&nbsp;Tomorrow's Affairs"
+      "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
+      "date": "Mon, 30 Nov 2026 11:23:21 GMT",
+      "desc": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
       "title": "Philadelphia Semiconductor Index Jumps 4.7%… Samsung Electronics Up 3%, SK Hynix Up 7% - BigGo Finance",
@@ -69,16 +75,10 @@
       "desc": "Philadelphia Semiconductor Index Jumps 4.7%… Samsung Electronics Up 3%, SK Hynix Up 7%&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Memory Semiconductor Shortage — Tech Giants Sramble for Samsung & SK Hynix Chips - The Korea Daily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VSG1VSTBILUxNaUEwa2NSTGpMZG56a3FZNnJMZXZtckplUHdhcE9Sd3pQcjFjTlh2aVF3WGRPTkVUZEN4V1NGLU1PUDNKc1N4YVFUbXg0NUZJekhqcnNwQkYtY2VMbC1sNXRIRmprNlJObE9DLWNPMEdqTV9aUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 12:41:44 GMT",
-      "desc": "Memory Semiconductor Shortage — Tech Giants Sramble for Samsung & SK Hynix Chips&nbsp;&nbsp;The Korea Daily"
-    },
-    {
-      "title": "South Korea stocks tumble as Samsung and SK Hynix unwind AI-driven gains - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR0VhSVB1RkFxUXRDM1UzbWRrWlp6Z3ZUVDBsNnd1NDV4N2pxQVVlT1BaT0pjeGJEb1JDQ29yR2lfeGtvSjZUY3FvU210NFc4M0x4WE11VjJFLWZMYWVmSTF1dEpveFVRdE4zWkJiT0NzaXhLb0ZoY1BmYkYzd2M?oc=5",
-      "date": "Sun, 29 Nov 2026 10:11:51 GMT",
-      "desc": "South Korea stocks tumble as Samsung and SK Hynix unwind AI-driven gains&nbsp;&nbsp;Traders Union"
+      "title": "Bank of Korea Warns of Concentrated Semiconductor Boom - Businesskorea",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQkJZRGN4VXNERXRqek9vVXRXZUpzM19waFVxMU5nUGZPSm9EanR5MHFIUFJvS3ZPWDRkblpfR2tKVEFSOHVCdVVRSVlWRGRSeU1QVEpwaFM2WWdBTndmSFdNS3BaWHV2dmJ3WWFHVHlZRXdB?oc=5",
+      "date": "Mon, 30 Nov 2026 10:49:16 GMT",
+      "desc": "Bank of Korea Warns of Concentrated Semiconductor Boom&nbsp;&nbsp;Businesskorea"
     }
   ],
   "worldStocks": [
@@ -175,61 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 184600.0,
-      "change": 13300.0,
-      "pct": 7.76,
+      "price": 191700.0,
+      "change": 20400.0,
+      "pct": 11.91,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1187000.0,
-      "change": 134000.0,
-      "pct": 12.73,
+      "price": 1237000.0,
+      "change": 184000.0,
+      "pct": 17.47,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 277000.0,
-      "change": 18000.0,
-      "pct": 6.95,
+      "price": 282000.0,
+      "change": 23000.0,
+      "pct": 8.88,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 96800.0,
-      "change": 3100.0,
-      "pct": 3.31,
+      "price": 99000.0,
+      "change": 5300.0,
+      "pct": 5.66,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 161900.0,
-      "change": 1700.0,
-      "pct": 1.06,
+      "price": 164200.0,
+      "change": 4000.0,
+      "pct": 2.5,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5087.36,
-      "change": 376.15,
-      "pct": 7.98,
+      "price": 5221.17,
+      "change": 509.96,
+      "pct": 10.82,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1334.68,
-      "change": -8.85,
-      "pct": -0.66,
+      "price": 1329.26,
+      "change": -14.27,
+      "pct": -1.06,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-11-30 05:02 UTC",
-  "myPosts": [],
-  "latestPost": {}
+  "updatedAt": "2026-11-30 12:42 UTC"
 }
