@@ -1,6 +1,12 @@
 {
   "globalNews": [
     {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 00:21:48 GMT",
+      "desc": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
+    },
+    {
       "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 30 Nov 2026 15:46:43 GMT",
@@ -23,62 +29,56 @@
       "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 30 Nov 2026 22:03:24 GMT",
       "desc": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
-    },
-    {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 18:41:40 GMT",
-      "desc": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
     }
   ],
   "koreaNews": [
     {
-      "title": "Why South Korea Isn’t Afraid of an AI Reckoning - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5",
-      "date": "Mon, 30 Nov 2026 19:00:20 GMT",
-      "desc": "Why South Korea Isn’t Afraid of an AI Reckoning&nbsp;&nbsp;Bloomberg.com"
+      "title": "South Korea November exports double to record on chip boom - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
+      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
+      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "When regulators become masters of the market - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUlYdi1EdDczRmY2U1o5RGhHemd6bzNLN1FZOG1RNUZDRHRWSmxnZlFTWktZM3EzYzRCZ280Z19hVVMxLU5GLWpiX2lIb2FxeXVrU3NqQjFlMzdUNV9CVmpYVk5Tb1d3TTdvWGsxejk3RDFoU19BclJ3VFhvZmpuQlhkeXZhNlpnNDAxVDU2b0V5ZDZvWXBlc0xaRG1tcERyRFc2a0kzbVA5ckc4YTFmbg?oc=5",
-      "date": "Mon, 30 Nov 2026 17:39:06 GMT",
-      "desc": "When regulators become masters of the market&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "South Korea's Economy Faces Hyper-Polarization Beyond Rate Hikes - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpWNllRS0J0aHFGTlBpT0FOV19QcVEwT3QtQ0xJZ0dpNWdGZ0pJbmVZS0JjRTFDWXdQLUZOaWVrcjByNDJkSE44RVNVWnBDdFBqRUI4RUl1R1ZMazRFbjMtTWZsRzVDdVphUk5sc0VPTS16LVd5ZDVxanZsQ1dhdS1FX2lBemV2WVkwWEh3?oc=5",
+      "date": "Mon, 30 Nov 2026 23:42:12 GMT",
+      "desc": "South Korea's Economy Faces Hyper-Polarization Beyond Rate Hikes&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "South Korea Favorability Remains Stable Overall as Partisan Views Diverge - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS1NWZURKbkFUVk1nRnRjM2F5YkVWRlpncE5pQjRhb0VhQVRMNThvSGdNcjhNNnpVemRjMFlnc0RVekdBRXlGRzNQSDJkUG9hakdwQllfRnM5NnBycW82amVZVG9rMFhrQjNSRi1uTEZvLUhMVTRyRmFZYlZ2OHBPNU1UOVNUMF8wemYySmNlSFpDNmxaNzI2RG8tMzBDZ1lfN3c?oc=5",
-      "date": "Wed, 25 Nov 2026 20:50:37 GMT",
-      "desc": "South Korea Favorability Remains Stable Overall as Partisan Views Diverge&nbsp;&nbsp;Korea Economic Institute of America -"
+      "title": "South Korea Exports Extend Robust Growth Despite AI Market Rout - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmdCN3ZSV2JfOEdabk1VTm1iWDloVmtsSFoxbUM0OXNLWXJwYVRwN0RWZkRYSGRLX1RJSG96WDRDNGp6WG82YzFDNjhyRVBRUDB0eUtnUkdRdTlwVnZoUmw0TFNmMEJTOFg2SHBfQ19keGJOVnRsVzNwdVZVVm9BX3d6TjhxTFYxY24wWVlwWFg2ODNnd192ODBQbUN1ZUpxczBwWl9RaHVwOFRyYUYwdVlsSnI?oc=5",
+      "date": "Tue, 01 Dec 2026 01:47:00 GMT",
+      "desc": "South Korea Exports Extend Robust Growth Despite AI Market Rout&nbsp;&nbsp;Bloomberg.com"
     },
     {
-      "title": "Memory Chips Are Completely Distorting South Korea’s Economy - Asociación Almendrón",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFd4XzRNLUQ1UzExWUFISWtjVFd2SDVkbHY4dktvRnVoajI3NjdJN1FUT255dVZyZ1FCSFFuQVVodGplQWh5enFGaFc1dWxEYmFUTlEyMlhCUmliVGFKcnNNSFRLU3YxcDJ5d0Nta25sU2doMmpvOE50dlNwR3gtaldIM1V1VU1kbFFKNlcweVV1MzcyNHQ0czRB?oc=5",
-      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "desc": "Memory Chips Are Completely Distorting South Korea’s Economy&nbsp;&nbsp;Asociación Almendrón"
+      "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNmZjBua0VVdU1wNU43dmpzelZGV0IwWmVEZTg4YWRBNzhrdUNTVHJHa2x6dDJfd3NONjRWekUyUnI2OHlTQ2pmRE8xNjBNbER6bGVVdHpsLWxHc0xkRTBHWkpnNWd1TlFjZ1FoalduYkthalJrUWNzbnNwZXhRU2tiS1dYRnlyVUJkdzBWU3FJWlJHOXpzWGM1eGp6Q0x4VDcxZnNEa2QxVy03R2o4VEh3TkJhSkRz?oc=5",
+      "date": "Tue, 01 Dec 2026 01:14:00 GMT",
+      "desc": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05NcHBTOGJOdzhpejZjaklGdzJqSjRTVHRpZlRPNDd4UkNsNDdpRnhXeW9OUk94T0FCU0stT0pETVczQ3oyYjFGRlhDRHR1c1JneEpQQ0pCcnpHd20tOHhvVE80N00zZGN3RnY4RlpvU1M2eXIyVHdTZUVXTjJodFBueXd3X1ZqaG9xbTFHZFVkWkNrYjF0OXE3RVR4bTJWTk5FUW53?oc=5",
-      "date": "Sat, 28 Nov 2026 20:21:11 GMT",
-      "desc": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity&nbsp;&nbsp;Tomorrow's Affairs"
+      "title": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BX0ltaTV6dmM2SkZLci1OMHRCRHpKYTVHUTY2bmcwSDhFRTRGN2tGUUttWndwSmV1WnYzTXhGTTRkN3JfckQ2bmtJbGw3RTVwNFJMeDZvbi1rd3RKdTJZTjE1czJud2tTNGhDdDRRcnNPNDRybzY0SW9vS3UzS2fSAYQBQVVfeXFMTzBydDUteUdVY1J0eUMza3RsTlZQdG82RG9OUDlXLXdyYl93NVpXcldtSUg5S3RtT3ZXVGFsTjRnaGVlUGFIeU5BUU1aNGxWODVRMHNGWUdwdmFFanBac3U1NXhKVUE2TjZFdVdjcUF3MlA0cWpMS0xDTHZGYnNQVjg3Y3Fp?oc=5",
+      "date": "Thu, 26 Nov 2026 00:54:00 GMT",
+      "desc": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years&nbsp;&nbsp;CNBC"
+    },
+    {
+      "title": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcE5rbV9BLTVlNTBTRW1oeWZ6ajZIWTlpbjJQcUk4c29nU1NxSnZITk4tWnRla1NodHFTTkhiTUJaTDVLTEpSdTRLWEExMTh6M1hkZ0tHR05QWWQ3c1RqSnpnWlp3cnhsZlhPNHI2dDdtTFp6M19yVWJybzc1dWFxT2JQZnotT3EzdkIxU2V2RnNMS01USEZhbGktcmZ6MzBCT1RNSGR3aHZGc201WWNEYnQ2aXI1ZjQ?oc=5",
+      "date": "Tue, 01 Dec 2026 03:17:15 GMT",
+      "desc": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub&nbsp;&nbsp;marketscreener.com"
+    },
+    {
+      "title": "MediaTek, Marvell, Broadcom challenge Samsung, SK hynix with custom HBM designs - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZV9hSDZyekFqaDNKdFRmT3NnNHVHUjMxMlcyVmVEd3Z6Vi1TbUozcXJqMWxmMzc0Q05JT1Q1a01SV091RW44UUZsbkF6VHJmaFRvOHhKSGV2aUZoem5zLW94M05peC1HVl9UNzk4eWFkdTlSbHJoOFhCY3F2aTRYR1NNWEx4NVZCX19lcS1NNkZ4dE4wMXkwdmdrWV9pemZUOEdoSmRwaw?oc=5",
+      "date": "Tue, 01 Dec 2026 03:07:56 GMT",
+      "desc": "MediaTek, Marvell, Broadcom challenge Samsung, SK hynix with custom HBM designs&nbsp;&nbsp;Crypto Briefing"
     },
     {
       "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown - Korea JoongAng Daily",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
       "date": "Mon, 30 Nov 2026 11:23:21 GMT",
       "desc": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown&nbsp;&nbsp;Korea JoongAng Daily"
-    },
-    {
-      "title": "Taiwan ETF Manager Says Samsung, SK Hynix Undervalued — Adding Weight to South Korea's KOSPI Rebound Case - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wRXRsMDNuZGRGbk1jT2FJM29uX0R0cktRT3N4WjFJQXJ5aXFJeTVlVFVJcWVyVjF4enhmWVFJMXlTQXVVeGkwcURGUm1OMF8wbjN6bHl6LVpDdU1kUUpyZG95U1NTY1FQX2tJcWtVbGE1UkpPa2c?oc=5",
-      "date": "Mon, 30 Nov 2026 13:05:00 GMT",
-      "desc": "Taiwan ETF Manager Says Samsung, SK Hynix Undervalued — Adding Weight to South Korea's KOSPI Rebound Case&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Bank of Korea Warns of Concentrated Semiconductor Boom - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQkJZRGN4VXNERXRqek9vVXRXZUpzM19waFVxMU5nUGZPSm9EanR5MHFIUFJvS3ZPWDRkblpfR2tKVEFSOHVCdVVRSVlWRGRSeU1QVEpwaFM2WWdBTndmSFdNS3BaWHV2dmJ3WWFHVHlZRXdB?oc=5",
-      "date": "Mon, 30 Nov 2026 10:49:16 GMT",
-      "desc": "Bank of Korea Warns of Concentrated Semiconductor Boom&nbsp;&nbsp;Businesskorea"
     }
   ],
   "worldStocks": [
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 191700.0,
-      "change": 20400.0,
-      "pct": 11.91,
+      "price": 195400.0,
+      "change": 16300.0,
+      "pct": 9.1,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1237000.0,
-      "change": 184000.0,
-      "pct": 17.47,
+      "price": 1300500.0,
+      "change": 190500.0,
+      "pct": 17.16,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 282000.0,
-      "change": 23000.0,
-      "pct": 8.88,
+      "price": 278500.0,
+      "change": 9500.0,
+      "pct": 3.53,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 99000.0,
-      "change": 5300.0,
-      "pct": 5.66,
+      "price": 97600.0,
+      "change": 2900.0,
+      "pct": 3.06,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 164200.0,
-      "change": 4000.0,
-      "pct": 2.5,
+      "price": 164600.0,
+      "change": 1200.0,
+      "pct": 0.73,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5221.17,
-      "change": 509.96,
-      "pct": 10.82,
+      "price": 5345.01,
+      "change": 429.33,
+      "pct": 8.73,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1325.97,
-      "change": -17.56,
-      "pct": -1.31,
+      "price": 1324.08,
+      "change": -7.39,
+      "pct": -0.56,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-11-30 22:14 UTC"
+  "updatedAt": "2026-12-01 04:19 UTC"
 }
