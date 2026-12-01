@@ -1,42 +1,42 @@
 {
   "globalNews": [
     {
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 02:05:08 GMT",
+      "desc": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+    },
+    {
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 07:59:30 GMT",
+      "desc": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
+    },
+    {
       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
       "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 00:21:48 GMT",
-      "desc": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
+      "date": "Tue, 01 Dec 2026 09:58:55 GMT",
+      "desc": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers."
     },
     {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 15:46:43 GMT",
-      "desc": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
     },
     {
-      "title": "What Spain's election means for Europe",
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 19:23:04 GMT",
-      "desc": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
-    },
-    {
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 17:12:42 GMT",
-      "desc": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
-    },
-    {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 22:03:24 GMT",
-      "desc": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 07:33:52 GMT",
+      "desc": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo."
     }
   ],
   "koreaNews": [
     {
-      "title": "South Korea November exports double to record on chip boom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
-      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
-      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
+      "title": "North Korean Won Sinks as Kim Tightens Grip on Economy, BOK Says - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGx5cjJzV1JwcEJKbDM2RFFQN1ZDNFRBUkJZaFRncjBxUFFTZUIyY0VnTm1oMVgzRTNxTjlqZV96YlgzYUgxZHZyRHFCek50X0pQM3p3N3N6QnJzVzFWQWY2RmVFMUQ3akFFNV9MX0N1RktYMjBBMjhBbEo0Wm51Z09xYVp1dEhmUGxna3hGSllGbDRlNER6Si1VQVNpdVczMTRid0Z0X3dMNGR3TTR3anBjdXI?oc=5",
+      "date": "Tue, 01 Dec 2026 06:43:00 GMT",
+      "desc": "North Korean Won Sinks as Kim Tightens Grip on Economy, BOK Says&nbsp;&nbsp;Bloomberg.com"
     },
     {
       "title": "South Korea's Economy Faces Hyper-Polarization Beyond Rate Hikes - 조선일보",
@@ -45,22 +45,22 @@
       "desc": "South Korea's Economy Faces Hyper-Polarization Beyond Rate Hikes&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "South Korea Exports Extend Robust Growth Despite AI Market Rout - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmdCN3ZSV2JfOEdabk1VTm1iWDloVmtsSFoxbUM0OXNLWXJwYVRwN0RWZkRYSGRLX1RJSG96WDRDNGp6WG82YzFDNjhyRVBRUDB0eUtnUkdRdTlwVnZoUmw0TFNmMEJTOFg2SHBfQ19keGJOVnRsVzNwdVZVVm9BX3d6TjhxTFYxY24wWVlwWFg2ODNnd192ODBQbUN1ZUpxczBwWl9RaHVwOFRyYUYwdVlsSnI?oc=5",
-      "date": "Tue, 01 Dec 2026 01:47:00 GMT",
-      "desc": "South Korea Exports Extend Robust Growth Despite AI Market Rout&nbsp;&nbsp;Bloomberg.com"
+      "title": "South Korea November exports double to record on chip boom - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
+      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
+      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNmZjBua0VVdU1wNU43dmpzelZGV0IwWmVEZTg4YWRBNzhrdUNTVHJHa2x6dDJfd3NONjRWekUyUnI2OHlTQ2pmRE8xNjBNbER6bGVVdHpsLWxHc0xkRTBHWkpnNWd1TlFjZ1FoalduYkthalJrUWNzbnNwZXhRU2tiS1dYRnlyVUJkdzBWU3FJWlJHOXpzWGM1eGp6Q0x4VDcxZnNEa2QxVy03R2o4VEh3TkJhSkRz?oc=5",
-      "date": "Tue, 01 Dec 2026 01:14:00 GMT",
-      "desc": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge&nbsp;&nbsp;WSJ"
+      "title": "South Korea November exports double to record on chip boom - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRm1icktKNHdMeG8taFhjaTlKRDVZbjBPbGEtZVJrRWR4MVB3LVJMYTlLV3lOYmZ3NWhodV9VY1dYYjUtZEgyeHBSU2ZVTnBaZ0I5ZnNJc1l6Y3ROaVQ1bGVtMjR1dE5ySnBLUFIzd0JDdEdqZzI4cFNDR1o2cXpiUmJQb0dCVlExM3F1Tm1YU01aTmZIZ0dMcA?oc=5",
+      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
+      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Yahoo Finance"
     },
     {
-      "title": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BX0ltaTV6dmM2SkZLci1OMHRCRHpKYTVHUTY2bmcwSDhFRTRGN2tGUUttWndwSmV1WnYzTXhGTTRkN3JfckQ2bmtJbGw3RTVwNFJMeDZvbi1rd3RKdTJZTjE1czJud2tTNGhDdDRRcnNPNDRybzY0SW9vS3UzS2fSAYQBQVVfeXFMTzBydDUteUdVY1J0eUMza3RsTlZQdG82RG9OUDlXLXdyYl93NVpXcldtSUg5S3RtT3ZXVGFsTjRnaGVlUGFIeU5BUU1aNGxWODVRMHNGWUdwdmFFanBac3U1NXhKVUE2TjZFdVdjcUF3MlA0cWpMS0xDTHZGYnNQVjg3Y3Fp?oc=5",
-      "date": "Thu, 26 Nov 2026 00:54:00 GMT",
-      "desc": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years&nbsp;&nbsp;CNBC"
+      "title": "S Korea Nov petrochemical exports rise 36.8%; outlook risks persist - ICIS",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjlva0dkaC1jMVlLMHRjTGVIXzJucFZwTnNNejdpMnJhRzlmdWRQWmJOanBoRTM2VHkySGtnZjd6VGNpUUdHejRnTkhuWGFIZ082Tlp0NmV5b29fRWtlTlhIWmVLVG1BLUJyc1BtYUlVQ0dpdjROd3RncTdieDAyVy1ZZlloeGhVRHpBNFdJb2dZTzlYbFR6RlRGNnZOWElybjA0MnhQUGJkRmppcFkwX1RBXzc0VzBCVWZwVmN0S2xXbGlIdnJXSA?oc=5",
+      "date": "Tue, 01 Dec 2026 07:07:50 GMT",
+      "desc": "S Korea Nov petrochemical exports rise 36.8%; outlook risks persist&nbsp;&nbsp;ICIS"
     },
     {
       "title": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub - marketscreener.com",
@@ -69,16 +69,16 @@
       "desc": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub&nbsp;&nbsp;marketscreener.com"
     },
     {
+      "title": "Goldman Sachs Contrarian Call: Buy Samsung, SK Hynix, Says Memory Stocks Have Fallen Below Book Value - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16SnpFVDNUWGVJYzdCRkkxU2pJd0lYRGtQNkhxTF8xMlpoQ2w2dmNxbUVpRFVReTJzQ1g0TzVuakdHbXBLMmJVUU0xdjBLTlFUamNOSGF4YUNsQzJnYXduaEJvNW51WVNyOGJfUnY5clpZRFVxZlE?oc=5",
+      "date": "Tue, 01 Dec 2026 06:12:43 GMT",
+      "desc": "Goldman Sachs Contrarian Call: Buy Samsung, SK Hynix, Says Memory Stocks Have Fallen Below Book Value&nbsp;&nbsp;BigGo Finance"
+    },
+    {
       "title": "MediaTek, Marvell, Broadcom challenge Samsung, SK hynix with custom HBM designs - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZV9hSDZyekFqaDNKdFRmT3NnNHVHUjMxMlcyVmVEd3Z6Vi1TbUozcXJqMWxmMzc0Q05JT1Q1a01SV091RW44UUZsbkF6VHJmaFRvOHhKSGV2aUZoem5zLW94M05peC1HVl9UNzk4eWFkdTlSbHJoOFhCY3F2aTRYR1NNWEx4NVZCX19lcS1NNkZ4dE4wMXkwdmdrWV9pemZUOEdoSmRwaw?oc=5",
       "date": "Tue, 01 Dec 2026 03:07:56 GMT",
       "desc": "MediaTek, Marvell, Broadcom challenge Samsung, SK hynix with custom HBM designs&nbsp;&nbsp;Crypto Briefing"
-    },
-    {
-      "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
-      "date": "Mon, 30 Nov 2026 11:23:21 GMT",
-      "desc": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown&nbsp;&nbsp;Korea JoongAng Daily"
     }
   ],
   "worldStocks": [
@@ -175,33 +175,33 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 195400.0,
-      "change": 16300.0,
-      "pct": 9.1,
+      "price": 193200.0,
+      "change": 14100.0,
+      "pct": 7.87,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1300500.0,
-      "change": 190500.0,
-      "pct": 17.16,
+      "price": 1260000.0,
+      "change": 150000.0,
+      "pct": 13.51,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 278500.0,
-      "change": 9500.0,
-      "pct": 3.53,
+      "price": 280000.0,
+      "change": 11000.0,
+      "pct": 4.09,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 97600.0,
-      "change": 2900.0,
-      "pct": 3.06,
+      "price": 98700.0,
+      "change": 4000.0,
+      "pct": 4.22,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
@@ -215,19 +215,19 @@
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5345.01,
-      "change": 429.33,
-      "pct": 8.73,
+      "price": 5284.58,
+      "change": 368.9,
+      "pct": 7.5,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1324.08,
-      "change": -7.39,
-      "pct": -0.56,
+      "price": 1326.25,
+      "change": -5.22,
+      "pct": -0.39,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-01 04:19 UTC"
+  "updatedAt": "2026-12-01 10:20 UTC"
 }
