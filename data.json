@@ -1,48 +1,54 @@
 {
   "globalNews": [
     {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 19:04:12 GMT",
-      "desc": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 04:45:43 GMT",
+      "desc": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
     },
     {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 13:46:27 GMT",
-      "desc": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 00:23:36 GMT",
+      "desc": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
     },
     {
-      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 12:57:05 GMT",
-      "desc": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 05:04:02 GMT",
+      "desc": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
     },
     {
-      "title": "Modi government's bills to expand parliament clear first hurdle",
-      "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 13:35:54 GMT",
-      "desc": "The bills have been passed in the parliament's lower House and will go to the upper House for approval."
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026 22:32:29 GMT",
+      "desc": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
     },
     {
-      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 15:36:57 GMT",
-      "desc": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 01:15:13 GMT",
+      "desc": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness."
     }
   ],
   "koreaNews": [
+    {
+      "title": "South Korea’s Inflation Eases in November - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5",
+      "date": "Tue, 01 Dec 2026 23:32:00 GMT",
+      "desc": "South Korea’s Inflation Eases in November&nbsp;&nbsp;WSJ"
+    },
+    {
+      "title": "Why South Korea Isn’t Afraid of an AI Reckoning - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5",
+      "date": "Mon, 30 Nov 2026 19:00:20 GMT",
+      "desc": "Why South Korea Isn’t Afraid of an AI Reckoning&nbsp;&nbsp;Bloomberg.com"
+    },
     {
       "title": "South Korea exports more than double in November as chip shipments surge 265% - CNBC",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3lEVmxVaFRrc2N1TFg3VWJ0Z2pCT0psRmtmbll2UHNjcFQxVWRzOXFqME10eVZWMnpsUE5Oa19QRW9jOFFYVjF3XzJzNEpsY0llcTJBX2dackx2LUYzUjVjcnhTQjJyQlRRYThQUHVnUlBWVWN5cVljMlRCWWdkMUc4QUpRR2dKSGZwcTFMV2EwVkU0TUdFeHlBS1pSREnSAaQBQVVfeXFMTXN5bTVtUjU2WFY4d3RIWERXUlpwendXWGFlQWF4YTNnYnBUVTNoSzZfc0NuMTJaWUx1b043NjRLU2tsV1JxZGtGbGUtRnN1QXhpVFVsNG5fbjhZTkNjQzUzU3F6LTluMllIN0tlNTdmbGczcVVDMmtMMzZJaVZGd3ZBUXdZekduYldGYWNxb0xfd0Q4MTZRXzdmbGVVZzRTcXR2Tmg?oc=5",
       "date": "Tue, 01 Dec 2026 08:27:32 GMT",
       "desc": "South Korea exports more than double in November as chip shipments surge 265%&nbsp;&nbsp;CNBC"
-    },
-    {
-      "title": "North Korean Won Sinks as Kim Tightens Grip on Economy, BOK Says - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGx5cjJzV1JwcEJKbDM2RFFQN1ZDNFRBUkJZaFRncjBxUFFTZUIyY0VnTm1oMVgzRTNxTjlqZV96YlgzYUgxZHZyRHFCek50X0pQM3p3N3N6QnJzVzFWQWY2RmVFMUQ3akFFNV9MX0N1RktYMjBBMjhBbEo0Wm51Z09xYVp1dEhmUGxna3hGSllGbDRlNER6Si1VQVNpdVczMTRid0Z0X3dMNGR3TTR3anBjdXI?oc=5",
-      "date": "Tue, 01 Dec 2026 06:43:00 GMT",
-      "desc": "North Korean Won Sinks as Kim Tightens Grip on Economy, BOK Says&nbsp;&nbsp;Bloomberg"
     },
     {
       "title": "South Korea November exports double to record on chip boom - Reuters",
@@ -51,22 +57,16 @@
       "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "South Korea Exports Soar in November on Chips - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcktkY2tlVTFNVHJqZHczbGxyZWRkUnNJakhrSTJGMENmY3JzNl9GdVF2NlJtc0ZXNE9RUEpwZGFCMmlfLUd0eHBXXzl0NjhydTMwSS1WcHFHZ1pFcktLQm81M3RUdHJrRjhtaHRTYXBZY0hfVE54MjlpRHVpRTVqRUhGOTZZbkJwd1hzTk1WNDRUZw?oc=5",
-      "date": "Tue, 01 Dec 2026 14:30:00 GMT",
-      "desc": "South Korea Exports Soar in November on Chips&nbsp;&nbsp;Briefs Finance"
+      "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5",
+      "date": "Tue, 01 Dec 2026 23:45:23 GMT",
+      "desc": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias&nbsp;&nbsp;Bloomberg.com"
     },
     {
-      "title": "S Korea Nov petrochemical exports rise 36.8%; outlook risks persist - ICIS",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjlva0dkaC1jMVlLMHRjTGVIXzJucFZwTnNNejdpMnJhRzlmdWRQWmJOanBoRTM2VHkySGtnZjd6VGNpUUdHejRnTkhuWGFIZ082Tlp0NmV5b29fRWtlTlhIWmVLVG1BLUJyc1BtYUlVQ0dpdjROd3RncTdieDAyVy1ZZlloeGhVRHpBNFdJb2dZTzlYbFR6RlRGNnZOWElybjA0MnhQUGJkRmppcFkwX1RBXzc0VzBCVWZwVmN0S2xXbGlIdnJXSA?oc=5",
-      "date": "Tue, 01 Dec 2026 07:07:50 GMT",
-      "desc": "S Korea Nov petrochemical exports rise 36.8%; outlook risks persist&nbsp;&nbsp;ICIS"
-    },
-    {
-      "title": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcE5rbV9BLTVlNTBTRW1oeWZ6ajZIWTlpbjJQcUk4c29nU1NxSnZITk4tWnRla1NodHFTTkhiTUJaTDVLTEpSdTRLWEExMTh6M1hkZ0tHR05QWWQ3c1RqSnpnWlp3cnhsZlhPNHI2dDdtTFp6M19yVWJybzc1dWFxT2JQZnotT3EzdkIxU2V2RnNMS01USEZhbGktcmZ6MzBCT1RNSGR3aHZGc201WWNEYnQ2aXI1ZjQ?oc=5",
-      "date": "Tue, 01 Dec 2026 03:17:15 GMT",
-      "desc": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub&nbsp;&nbsp;marketscreener.com"
+      "title": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment - bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUk9vTVkyaDQwaXRxSkU5Z2UxMVMzMXpkdHg0QzVjYjBqUjNUbzRfTmVxVnFWUlZPWGQ4eFJxV0haZG5RZVc5ZUc1UnhoSEVpZW5WZw?oc=5",
+      "date": "Wed, 02 Dec 2026 01:17:58 GMT",
+      "desc": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment&nbsp;&nbsp;bloomingbit"
     },
     {
       "title": "Samsung, SK Hynix Show Signs of Rebound as Jensen Huang's U.S. Congressional Hearing Looms as Key Variable - BigGo Finance",
@@ -75,98 +75,98 @@
       "desc": "Samsung, SK Hynix Show Signs of Rebound as Jensen Huang's U.S. Congressional Hearing Looms as Key Variable&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
-      "date": "Mon, 30 Nov 2026 11:23:21 GMT",
-      "desc": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "Three U.S. Indexes Rally as South Korea's Samsung, SK Hynix Shares Jump 3%-4% - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80aVRiYk9UWWVaWEtnY0NqV01MVjJRMFBEZmpIblRyVkRIQXFsdHdPaHdnYmR2ZmNMQ21qbEd3SS0xWmJ3RmFCTFR4TUhsRFk?oc=5",
+      "date": "Wed, 02 Dec 2026 00:44:40 GMT",
+      "desc": "Three U.S. Indexes Rally as South Korea's Samsung, SK Hynix Shares Jump 3%-4%&nbsp;&nbsp;매일경제"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 157.11,
-      "change": 6.62,
-      "pct": 4.4,
+      "price": 156.67,
+      "change": 6.18,
+      "pct": 4.11,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 378.53,
-      "change": 25.19,
-      "pct": 7.13,
+      "price": 378.32,
+      "change": 24.98,
+      "pct": 7.07,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 464.11,
-      "change": 39.56,
-      "pct": 9.32,
+      "price": 463.7,
+      "change": 39.16,
+      "pct": 9.22,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 62.67,
-      "change": 5.27,
-      "pct": 9.18,
+      "price": 62.54,
+      "change": 5.14,
+      "pct": 8.95,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 170.75,
-      "change": -8.52,
-      "pct": -4.75,
+      "price": 170.67,
+      "change": -8.6,
+      "pct": -4.8,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 180.74,
-      "change": 9.19,
-      "pct": 5.36,
+      "price": 179.48,
+      "change": 7.93,
+      "pct": 4.62,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 299.23,
-      "change": 24.27,
-      "pct": 8.83,
+      "price": 299.98,
+      "change": 25.02,
+      "pct": 9.1,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 350.99,
-      "change": -7.56,
-      "pct": -2.11,
+      "price": 351.19,
+      "change": -7.35,
+      "pct": -2.05,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 476.52,
-      "change": -16.33,
-      "pct": -3.31,
+      "price": 475.46,
+      "change": -17.39,
+      "pct": -3.53,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7407.33,
-      "change": 109.84,
-      "pct": 1.51,
+      "price": 7404.2,
+      "change": 106.71,
+      "pct": 1.46,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24799.43,
-      "change": 669.93,
+      "price": 24800.05,
+      "change": 670.55,
       "pct": 2.78,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 193200.0,
-      "change": 14100.0,
-      "pct": 7.87,
+      "price": 194400.0,
+      "change": 2700.0,
+      "pct": 1.41,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1260000.0,
-      "change": 150000.0,
-      "pct": 13.51,
+      "price": 1284000.0,
+      "change": 47000.0,
+      "pct": 3.8,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 280000.0,
-      "change": 11000.0,
-      "pct": 4.09,
+      "price": 272500.0,
+      "change": -9500.0,
+      "pct": -3.37,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 98700.0,
-      "change": 4000.0,
-      "pct": 4.22,
+      "price": 98200.0,
+      "change": -800.0,
+      "pct": -0.81,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 164600.0,
-      "change": 1200.0,
-      "pct": 0.73,
+      "price": 165900.0,
+      "change": 1700.0,
+      "pct": 1.04,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5284.58,
-      "change": 368.9,
-      "pct": 7.5,
+      "price": 5331.1,
+      "change": 109.93,
+      "pct": 2.11,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1327.03,
-      "change": -4.44,
-      "pct": -0.33,
+      "price": 1325.98,
+      "change": 2.0,
+      "pct": 0.15,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-01 20:12 UTC"
+  "updatedAt": "2026-12-02 06:43 UTC"
 }
