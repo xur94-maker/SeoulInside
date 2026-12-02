@@ -1,10 +1,10 @@
 {
   "globalNews": [
     {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 02 Dec 2026 04:45:43 GMT",
-      "desc": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 09:37:40 GMT",
+      "desc": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away."
     },
     {
       "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
@@ -13,31 +13,25 @@
       "desc": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
     },
     {
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 10:18:44 GMT",
+      "desc": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+    },
+    {
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 02 Dec 2026 11:10:28 GMT",
+      "desc": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+    },
+    {
       "title": "North Korea and China pledged closer ties in Kim's first state visit",
       "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 02 Dec 2026 05:04:02 GMT",
       "desc": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
-    },
-    {
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026 22:32:29 GMT",
-      "desc": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
-    },
-    {
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 02 Dec 2026 01:15:13 GMT",
-      "desc": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness."
     }
   ],
   "koreaNews": [
-    {
-      "title": "South Korea’s Inflation Eases in November - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5",
-      "date": "Tue, 01 Dec 2026 23:32:00 GMT",
-      "desc": "South Korea’s Inflation Eases in November&nbsp;&nbsp;WSJ"
-    },
     {
       "title": "Why South Korea Isn’t Afraid of an AI Reckoning - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5",
@@ -51,10 +45,16 @@
       "desc": "South Korea exports more than double in November as chip shipments surge 265%&nbsp;&nbsp;CNBC"
     },
     {
-      "title": "South Korea November exports double to record on chip boom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
-      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
-      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
+      "title": "South Korea’s Inflation Eases in November - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5",
+      "date": "Tue, 01 Dec 2026 23:32:00 GMT",
+      "desc": "South Korea’s Inflation Eases in November&nbsp;&nbsp;WSJ"
+    },
+    {
+      "title": "Bank of Korea’s every move is now a bet on AI - Asia Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemxrSzk4SW9DcVpSOHlrelh2a212YXNJUS11cEVPNkFDaXNWa3VQdFoxTXRNc29vVVJDelM4aGVMb1d2QVpGRUVzRlNIT3NMTE1UanZLczZ4Q0RUM3c2Y1psSFdLc0Y4ZE9JME5ubVBJZG80NEttMHoyenc1Ul80Yg?oc=5",
+      "date": "Wed, 02 Dec 2026 07:54:23 GMT",
+      "desc": "Bank of Korea’s every move is now a bet on AI&nbsp;&nbsp;Asia Times"
     },
     {
       "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias - Bloomberg.com",
@@ -63,10 +63,10 @@
       "desc": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias&nbsp;&nbsp;Bloomberg.com"
     },
     {
-      "title": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment - bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUk9vTVkyaDQwaXRxSkU5Z2UxMVMzMXpkdHg0QzVjYjBqUjNUbzRfTmVxVnFWUlZPWGQ4eFJxV0haZG5RZVc5ZUc1UnhoSEVpZW5WZw?oc=5",
-      "date": "Wed, 02 Dec 2026 01:17:58 GMT",
-      "desc": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment&nbsp;&nbsp;bloomingbit"
+      "title": "Memory Efficiency Raises New Questions for Samsung, SK hynix Growth - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uOFk5aTdRX3F3TnJUVi12SGpZX2tJbUM3Nk9kZy1xOHVKLThobGFSTzNjOGNjWHFWUS15cEZ1cjNUWjdvc01Pd0JHQVRobjZlRmM4?oc=5",
+      "date": "Wed, 02 Dec 2026 07:51:05 GMT",
+      "desc": "Memory Efficiency Raises New Questions for Samsung, SK hynix Growth&nbsp;&nbsp;매일경제"
     },
     {
       "title": "Samsung, SK Hynix Show Signs of Rebound as Jensen Huang's U.S. Congressional Hearing Looms as Key Variable - BigGo Finance",
@@ -75,10 +75,10 @@
       "desc": "Samsung, SK Hynix Show Signs of Rebound as Jensen Huang's U.S. Congressional Hearing Looms as Key Variable&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Three U.S. Indexes Rally as South Korea's Samsung, SK Hynix Shares Jump 3%-4% - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80aVRiYk9UWWVaWEtnY0NqV01MVjJRMFBEZmpIblRyVkRIQXFsdHdPaHdnYmR2ZmNMQ21qbEd3SS0xWmJ3RmFCTFR4TUhsRFk?oc=5",
-      "date": "Wed, 02 Dec 2026 00:44:40 GMT",
-      "desc": "Three U.S. Indexes Rally as South Korea's Samsung, SK Hynix Shares Jump 3%-4%&nbsp;&nbsp;매일경제"
+      "title": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment - bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUk9vTVkyaDQwaXRxSkU5Z2UxMVMzMXpkdHg0QzVjYjBqUjNUbzRfTmVxVnFWUlZPWGQ4eFJxV0haZG5RZVc5ZUc1UnhoSEVpZW5WZw?oc=5",
+      "date": "Wed, 02 Dec 2026 01:17:58 GMT",
+      "desc": "Samsung at 200,500 Won, SK Hynix at 1.318 Million Won as US Chip Rally Boosts Sentiment&nbsp;&nbsp;bloomingbit"
     }
   ],
   "worldStocks": [
@@ -175,25 +175,25 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 194400.0,
-      "change": 2700.0,
-      "pct": 1.41,
+      "price": 195500.0,
+      "change": 3800.0,
+      "pct": 1.98,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1284000.0,
-      "change": 47000.0,
-      "pct": 3.8,
+      "price": 1291000.0,
+      "change": 54000.0,
+      "pct": 4.37,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 272500.0,
-      "change": -9500.0,
-      "pct": -3.37,
+      "price": 273500.0,
+      "change": -8500.0,
+      "pct": -3.01,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
@@ -207,27 +207,27 @@
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 165900.0,
-      "change": 1700.0,
-      "pct": 1.04,
+      "price": 166200.0,
+      "change": 2000.0,
+      "pct": 1.22,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5331.1,
-      "change": 109.93,
-      "pct": 2.11,
+      "price": 5348.86,
+      "change": 127.69,
+      "pct": 2.45,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1325.98,
-      "change": 2.0,
-      "pct": 0.15,
+      "price": 1328.3,
+      "change": 4.32,
+      "pct": 0.33,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-02 06:43 UTC"
+  "updatedAt": "2026-12-02 12:02 UTC"
 }
