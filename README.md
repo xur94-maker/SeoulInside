@@ -699,4 +699,37 @@
 [Industry : Samsung vs. SK Hynix | The Chip War Nobody Saw Coming: How a Once-Bankrupt Underdog Quietly Dethroned the World’s Largest Memory Maker [Part 1]](https://seoulinside.substack.com/p/the-chip-war-nobody-saw-coming-how)
 
 [Jeonse 전세 (jeon-se): The Korean Housing System That Makes No Sense — Until It Does](https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing)
- 
+
+<!-- BLOG-POST-LIST:START -->
+### [K-pop New Releases (2026.12.02)](https://seoulinside.substack.com/p/k-pop-new-releases-202612) `2026.12.01`
+THE SQUAD | IVE - Renegade MV (2026.12.02)
+
+### [K-pop Boy Groups (BG) | Chart Watch (Update 2026.12.01)](https://seoulinside.substack.com/p/k-pop-boy-groups-bg-chart-watch-new) `2026.12.01`
+TOP3 | Did You Become the Adult You Dreamed of? - Meomureu , GiiiRIP - BIGBANG, REDRED - CORTIS
+
+### [K-pop Girl Groups (GG) | Chart Watch (2026.12.01)](https://seoulinside.substack.com/p/k-pop-girl-groups-gg-chart-watch) `2026.12.01`
+TOP3 | I’ll Arrest You - ILLIT, NEON - A2O, A2O LITE , With - RESCENE , Love Options - Bestie
+
+### [Cooking Rice Without Overthinking It](https://seoulinside.substack.com/p/cooking-rice-without-overthinking) `2026.11.30`
+Plain rice edition: how to cook it in an electric rice cooker, any pot with a lid, or a pressure cooker
+
+### [Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light) `2026.11.29`
+The first time I saw Monet’s paintings, I couldn’t take my eyes off the screen.
+
+### [e^(iθ) in Space [C.8]](https://seoulinside.substack.com/p/ei-in-space) `2026.11.29`
+Standing e^(iθ) up in space: a rotating plate defined by a normal and a position
+
+### [The Question Without a Subject - What I learned while translating a Korean song title into English](https://seoulinside.substack.com/p/the-question-without-a-subject-what) `2026.11.28`
+I wrote only in Korean for a long time.
+
+### [Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step) `2026.11.26`
+Part 1: What Is a Recurrence Relation?
+
+### [Korea Pulse | Memes & Issues from Korean Online Communities  (Update 2026.11.28)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from) `2026.11.25`
+Bus Stop Arrival Boards These Days , Overdose on Romance: The Lights-Out Line 1 Subway
+
+### [The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings) `2026.11.24`
+Same =, different jobs: five ways to read the equals sign
+
+> 🔄 마지막 업데이트: 2026-12-02 19:07 UTC
+<!-- BLOG-POST-LIST:END -->
