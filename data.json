@@ -1,34 +1,34 @@
 {
   "globalNews": [
     {
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 09:21:24 GMT",
+      "desc": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern."
+    },
+    {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026 23:02:31 GMT",
+      "date": "Fri, 04 Dec 2026 07:16:32 GMT",
       "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
     },
     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 01:41:18 GMT",
-      "desc": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 04:38:48 GMT",
+      "desc": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026 22:21:29 GMT",
-      "desc": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 07:12:22 GMT",
+      "desc": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
     },
     {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 01:51:56 GMT",
-      "desc": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
-    },
-    {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026 19:10:57 GMT",
-      "desc": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 04:22:31 GMT",
+      "desc": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
     }
   ],
   "koreaNews": [
@@ -51,28 +51,28 @@
       "desc": "South Korea exports more than double in November as chip shipments surge 265%&nbsp;&nbsp;CNBC"
     },
     {
-      "title": "Bank of Korea’s every move is now a bet on AI - Asia Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemxrSzk4SW9DcVpSOHlrelh2a212YXNJUS11cEVPNkFDaXNWa3VQdFoxTXRNc29vVVJDelM4aGVMb1d2QVpGRUVzRlNIT3NMTE1UanZLczZ4Q0RUM3c2Y1psSFdLc0Y4ZE9JME5ubVBJZG80NEttMHoyenc1Ul80Yg?oc=5",
-      "date": "Wed, 02 Dec 2026 07:54:23 GMT",
-      "desc": "Bank of Korea’s every move is now a bet on AI&nbsp;&nbsp;Asia Times"
+      "title": "South Korea’s Inflation Eases in November - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5",
+      "date": "Tue, 01 Dec 2026 23:32:00 GMT",
+      "desc": "South Korea’s Inflation Eases in November&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "South Korea November exports double to record on chip boom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
-      "date": "Tue, 01 Dec 2026 00:47:00 GMT",
-      "desc": "South Korea November exports double to record on chip boom&nbsp;&nbsp;Reuters"
+      "title": "South Korea Exports Extend Robust Growth Despite AI Market Rout - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmdCN3ZSV2JfOEdabk1VTm1iWDloVmtsSFoxbUM0OXNLWXJwYVRwN0RWZkRYSGRLX1RJSG96WDRDNGp6WG82YzFDNjhyRVBRUDB0eUtnUkdRdTlwVnZoUmw0TFNmMEJTOFg2SHBfQ19keGJOVnRsVzNwdVZVVm9BX3d6TjhxTFYxY24wWVlwWFg2ODNnd192ODBQbUN1ZUpxczBwWl9RaHVwOFRyYUYwdVlsSnI?oc=5",
+      "date": "Tue, 01 Dec 2026 01:47:00 GMT",
+      "desc": "South Korea Exports Extend Robust Growth Despite AI Market Rout&nbsp;&nbsp;Bloomberg.com"
     },
     {
-      "title": "South Korea's KOSPI Tops 5,600 as Samsung Electronics, SK Hynix Both Climb Over 3% - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CYkIteDZ3NjFIU0xfSy1qVGx0WDhVRVVRR3VCNFZhdlZieFpuaEx3MUpMMzdleVUyM1pZc3ZxTDJYZU1aaGYzaE1XUm5xVm9TcEQ2ZUtWUm0tbktKaEZrR2F0M01sRnAyeGotN3VmZTdxek56SFE?oc=5",
-      "date": "Fri, 04 Dec 2026 00:35:00 GMT",
-      "desc": "South Korea's KOSPI Tops 5,600 as Samsung Electronics, SK Hynix Both Climb Over 3%&nbsp;&nbsp;BigGo Finance"
+      "title": "Samsung Electronics and SK Hynix ETFs Flood Overseas Markets ... A Double-Edged Sword for South Korean Stocks - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42ck5lXzI0bWdlYS15X1c3YmFyZEhySWVPcS1RbGpmR1BXcUNJbFlSRmgyRnBac1Y2cGlCV0pGT3R6MVZxX2k3cmRWRHJ2SGs?oc=5",
+      "date": "Fri, 04 Dec 2026 08:39:45 GMT",
+      "desc": "Samsung Electronics and SK Hynix ETFs Flood Overseas Markets ... A Double-Edged Sword for South Korean Stocks&nbsp;&nbsp;매일경제"
     },
     {
-      "title": "Samsung, SK Hynix Extend Six-Day Rally as Nvidia, Micron Offer Fresh Boost - bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QV0ZHX19uX1NEbHg4UzhGYnFGSXptODhHQ3I3TUEtZzR0WlhRMjB3cGk5VlZUWHF5aXo1RlViSzlGbFNubWFXdW0tZDN0N20xTzVhMw?oc=5",
-      "date": "Thu, 03 Dec 2026 13:20:27 GMT",
-      "desc": "Samsung, SK Hynix Extend Six-Day Rally as Nvidia, Micron Offer Fresh Boost&nbsp;&nbsp;bloomingbit"
+      "title": "Amazon's Trainium4 to Use HBM4; Company Said in Talks With Samsung, SK Hynix for Supply - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwcmhkb2V0TkxlUVBYREUxdGJ4TzRCeFhOeTlTdXVMTU8xT3FYcVh4RmJyTjN2alpnbHVuQVFwc2Zhdm1nbkx2WUYyS3BQZHkzQTBIQm9aQnowWHZxamdJeEFfY0JUZmVCR0FPLWd0Yngwak9RQVE?oc=5",
+      "date": "Fri, 04 Dec 2026 09:35:00 GMT",
+      "desc": "Amazon's Trainium4 to Use HBM4; Company Said in Talks With Samsung, SK Hynix for Supply&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub - marketscreener.com",
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 196000.0,
-      "change": 500.0,
-      "pct": 0.26,
+      "price": 188800.0,
+      "change": -6700.0,
+      "pct": -3.43,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1310000.0,
-      "change": 19000.0,
-      "pct": 1.47,
+      "price": 1253000.0,
+      "change": -38000.0,
+      "pct": -2.94,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 275500.0,
-      "change": 2000.0,
-      "pct": 0.73,
+      "price": 269500.0,
+      "change": -4000.0,
+      "pct": -1.46,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 99800.0,
-      "change": 1600.0,
-      "pct": 1.63,
+      "price": 97900.0,
+      "change": -300.0,
+      "pct": -0.31,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 165500.0,
-      "change": -700.0,
-      "pct": -0.42,
+      "price": 162200.0,
+      "change": -4000.0,
+      "pct": -2.41,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5408.67,
-      "change": 59.81,
-      "pct": 1.12,
+      "price": 5241.55,
+      "change": -107.31,
+      "pct": -2.01,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1315.32,
-      "change": -10.26,
-      "pct": -0.77,
+      "price": 1322.62,
+      "change": -2.96,
+      "pct": -0.22,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-04 03:45 UTC"
+  "updatedAt": "2026-12-04 10:53 UTC"
 }
