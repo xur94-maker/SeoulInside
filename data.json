@@ -1,9 +1,15 @@
 {
   "globalNews": [
     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 05 Dec 2026 21:02:42 GMT",
+      "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
+    {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026 17:18:22 GMT",
+      "date": "Sat, 05 Dec 2026 20:30:55 GMT",
       "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
@@ -13,22 +19,16 @@
       "desc": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026 12:28:39 GMT",
+      "date": "Sat, 05 Dec 2026 19:04:15 GMT",
       "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026 06:05:38 GMT",
-      "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026 03:48:08 GMT",
-      "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
     }
   ],
   "koreaNews": [
@@ -39,10 +39,10 @@
       "desc": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "South Korea’s Russia Policy Starts With North Korea - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlqWm5SNkhCRnJQeERJa0FrU0hKc0NrbTVzSUdDbGNGck1Na3g4OFJhN1JJOTZHOHpKekxEYTVsUENjWVhQdUNfNTFmS3d1dkkyX1VOdWpyR2JldVJXNW4tYVJpeUpJZXZ2WHg2RWdwZl9XOHh5eEtXN0xwZTNVc3Z2OA?oc=5",
-      "date": "Fri, 04 Dec 2026 15:11:14 GMT",
-      "desc": "South Korea’s Russia Policy Starts With North Korea&nbsp;&nbsp;Korea Economic Institute of America -"
+      "title": "Why South Korea’s Rising Birth Rate May Not Last - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT291NDdSQlpFZ0p6aUswaG5UVlNvc0M1bUlMeWtwT1g1MUh2RTdGTHZpQnVfYVRXOWt1ekE1amZ5NEhRSHM2YTUzMlJLQ0ZWZXNkZ3lKakVLbC1sYndyUTlta1ZzRmlWQS11SHdnbkN6WGJ1MnNCcFVxay1UQU0?oc=5",
+      "date": "Thu, 03 Dec 2026 21:19:22 GMT",
+      "desc": "Why South Korea’s Rising Birth Rate May Not Last&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
       "title": "Nikkei: South Korea's Per-Capita GDP Beats Japan for 3rd Straight Year — \"Now It's Japan's Turn to Prepare\" - BigGo Finance",
@@ -75,10 +75,10 @@
       "desc": "Samsung, SK Hynix Show Signs of Rebound as Jensen Huang's U.S. Congressional Hearing Looms as Key Variable&nbsp;&nbsp;BigGo Finance"
     },
     {
-      "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
-      "date": "Mon, 30 Nov 2026 11:23:21 GMT",
-      "desc": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcE5rbV9BLTVlNTBTRW1oeWZ6ajZIWTlpbjJQcUk4c29nU1NxSnZITk4tWnRla1NodHFTTkhiTUJaTDVLTEpSdTRLWEExMTh6M1hkZ0tHR05QWWQ3c1RqSnpnWlp3cnhsZlhPNHI2dDdtTFp6M19yVWJybzc1dWFxT2JQZnotT3EzdkIxU2V2RnNMS01USEZhbGktcmZ6MzBCT1RNSGR3aHZGc201WWNEYnQ2aXI1ZjQ?oc=5",
+      "date": "Tue, 01 Dec 2026 03:17:15 GMT",
+      "desc": "Samsung, SK hynix Set to Join New South Korean Semiconductor Hub&nbsp;&nbsp;marketscreener.com"
     }
   ],
   "worldStocks": [
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-05 17:51 UTC"
+  "updatedAt": "2026-12-05 21:38 UTC"
 }
