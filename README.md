@@ -701,8 +701,8 @@
 [Jeonse 전세 (jeon-se): The Korean Housing System That Makes No Sense — Until It Does](https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing)
 
 <!-- BLOG-POST-LIST:START -->
-### [K-pop New Releases (2026.12.02)](https://seoulinside.substack.com/p/k-pop-new-releases-202612) `2026.12.01`
-THE SQUAD | IVE - Renegade MV (2026.12.02)
+### [K-pop New Releases (2026.12.04)](https://seoulinside.substack.com/p/k-pop-new-releases-202612) `2026.12.01`
+Love is Blind (Feat. Jung Kook of BTS), THE SQUAD | IVE - Renegade MV (2026.12.02), aespa “KISS N TELL”
 
 ### [K-pop Boy Groups (BG) | Chart Watch (Update 2026.12.01)](https://seoulinside.substack.com/p/k-pop-boy-groups-bg-chart-watch-new) `2026.12.01`
 TOP3 | Did You Become the Adult You Dreamed of? - Meomureu , GiiiRIP - BIGBANG, REDRED - CORTIS
@@ -725,11 +725,11 @@ I wrote only in Korean for a long time.
 ### [Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step) `2026.11.26`
 Part 1: What Is a Recurrence Relation?
 
-### [Korea Pulse | Memes & Issues from Korean Online Communities  (Update 2026.11.28)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from) `2026.11.25`
-Bus Stop Arrival Boards These Days , Overdose on Romance: The Lights-Out Line 1 Subway
+### [Korea Pulse | Memes & Issues from Korean Online Communities  (Update 2026.12.03)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from) `2026.11.25`
+Some Small Company CEO Just Improvised a Work, Overdose on Romance: The Lights-Out Line 1 Subway
 
 ### [The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings) `2026.11.24`
 Same =, different jobs: five ways to read the equals sign
 
-> 🔄 마지막 업데이트: 2026-12-02 19:07 UTC
+> 🔄 마지막 업데이트: 2026-12-06 04:48 UTC
 <!-- BLOG-POST-LIST:END -->
