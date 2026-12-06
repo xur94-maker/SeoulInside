@@ -1,5 +1,15 @@
- 
-<!-- POSTS:START -->
+  
+# Sitemap - 2026 - Seoul Inside
+
+[One Rotating Point, Eight Posts: A Guide to the e^(it) Series](https://seoulinside.substack.com/p/one-rotating-point-eight-posts-a)
+
+[K-pop New Releases (2026.12.04)](https://seoulinside.substack.com/p/k-pop-new-releases-202612)
+
+[K-pop Boy Groups (BG) | Chart Watch (Update 2026.12.01)](https://seoulinside.substack.com/p/k-pop-boy-groups-bg-chart-watch-new)
+
+[K-pop Girl Groups (GG) | Chart Watch (2026.12.01)](https://seoulinside.substack.com/p/k-pop-girl-groups-gg-chart-watch)
+
+[Cooking Rice Without Overthinking It](https://seoulinside.substack.com/p/cooking-rice-without-overthinking)
 
 [Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light)
 
@@ -9,7 +19,7 @@
 
 [Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step)
 
-[Korea Pulse | Memes & Issues from Korean Online Communities (Update 2026.11.28)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from)
+[Korea Pulse | Memes & Issues from Korean Online Communities (Update 2026.12.06)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from)
 
 [The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings)
 
@@ -17,7 +27,7 @@
 
 [Did Interest Rates Move Seoul Home Prices? 22 Years Through Sales, Jeonse, and Loan Rates (Nov 2003 – Oct 2026) [I.9]](https://seoulinside.substack.com/p/did-interest-rates-move-seoul-home)
 
-[A Mathematical Stroll Starting from (x+y)² | From Pascal’s Triangle to the Normal Distribution and Entropy [B.1]](https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from)
+[A Mathematical Stroll Starting from (x+y)² | From Pascal’s Triangle to the Normal Distribution and Entropy [R.0]](https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from)
 
 [Jeonse and Interest Rates: How Did Seoul Apartment Jeonse Prices Move Relative to the Policy Rate and Loan Rates, and With What Lag? (2003.11–2026.10) [I.8]](https://seoulinside.substack.com/p/jeonse-and-interest-rates-how-did)
 
@@ -39,9 +49,9 @@
 
 [How to Get Your Substack Listed on Google Search](https://seoulinside.substack.com/p/how-to-get-your-substack-listed-on)
 
-[K-pop Boy Groups (BG) | Chart Watch, New Releases & Idol News (Update 2026.11.29)](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111)
+[K-pop Boy Groups (BG) | Chart Watch, New Releases & Idol News (2026.11)](https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111)
 
-[K-pop Girl Groups (GG) | Chart Watch, New Releases & Idol News (2026.11.25)](https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart)
+[K-pop Girl Groups (GG) | Chart Watch, New Releases & Idol News (2026.11)](https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart)
 
 [Why Does Inflation Happen? [i.4]](https://seoulinside.substack.com/p/why-does-inflation-happen)
 
@@ -117,7 +127,7 @@
 
 [Symmetry and Ratios in Cubic Functions — Why Does This Happen? [S.3]](https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions)
 
-[The Three-Body (and N-Body) Problem: Concepts and Formulas](https://seoulinside.substack.com/p/the-three-body-and-n-body-problem)
+[The Three-Body (and N-Body) Problem: Concepts and Formulas [S.13]](https://seoulinside.substack.com/p/the-three-body-and-n-body-problem)
 
 [Chaos Theory: Concepts and Formulas [S.12]](https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas)
 
@@ -701,39 +711,4 @@
 
 [Jeonse 전세 (jeon-se): The Korean Housing System That Makes No Sense — Until It Does](https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing)
 
-<!-- BLOG-POST-LIST:START -->
-### [K-pop New Releases (2026.12.04)](https://seoulinside.substack.com/p/k-pop-new-releases-202612) `2026.12.01`
-Love is Blind (Feat. Jung Kook of BTS), THE SQUAD | IVE - Renegade MV (2026.12.02), aespa “KISS N TELL”
-
-### [K-pop Boy Groups (BG) | Chart Watch (Update 2026.12.01)](https://seoulinside.substack.com/p/k-pop-boy-groups-bg-chart-watch-new) `2026.12.01`
-TOP3 | Did You Become the Adult You Dreamed of? - Meomureu , GiiiRIP - BIGBANG, REDRED - CORTIS
-
-### [K-pop Girl Groups (GG) | Chart Watch (2026.12.01)](https://seoulinside.substack.com/p/k-pop-girl-groups-gg-chart-watch) `2026.12.01`
-TOP3 | I’ll Arrest You - ILLIT, NEON - A2O, A2O LITE , With - RESCENE , Love Options - Bestie
-
-### [Cooking Rice Without Overthinking It](https://seoulinside.substack.com/p/cooking-rice-without-overthinking) `2026.11.30`
-Plain rice edition: how to cook it in an electric rice cooker, any pot with a lid, or a pressure cooker
-
-### [Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light) `2026.11.29`
-The first time I saw Monet’s paintings, I couldn’t take my eyes off the screen.
-
-### [e^(iθ) in Space [C.8]](https://seoulinside.substack.com/p/ei-in-space) `2026.11.29`
-Standing e^(iθ) up in space: a rotating plate defined by a normal and a position
-
-### [The Question Without a Subject - What I learned while translating a Korean song title into English](https://seoulinside.substack.com/p/the-question-without-a-subject-what) `2026.11.28`
-I wrote only in Korean for a long time.
-
-### [Recurrence Relations Step by Step: From Bank Accounts and Game Characters to Stability and Applications [S.5]](https://seoulinside.substack.com/p/recurrence-relations-step-by-step) `2026.11.26`
-Part 1: What Is a Recurrence Relation?
-
-### [Korea Pulse | Memes & Issues from Korean Online Communities  (Update 2026.12.03)](https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from) `2026.11.25`
-Some Small Company CEO Just Improvised a Work, Overdose on Romance: The Lights-Out Line 1 Subway
-
-### [The Equals Sign Has Five Readings: Calculation, Sameness, Definition, Assignment, and Question [S.1]](https://seoulinside.substack.com/p/the-equals-sign-has-five-readings) `2026.11.24`
-Same =, different jobs: five ways to read the equals sign
-
-> 🔄 마지막 업데이트: 2026-12-06 04:48 UTC
->
-> 
-<!-- BLOG-POST-LIST:END -->
-<!-- POSTS:END -->
+ 
