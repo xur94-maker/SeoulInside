@@ -1,4 +1,5 @@
  
+<!-- POSTS:START -->
 
 [Following Monet, Following the Light](https://seoulinside.substack.com/p/following-monet-following-the-light)
 
@@ -732,4 +733,7 @@ Some Small Company CEO Just Improvised a Work, Overdose on Romance: The Lights-O
 Same =, different jobs: five ways to read the equals sign
 
 > 🔄 마지막 업데이트: 2026-12-06 04:48 UTC
+>
+> 
 <!-- BLOG-POST-LIST:END -->
+<!-- POSTS:END -->
