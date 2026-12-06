@@ -29,4 +29,6 @@ https://github.com/xur94-maker/SeoulInside/blob/main/list.md
 #latest
 https://github.com/xur94-maker/SeoulInside/blob/main/latest.md
 
+#README
+https://github.com/xur94-maker/SeoulInside/blob/main/README.md
  
