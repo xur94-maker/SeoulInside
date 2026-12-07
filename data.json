@@ -1,42 +1,60 @@
 {
   "globalNews": [
     {
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 01:32:32 GMT",
-      "desc": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 11:46:54 GMT",
+      "desc": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
     },
     {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 00:45:21 GMT",
+      "date": "Mon, 07 Dec 2026 10:49:32 GMT",
       "desc": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
     },
     {
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 13:04:25 GMT",
-      "desc": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 18:02:44 GMT",
-      "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 10:47:52 GMT",
+      "desc": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
     },
     {
       "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 16:45:33 GMT",
+      "date": "Mon, 07 Dec 2026 09:27:38 GMT",
       "desc": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+    },
+    {
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 11:28:46 GMT",
+      "desc": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
     }
   ],
   "koreaNews": [
+    {
+      "title": "Chip boom masks broader economic slowdown - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDRaWmxfakZ0cEZsRUo4WUtVNXlWeGpQRUtUeGs5M1U3aXlaNXR5Y1ZtNnNKZUdzVUVsd1JnRFlxRnZBblZzM0htUTI1bGJpcktfcnh5MU81Z1d6bUxyeUswOUJtZWNyeTUwSFY0MUxTdXlwWnlFdURIdmFaSUJZc1hxV2EzS1BQZUJpV05RNTZQYmtQTG5RNTZR?oc=5",
+      "date": "Mon, 07 Dec 2026 07:58:45 GMT",
+      "desc": "Chip boom masks broader economic slowdown&nbsp;&nbsp;Korea JoongAng Daily"
+    },
     {
       "title": "OECD raises South Korea's growth forecast to 3.8% - upi",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVmtRM19wdmJOOWk2c0xjWW5UdWROR1NUR3dnWkFFbEhta2owSHNjazYzZXEwVC0wQmYyeXN0R2Qybk1PdjROSXhHTEJfWEhBc2lINk1NNERTbS1KaW9xNy03UEpIZng4VVVmdkJRT1lHSnN1STdiRS12clZHSXZ0WmNXZjRiX29ZN2plZDdTSdIBlAFBVV95cUxNMG5kSmxkTEo4NkRnYkkyNUt5M1I5V3gyWmszeHU5YzI4Q2ZYSXIzR20tWjVCTE1SQndoRUhuNUdiZU9ScG1OSGo2VVVwU0k4YW5tZ2RoNE1TUFpjNjlxd1ZhTDRBWWlsc3Zfd2VhMGJJdHp4cVlJcGo0X3VjWmlXN3BWcXozdE85Z1dLR0hJV1FRX3NM?oc=5",
       "date": "Sun, 06 Dec 2026 22:21:03 GMT",
       "desc": "OECD raises South Korea's growth forecast to 3.8%&nbsp;&nbsp;upi"
+    },
+    {
+      "title": "S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct - Yonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hdTg0YThIM21FcExyWWVVVHVaeU8xN090c1BYUVZuQngwUDhXVjYxeExEV2tNLURLNHR2TGl2Tm1pdjVrVVpfQW5pUUlkNUkzMzFVeUpTMk9BZw?oc=5",
+      "date": "Mon, 07 Dec 2026 05:28:42 GMT",
+      "desc": "S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct&nbsp;&nbsp;Yonhap News Agency"
+    },
+    {
+      "title": "South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzRThBTTNLLVp3NzhxbkFjOXh1dl9NV0x3MlZObTlwVk15eUt3QXhjNy1ta0Y0b2Y5clpSRU9mWWNrMlZnejlfdnVHMDRVOXBwOFNj?oc=5",
+      "date": "Mon, 07 Dec 2026 08:35:26 GMT",
+      "desc": "South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors&nbsp;&nbsp;매일경제"
     },
     {
       "title": "Seoul’s quiet pushback against Washington's economic coercion - East Asia Forum",
@@ -45,40 +63,22 @@
       "desc": "Seoul’s quiet pushback against Washington's economic coercion&nbsp;&nbsp;East Asia Forum"
     },
     {
-      "title": "South Korea's KERI Forecasts 3.9% Growth Next Year, but Just 1.6% Excluding Semiconductors as Concentration Deepens - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50Z3pCVFkxTFpMQUNvc3gtNkVlckhfbUt3UGJIclhHWjFVTENuMGJJNHlMaWFsaFJjblNEOG1HTFdHMzlGcU0xTjZKeHNWMFp0NnV3RkVab2l0czZiSktUVzk2Z2Z5YWF4cUwzTzl5OWc0d1llTkE?oc=5",
-      "date": "Mon, 07 Dec 2026 01:56:00 GMT",
-      "desc": "South Korea's KERI Forecasts 3.9% Growth Next Year, but Just 1.6% Excluding Semiconductors as Concentration Deepens&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "South Korea’s 2027 Growth Forecasts Diverge by 1.3 Percentage Points - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90T2lWcExGWE5FNTBZWVN5TWhYcTRGXzlfeHlsWE4tWTFsNm95NnhsMW51R1lfdmxKaTFOSnhNQmV3MjI1eExuRm8xMEVDN2VDOUdGMHRpamdKdGZjOHhyd3llWW9GMUhsZVplNzVtaHMzRWIz?oc=5",
-      "date": "Mon, 07 Dec 2026 01:02:29 GMT",
-      "desc": "South Korea’s 2027 Growth Forecasts Diverge by 1.3 Percentage Points&nbsp;&nbsp;Businesskorea"
-    },
-    {
-      "title": "Why South Korea’s Rising Birth Rate May Not Last - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT291NDdSQlpFZ0p6aUswaG5UVlNvc0M1bUlMeWtwT1g1MUh2RTdGTHZpQnVfYVRXOWt1ekE1amZ5NEhRSHM2YTUzMlJLQ0ZWZXNkZ3lKakVLbC1sYndyUTlta1ZzRmlWQS11SHdnbkN6WGJ1MnNCcFVxay1UQU0?oc=5",
-      "date": "Thu, 03 Dec 2026 21:19:22 GMT",
-      "desc": "Why South Korea’s Rising Birth Rate May Not Last&nbsp;&nbsp;Korea Economic Institute of America -"
-    },
-    {
-      "title": "Samsung and SK Hynix Profits Will Grow... Just Hold On a Little Longer - 조선일보",
+      "title": "Samsung and SK Hynix Earnings Rise, So Endure a Little Longer - 조선일보",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjNqSmxoWWV6SzRrRUJPaEV2N1RHRDFHY0hPVV9DRjh0WGdZVDhVX3d4WVRtRVhwRXNSZG5kREx2YklvZEFaLVh4MUVlLXZKOGZfMzFDUENuYmFlRm00QkUxNWctVU9vUU90bnpteFdNMHZuVldmTUNwMFNLbFJFczNRc3FzZTg?oc=5",
-      "date": "Mon, 07 Dec 2026 00:07:30 GMT",
-      "desc": "Samsung and SK Hynix Profits Will Grow... Just Hold On a Little Longer&nbsp;&nbsp;조선일보"
+      "date": "Mon, 07 Dec 2026 03:34:37 GMT",
+      "desc": "Samsung and SK Hynix Earnings Rise, So Endure a Little Longer&nbsp;&nbsp;조선일보"
+    },
+    {
+      "title": "South Korea's Jeonnam-Gwangju City Recruits Samsung, SK Veterans to Oversee $608 Billion Semiconductor Fab Build - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FbHhBTS1OUmpVQmtfRV9jemxjQUpscmFtUmJCajhIRFR0WjlwbTctOEVIRHZPRTBjOHVzdHo5NlZWWlp4elVxTVh2U0o1cEJMUmdBTFZnWUZadnhraERCOHhUVzZpakQ0WDN5VTNWX193Z1JSNGc?oc=5",
+      "date": "Mon, 07 Dec 2026 05:55:00 GMT",
+      "desc": "South Korea's Jeonnam-Gwangju City Recruits Samsung, SK Veterans to Oversee $608 Billion Semiconductor Fab Build&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Samsung, SK hynix Executives Receive Korea's Highest Industrial Honor - THE ELEC, Korea Electronics Industry Media",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rU25RTGtCN3RPb2tRZXpXSXdKU0xGV2l0aFAxUVpaak5ZUEY5UnRZSkFtLUdGamdTclJHamRZcUNWRXpkWnAwWTFVRU1IVER3RFV1OWF0dHFybWxldm0yTU9PNnpvZHM?oc=5",
       "date": "Sat, 05 Dec 2026 13:17:15 GMT",
       "desc": "Samsung, SK hynix Executives Receive Korea's Highest Industrial Honor&nbsp;&nbsp;THE ELEC, Korea Electronics Industry Media"
-    },
-    {
-      "title": "Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTTUtTYXAtMC1aWENyZUdmelQ5LTJObFdRaVVtemx1UjFGUWJRN0h5R29aWjlhN3ROaEJpVmxWT2ROeFFfSmxQdHF6azk0cXM?oc=5",
-      "date": "Mon, 07 Dec 2026 02:28:42 GMT",
-      "desc": "Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won&nbsp;&nbsp;매일경제"
     }
   ],
   "worldStocks": [
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 186400.0,
-      "change": -14600.0,
-      "pct": -7.26,
+      "price": 185500.0,
+      "change": -15500.0,
+      "pct": -7.71,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1236000.0,
-      "change": -101000.0,
-      "pct": -7.55,
+      "price": 1234000.0,
+      "change": -103000.0,
+      "pct": -7.7,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 269000.0,
-      "change": -11000.0,
-      "pct": -3.93,
+      "price": 268000.0,
+      "change": -12000.0,
+      "pct": -4.29,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 100500.0,
-      "change": 1500.0,
-      "pct": 1.52,
+      "price": 100000.0,
+      "change": 1000.0,
+      "pct": 1.01,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 162400.0,
-      "change": -7200.0,
-      "pct": -4.25,
+      "price": 161300.0,
+      "change": -8300.0,
+      "pct": -4.89,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5247.47,
-      "change": -270.8,
-      "pct": -4.91,
+      "price": 5223.94,
+      "change": -294.33,
+      "pct": -5.33,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1316.28,
-      "change": -0.11,
-      "pct": -0.01,
+      "price": 1312.78,
+      "change": -3.61,
+      "pct": -0.27,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-07 02:58 UTC"
+  "updatedAt": "2026-12-07 12:26 UTC"
 }
