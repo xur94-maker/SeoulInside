@@ -1,0 +1,66 @@
+name: Generate sitemap
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - sitemap.xml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # needed for per-file last-modified dates
+
+      - name: Build sitemap.xml
+        run: |
+          python3 - <<'PY'
+          import subprocess, pathlib
+          from urllib.parse import quote
+          from xml.sax.saxutils import escape
+
+          # ===== Edit these =====
+          BASE = "https://xur94-maker.github.io/SeoulInside/"   # your site root, keep trailing slash
+          EXCLUDE_PREFIXES = ("google",)      # e.g. Search Console verification files
+          EXCLUDE_CONTAINS = ("Backup", "Old")  # skip backup/old versions
+          # ======================
+
+          urls = []
+          for p in sorted(pathlib.Path(".").glob("*.html")):
+              name = p.name
+              if name.startswith(EXCLUDE_PREFIXES):
+                  continue
+              if any(s in name for s in EXCLUDE_CONTAINS):
+                  continue
+              last = subprocess.run(
+                  ["git", "log", "-1", "--format=%cs", "--", name],
+                  capture_output=True, text=True
+              ).stdout.strip()
+              loc = BASE if name == "index.html" else BASE + quote(name)
+              urls.append((loc, last))
+
+          lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+          for loc, last in urls:
+              lines.append("  <url>")
+              lines.append(f"    <loc>{escape(loc)}</loc>")
+              if last:
+                  lines.append(f"    <lastmod>{last}</lastmod>")
+              lines.append("  </url>")
+          lines.append("</urlset>")
+          pathlib.Path("sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          print(f"{len(urls)} URLs written")
+          PY
+
+      - name: Commit sitemap.xml if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          git diff --cached --quiet || (git commit -m "Update sitemap.xml" && git push)
