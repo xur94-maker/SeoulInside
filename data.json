@@ -1,6 +1,12 @@
 {
   "globalNews": [
     {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 13:44:12 GMT",
+      "desc": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+    },
+    {
       "title": "Two years after Assad, optimism gives way to realism in Syria",
       "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 08 Dec 2026 05:53:15 GMT",
@@ -9,29 +15,35 @@
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 03:23:34 GMT",
+      "date": "Tue, 08 Dec 2026 12:18:11 GMT",
       "desc": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
     },
     {
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 01:09:29 GMT",
-      "desc": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair."
+      "date": "Tue, 08 Dec 2026 10:17:17 GMT",
+      "desc": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
     },
     {
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 04:19:33 GMT",
-      "desc": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
-    },
-    {
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 05:00:20 GMT",
-      "desc": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed."
+      "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 13:39:51 GMT",
+      "desc": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire."
     }
   ],
   "koreaNews": [
+    {
+      "title": "2026 China-South Korea (Yancheng) Industrial Park Economic and Trade Cooperation Exchange Conference Held - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3QwbGZQbGlnSXlELWtiajZBYXhSYXJnMjFWaHEyQzBxbWZVaFNQeDdBRDNOZHdMWV9NNzRUOXd4UWxLM3BWNXVYdm9HMlBhWGg3U3dNS2Y1T3BWdHdVU0lObDFSUjlYQ1FMSGVMQ0txS2s3aDhLbVlQNG15MlZJLUFpc05oR2NKN1VEaTMzVmdRVG5IZFlPSXEzcDU?oc=5",
+      "date": "Tue, 08 Dec 2026 11:13:00 GMT",
+      "desc": "2026 China-South Korea (Yancheng) Industrial Park Economic and Trade Cooperation Exchange Conference Held&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "title": "Korean economy continues to expand on AI-related investment: KDI - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazFfSzNmSzFBYThZWUtLZUprWndEaE4yMVpaWmZ1aDZDVTZTLV9fd1R1cGhLMVkxdU1sTGpCQVUwM1JUWGRUeDVGV04tVm5wR21nMEZxMjBKbXpRRlA0YXZZQWxwbTJ0eDJ1LWVLUnJpNzRCU29JUFJHM3c4ZzJGN2NSSVNxeEx2TXFVdGJsa0xhSVdBbHUtenZZRndSaFh5NnUwaUhKUmZ2Rzh5bXY1WlNvcDZPQQ?oc=5",
+      "date": "Tue, 08 Dec 2026 05:42:10 GMT",
+      "desc": "Korean economy continues to expand on AI-related investment: KDI&nbsp;&nbsp;Korea JoongAng Daily"
+    },
     {
       "title": "South Korean Factories Race to Wire America’s Data Centers - Korea Economic Institute of America -",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUE5SYnEyVVVrUldIU3pNTjJpUENpYTlSdzA1ZnNIYWlaX3d5ZjQ4ejUtQ1RZbS1VWnlSNDRuMkhKY1B4bnJWOS1mNW94OTI0ZjB2T01XNm5LSlZPYWFSYzhfZ3BIcENENE1QdndZbmZvbV96WVQ4NS1ZQ0RILU1XVWtrQzJLZGpDbmtraw?oc=5",
@@ -39,28 +51,16 @@
       "desc": "South Korean Factories Race to Wire America’s Data Centers&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
-      "title": "South Korea Marks 30 Years of OECD Membership With Mixed Results - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmVDU2FvX2Z4bFBtLUxEX1Q5MlJpR1ozVzYxZ3hkSmFwMy1WaFNRa0xVWmdBRzVlbnhpYk1NNUFiNlpBMEp2TllRLU5rc0VJS0VOLW9EVHRvRGJiWnJyekl5QUg4czZnRmZMTm5MVS1xZjUzeWlua01OZEhORTNjbUgyRjROYXEw?oc=5",
-      "date": "Tue, 08 Dec 2026 06:06:03 GMT",
-      "desc": "South Korea Marks 30 Years of OECD Membership With Mixed Results&nbsp;&nbsp;조선일보"
-    },
-    {
-      "title": "South Korea Climbs to Joint 7th From 17th in OECD Economic and Innovation Ranking 30 Years After Joining; Productivity Still Lags - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWaXAwcUlfYXllZkc5V1RBSEw0WDFKUmNKYkcxZWVIcl9Rc0xCdWRMREEyRkhSNl8zSGlydzhRS0dVOEcxOFp0QmduT1hEcFFGenNaU1E5cGZoS2lSWGlEN19MVG9tMm1FMUlmUVVQanVOY0hJekE?oc=5",
-      "date": "Tue, 08 Dec 2026 02:55:00 GMT",
-      "desc": "South Korea Climbs to Joint 7th From 17th in OECD Economic and Innovation Ranking 30 Years After Joining; Productivity Still Lags&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "S. Korean economy continues to expand on AI-related investment: KDI - Yonhap News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43V2FfZS1lVjJKcVZqeW0yem1pLW9FZ05yejFYLVZGeWtRekRoVE02MmhXREg5WWJGSUZncFVGNEVWZ1ZRcTJiNkE4eURoVmFUbGlkaVZ2Z1FCQQ?oc=5",
-      "date": "Tue, 08 Dec 2026 03:00:20 GMT",
-      "desc": "S. Korean economy continues to expand on AI-related investment: KDI&nbsp;&nbsp;Yonhap News Agency"
-    },
-    {
       "title": "South Korea’s per capita income set to top $50,000 in 2027 - KED Global",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jZUF6c2dvRktWVmhRYjJ1R0UwbHVscFNQLWlKVjFmaDRWLV9pRHNRbEx5SjlHNExkdENEc0dBekpxT04tVWNZNXE4WHNuTUFEcjFvVUtJb3pCRWh0RWFqRHB2eDRhVm9ObUE?oc=5",
-      "date": "Tue, 08 Dec 2026 01:37:20 GMT",
+      "date": "Tue, 08 Dec 2026 13:37:22 GMT",
       "desc": "South Korea’s per capita income set to top $50,000 in 2027&nbsp;&nbsp;KED Global"
+    },
+    {
+      "title": "South Korea's GDP Grows 2.6-Fold in 30 Years of OECD Membership - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmVDU2FvX2Z4bFBtLUxEX1Q5MlJpR1ozVzYxZ3hkSmFwMy1WaFNRa0xVWmdBRzVlbnhpYk1NNUFiNlpBMEp2TllRLU5rc0VJS0VOLW9EVHRvRGJiWnJyekl5QUg4czZnRmZMTm5MVS1xZjUzeWlua01OZEhORTNjbUgyRjROYXEw?oc=5",
+      "date": "Tue, 08 Dec 2026 06:49:24 GMT",
+      "desc": "South Korea's GDP Grows 2.6-Fold in 30 Years of OECD Membership&nbsp;&nbsp;조선일보"
     },
     {
       "title": "Samsung, SK Hynix face fresh pressure as US proposes new tariffs - digitimes",
@@ -77,7 +77,7 @@
     {
       "title": "Semiconductor ETFs Rebalance Samsung Electronics, SK Hynix Stakes on Index Rule Change, Price Appeal - bloomingbit",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1STnF5TkRucDZ2dWdaRFNlR1JyYTZfLUxNTzZlWVpmQVN2aU5RclVQYzQzb1prRXM5WXRFcGZON0UtTVlEMURQclA0NWlJU3JlazhydQ?oc=5",
-      "date": "Tue, 08 Dec 2026 07:14:08 GMT",
+      "date": "Tue, 08 Dec 2026 07:19:00 GMT",
       "desc": "Semiconductor ETFs Rebalance Samsung Electronics, SK Hynix Stakes on Index Rule Change, Price Appeal&nbsp;&nbsp;bloomingbit"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1320.37,
-      "change": 4.46,
-      "pct": 0.34,
+      "price": 1319.24,
+      "change": 3.33,
+      "pct": 0.25,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-08 07:23 UTC"
+  "updatedAt": "2026-12-08 13:50 UTC"
 }
