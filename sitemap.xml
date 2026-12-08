@@ -1,1781 +1,631 @@
-This XML file does not appear to have any style information associated with it. The document tree is shown below.
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url>
-<loc>https://seoulinside.substack.com/archive</loc>
-<changefreq>daily</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/about</loc>
-<changefreq>weekly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/k-pop-new-releases-202612</loc>
-<lastmod>2026-12-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/k-pop-boy-groups-bg-chart-watch-new</loc>
-<lastmod>2026-12-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/k-pop-girl-groups-gg-chart-watch</loc>
-<lastmod>2026-12-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/cooking-rice-without-overthinking</loc>
-<lastmod>2026-11-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/following-monet-following-the-light</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/ei-in-space</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-question-without-a-subject-what</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/recurrence-relations-step-by-step</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/korea-pulse-memes-and-issues-from</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-equals-sign-has-five-readings</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20261123-a-39-growth-forecast</loc>
-<lastmod>2026-11-22</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/did-interest-rates-move-seoul-home</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-mathematical-stroll-starting-from</loc>
-<lastmod>2026-11-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/jeonse-and-interest-rates-how-did</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/melon-chart-upset-or-just-fun</loc>
-<lastmod>2026-11-18</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/esteemed-fellow-substack-writers</loc>
-<lastmod>2026-11-16</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20261116-recent-issues-in-korea</loc>
-<lastmod>2026-11-18</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-3d-random-walk-under-gravity-what</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-drunken-sailor-walks-in-3d</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/22-years-of-seoul-jeonse-m2-the-gangnam</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/linear-algebra-and-its-applications</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/sigma-and-integral-what-a-sum-of</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/how-to-get-your-substack-listed-on</loc>
-<lastmod>2026-11-15</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2026111</loc>
-<lastmod>2026-12-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-gg-js-von-2026111-chart</loc>
-<lastmod>2026-12-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/why-does-inflation-happen</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-does-it-feel-like-to-add-complex</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-73d</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-d5d</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/seoul-housing-prices-and-m2-money</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow-21d</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-m2-archive-part-25</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-deflation-archive-part-2</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-photo-for-your-poem-free-to-use</loc>
-<lastmod>2026-10-17</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-hyperinflation-archive-part-1</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-quadratic-function-and-one-very</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/same-x-c-completely-different-creature</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/quadratic-functions-revisited-much</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/why-do-we-learn-matrices-in-textbooks</loc>
-<lastmod>2026-10-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/is-urban-growth-entropy-or-a-random</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-2-percent-target-in-the-face</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/complex-functions-made-easy-to-follow</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/on-magnetism-charge-field-monopoles</loc>
-<lastmod>2026-10-11</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/an-introduction-to-the-navierstokes</loc>
-<lastmod>2026-10-10</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/an-introduction-to-the-yangmills</loc>
-<lastmod>2026-10-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/riemann-hypothesis-what-does-res</loc>
-<lastmod>2026-10-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/p-vs-np-the-missing-key</loc>
-<lastmod>2026-10-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-equation-that-counts-rational</loc>
-<lastmod>2026-10-07</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-moment-a-third-star-arrives-the</loc>
-<lastmod>2026-10-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-is-a-vacuum-volume-1-from-nature</loc>
-<lastmod>2026-10-03</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-12-cash-settlement</loc>
-<lastmod>2026-10-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-gg-js-von-26101-chart-watch</loc>
-<lastmod>2026-10-31</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-2609-chart</loc>
-<lastmod>2026-10-31</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-is-light-from-maxwell-to-qed</loc>
-<lastmod>2026-09-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/substack-weekly-this-weeks-must-reads</loc>
-<lastmod>2026-09-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/methods-for-deriving-the-volume-of</loc>
-<lastmod>2026-09-27</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-10-right</loc>
-<lastmod>2026-09-26</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-is-gravity</loc>
-<lastmod>2026-09-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-lorentz-force-q-why-does-the-9a5</loc>
-<lastmod>2026-09-25</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-lorentz-force-q-why-does-the</loc>
-<lastmod>2026-10-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/maxwells-equations-differential-and</loc>
-<lastmod>2026-10-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/symmetry-and-ratios-in-cubic-functions</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-three-body-and-n-body-problem</loc>
-<lastmod>2026-11-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/chaos-theory-concepts-and-formulas</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/entropy-across-physics-and-information</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/ways-to-compute-the-natural-constant</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-geometric-series-from-savings</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-arithmetic-meangeometric-mean</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/how-do-you-compute-irrational-numbers</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/formulas-for-calculating-and-an-interactive</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/not-a-sacred-hero-but-a-human-being</loc>
-<lastmod>2026-09-16</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/hangul-understanding-the-logic-in</loc>
-<lastmod>2026-09-15</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/fermats-last-theorem-surfaces-and</loc>
-<lastmod>2026-09-14</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/did-openai-just-solve-navierstokes-c75</loc>
-<lastmod>2026-09-14</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/did-openai-just-solve-navierstokes</loc>
-<lastmod>2026-09-14</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-7-land-share</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-5t-trust</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/made-some-light-tweaks-so-it-works</loc>
-<lastmod>2026-10-16</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/from-coins-to-compasses-the-2d-random</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/coin-flips-and-random-walks-the-basics</loc>
-<lastmod>2026-11-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/quantum-mechanical-modeling-of-the</loc>
-<lastmod>2026-10-01</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-gg-js-von-260903-chart</loc>
-<lastmod>2026-09-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-bg-js-von-update-260903</loc>
-<lastmod>2026-09-30</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-korea-as-it-happens-memes-and</loc>
-<lastmod>2026-09-18</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-5s-29-complexes</loc>
-<lastmod>2026-08-19</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-5a-stage</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-5b-failure</loc>
-<lastmod>2026-08-19</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-reconstruction-part-8-conflict</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-bg-js-von</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-kpop-js-von</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/live-issue-js-von</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-seoul-reconstruction-suspension</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-stray-kids-new-era-begins</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/reconstruction-and-redevelopment</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/why-we-salt-kimchi-or-more-precisely</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-bugs-top-20-20260728-1-rescene</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-nam-joo-hyuks-dong-gung-dominates</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-dont-report-to-superiors-just</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-president-lees-approval-rating-22d</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-liz-of-ive-released-her-new</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-melon-top-25-20260718-1</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/old-kpop-shin-hae-chul-to-you</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-wonwoo-seventeen-released-his</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-north-gyeongsang-province-gyeongsangbuk</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-bank-of-korea-raises-benchmark</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260716-viral-the-sign-said</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-sunmi-released-her-new-mv-forever</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/briefthe-east-palace-starring-nam</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/picheolin-dino-of-seventeen-released</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-melon-top-20-rescene-holds</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-yi-sang-19101937-read-this</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-lyn-koreas-queen-of-radio</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-tokkijeon-18th-c-the-liver</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-grape-hyacinth-b-sun</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-nowoo-hyun-foundation-director</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/yeonjun-of-tomorrow-x-together-released</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-when-will-the-rental-housing</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-kickflip-releases-everyday</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-hanroros-new-single-you-and</loc>
-<lastmod>2026-07-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-melon-chart-20260709</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-billboard-200-1-golden-hour</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-rescene-releases-remake-single</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/exclusive-994-of-election-commission</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-president-lees-approval-rating</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-starbucks-rewards-members-in</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-kihyun-of-monsta-x-released</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-samsungs-record-breaking-earnings</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-samsung-electronics-q2-operating</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kitchen-bossam-my-way</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-i-dle-back-with-a-brand</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-kard-first-full-album-where</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-someone-youd-never-guess-was</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-us-state-department-expresses</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-anti-disinformation-law-takes</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-riize-explosive-performances</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-boynextdoor-known-for-candid</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-ateez-renowned-for-their</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/rescenes-love-attack-hits-no-3-on</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-babymonster-released-their</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-king-seonjo-15521608-r-15671608</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-aquilegia-b-sun</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-songdo-2016-b-sun</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-map-a-facility-in-seoul</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-this-ramen-newspaper-ad-from</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-its-official-the-solo-leveling</loc>
-<lastmod>2026-07-04</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kitchen-stir-fried-kimchi-my-way</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-the-vote-counting-center-was</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-so-ji-subs-section-chief-kim</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-todays-couple-climbed-the-empire</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-why-are-you-the-one-talking</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-hong-myung-bo-leaves-for-the</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-approval-of-real-estate-policy</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-girl-group-performance-videos</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-uau-releases-new-song-gene</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-eunma-apt-implementation-plan</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-atheart-say-it-reimagining</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-jang-haneum-new-single-out</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-chuu-bright-and-cute-image</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-map-dongtan-family-pool</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-new-idol-group-brand-reputation</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-president-lees-job-performance-d8b</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-is-this-the-only-chaotic-year</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-jamsil-apt-5-jamsil-jugong-apartment</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-3-rising-recommended-tracks</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-simcheongga-a-pansori-chant</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-boy-group-top100-20260701</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-cortis-six-rookie-trophies</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-heungbujeon-18th-c-the-brother</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/met-a-tiny-squid-on-my-walk-and-no</loc>
-<lastmod>2026-09-16</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-a-tiny-blue-blooming-in-the</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-met-pink-daisies-in-the-apt</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-seouls-slowest-public-transit</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-map-incheons-new-address-map</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-korea-real-estate-dongtan-guri</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-v8-the8-and-vernon-of-seventeen</loc>
-<lastmod>2026-06-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-taeyeons-bansanka-mv-was-released</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-7-the</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-koreas-ruling-party-pushes-bcf</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-koreas-semiconductor-geography</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-map-the-bundang-apartment-that</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-philippines-eyes-kf-21-boramae</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-kim-yu-jeong-19081937-camellia</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-indonesia-exits-kf-21-boramae</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-korea-politics-president-lee</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-yi-hyo-seok-19071942-when</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-admiral-yi-sun-sin-15451598</loc>
-<lastmod>2026-06-28</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-stayc-catchy-well-crafted</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-drama-so-ji-subs-new-drama</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-korea-education-on-education</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/archive-economics-nobel-economics</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-industry-ramjjonkku-the-korean</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-economy-no-more-daesil-and</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-meovv-intense-performances</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-economy-the-government-said</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-auto-the-counterattack-of-seouls</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-hitgs-from-cherry-blossom</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-6-the</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-auto-new-avante-cn8-revealedjpg</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-k-defense-hanwha-systems-radar</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-fading-gold-b-sun</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-5-keeping</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260625-korea-politics-election</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260625-viral-the-world-map</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260624-foreign-tourists-surpass</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260625-korea-politics-presidents</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/my-lens-little-explorers-in-the-golden</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-34-farewell</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/map-seoul-redevelopment-phase-by</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-girl-group-top10-20260624</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/my-lens-quiet-fire-b-sun</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-2-love</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-chunhyangjeon-18th-c-a-story</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-cafe-moments</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/mylens-bleeding-heart</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-hearts2heartslemon-tang</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-yi-sang-19101937-a-genius</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-king-sejong-the-great-13971450</loc>
-<lastmod>2026-07-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-hyun-jin-geon-19001943-a</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-kim-hong-do-1745c-1806-18th</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-kim-sowol-19021934-a-poet</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/brief-20260620-joongang-group-jtbc</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-yoon-dong-ju-19171945-a-poet</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/todays-kospi-20260619-touches-9300</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-hanroro-the-person-who-filled</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-lee-jung-seop-the-unfortunate-a7b</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/history-lee-jung-seop-the-unfortunate</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/k-market-kospi-20260618-crosses-9000</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-illit-three-hybe-girl-groups</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-nmixx-debuted-at-220-won</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-jang-wonyoung-ive-20-brands</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-karina-aespa-the-k-pop-idol</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/playlist-babymonster-100-million</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/todays-kospi-analysis-20260617</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/part-5-one-aircraft-two-roles-why</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/ioi-returns-the-complete-story-of</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/girl-group-chart-top10-playlist-20260616</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/koreas-stock-market-just-had-its</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/part-4-the-blind-side-why-north-koreas</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kf-21-boramae-why-the-stealth-debate</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-archive-nobody-opened-inside</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-surges-52-as-us-iran-ceasefire</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-bird-that-moved-into-the-apartment</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-kf-21-is-not-a-stealth-fighter</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/could-kia-replace-the-land-rover</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/bts-came-home-110000-people-were</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/simple-math-scarce-people</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-connected-framework-how-the-suppression</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/pair-annihilation-as-a-special-case</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-numerical-confirmation-of-general</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-cartier-tank-a-complete-archive</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/south-koreas-2026-local-election-af3</loc>
-<lastmod>2026-06-14</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-20260612</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-daily-briefing-june-11-2026</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-black-hole-mass-variability-complete</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/dark-energy-reinterpreted-cosmic</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/long-term-survival-of-antimatter</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-passive-layer-and-the-reversal</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-kospi-collapse-of-june-10-2026</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-passive-layer</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/physics-series-full</loc>
-<lastmod>2026-06-15</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-daily-deep-dive-june-9-2026</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-passive-layer-core-document</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-black-monday-june-8-2026</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/passive-layer-essential-citations</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/high-energy-particle-generation-and</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/black-hole-displacement-and-the-default</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-unified-technical-framework-simulation</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/vacuum-fluctuations-delayed-gravity</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/south-koreas-2026-local-election-462</loc>
-<lastmod>2026-06-14</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/south-koreas-2026-local-election</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/venezuelas-2024-presidential-election</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/i-added-a-black-hole-to-the-lhc-and</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/delayed-gravitational-interaction</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-black-friday-a-complete-analysis</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/black-hole-physics-in-yang-mills</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/lhc-simulation-physics-formulas-and</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/yang-mills-collider-v30-a-technical</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/korea-markets-kospi-june-4-2026-market</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/visualizing-the-hydrogen-atom-a-simulation</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/i-built-an-lhc-in-the-browser-making</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/seoul-inside-millennium-problems</loc>
-<lastmod>2026-10-06</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/yang-mills-theory-archive</loc>
-<lastmod>2026-10-08</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-june-2-2026-analysis-report</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/i-thought-about-quantum-mechanics-310</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-equation-that-counts-what-cannot</loc>
-<lastmod>2026-10-06</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/bsd-conjecture-reference-complete</loc>
-<lastmod>2026-10-06</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/solar-system-simulator-keplerian</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-moon-is-leaving-here-is-the-math</loc>
-<lastmod>2026-11-29</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-june-1-2026-market-analysis</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/navierstokes-equations-applications</loc>
-<lastmod>2026-10-10</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/navierstokes-equations-an-archive</loc>
-<lastmod>2026-10-09</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/before-you-read-the-mathematics-try</loc>
-<lastmod>2026-10-10</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/riemann-hypothesis-technical-report</loc>
-<lastmod>2026-10-08</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/p-vs-np-the-open-problem</loc>
-<lastmod>2026-10-07</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-problem-that-could-break-everything</loc>
-<lastmod>2026-10-07</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-problem-that-has-defeated-every</loc>
-<lastmod>2026-10-08</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-40-year-old-apartment-block-just</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-warning-screen-that-became-a</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-hits-all-time-high-but-82-of</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-city-that-wasnt-supposed-to-happen</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/a-lineage-interrupted-a-spirit-that</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-briefly-shatters-the-8000-floor</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-meme-that-built-a-career-how</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-hit-8000-on-tuesday-by-wednesday</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/kospi-crosses-8000-for-the-first</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-address-that-ate-the-university-bde</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/korea-marketsforeign-investors-sold</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/urban-layer-stacking-how-cities-survive</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/stacking-of-infrastructure-a-prologue</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/gwangmyeong-siheung-public-housing</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/k-pop-girl-groups-you-should-know</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-locker</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-translator-problem</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/appendix-korean-reconstruction-terminology</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/seouls-most-watched-neighborhood</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/when-only-one-contractor-shows-up</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/about-this-newsletter</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-number-nobody-publishes</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-shop-owners-who-can-stop-a-thousand</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-does-a-successful-korean-redevelopment</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/thirty-years-and-counting-why-koreas</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/i-thought-about-quantum-mechanics</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/rally-holds-foreigners-flee-inside</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/explainer-korea-market-key-terms</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/news-kospi-surges-842-its-best-session</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/news-samsung-averts-largest-strike</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/detection-is-not-the-problem-tracking</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-legibility-paradox-why-the-broken</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/seoul-on-shuffle</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-message</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-rubber-ruler-problem</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-trickle-dry-effect</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/illits-techno-turn-just-resurrected</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-citizen-who-beat-a-law-firm-with</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/you-are-also-a-draft</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/how-wide-is-wide-enough</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-you-refuse-to-give-up</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-capital-you-can-actually-take</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/why-we-cant-do-this-without-you-is</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/koreas-only-true-bubble-and-why-it</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-bubble-that-never-burst</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-strike-that-shouldnt-be-happening</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/south-koreas-inheritance-tax-a-complete</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/from-association-to-relocation-real</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-most-profitable-legal-business</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/profits-like-nvidia-valued-like-a</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-bridge-that-took-35-years-to</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/how-a-korean-gaming-giants-ceo-consulted</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/ai-thinks-it-knows-you-mit-just-proved</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/seoul-real-estate-has-always-been</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/part-1-of-the-jeonse-series-seoul</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/what-the-numbers-dont-tell-you-biyereyul</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/the-chip-war-nobody-saw-coming-how</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
-<url>
-<loc>https://seoulinside.substack.com/p/jeonse-jeon-se-the-korean-housing</loc>
-<lastmod>2026-09-13</lastmod>
-<changefreq>monthly</changefreq>
-</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/AMGM.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/AMGMKR.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/AMGM_EN.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/BSD%20Interactive%20Page.html</loc>
+    <lastmod>2026-10-07</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Complex_Plane_Random_Walk_fin.html</loc>
+    <lastmod>2026-09-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Complex_Plane_Random_Walk_fin2.html</loc>
+    <lastmod>2026-09-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GRAVITY_LAB.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GRAVITY_LAB260925.html</loc>
+    <lastmod>2026-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GRAVITY_LABKR.html</loc>
+    <lastmod>2026-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GRAVITY_LABKRv01.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GRAVITY_LABv01.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GalaxyCS1_v4.html</loc>
+    <lastmod>2026-06-07</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/GalaxyCS_v4.html</loc>
+    <lastmod>2026-06-07</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_1.html</loc>
+    <lastmod>2026-06-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_2.html</loc>
+    <lastmod>2026-06-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_2D5_1.html</loc>
+    <lastmod>2026-06-11</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_2DC5_2.html</loc>
+    <lastmod>2026-06-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_Fin.html</loc>
+    <lastmod>2026-07-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_Fin2609.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_FinNtry.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_Finxyz.html</loc>
+    <lastmod>2026-07-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_Finxyz2608.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Galaxy_f2xyz.html</loc>
+    <lastmod>2026-07-06</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H2.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H21812.html</loc>
+    <lastmod>2026-06-04</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H26.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H260603.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/H26_v2.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC.html</loc>
+    <lastmod>2026-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr.html</loc>
+    <lastmod>2026-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_1.html</loc>
+    <lastmod>2026-06-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_2.html</loc>
+    <lastmod>2026-06-13</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_2_2.html</loc>
+    <lastmod>2026-06-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_2_260608.html</loc>
+    <lastmod>2026-06-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_2_5End.html</loc>
+    <lastmod>2026-06-13</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_3EE.html</loc>
+    <lastmod>2026-06-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_F2.html</loc>
+    <lastmod>2026-07-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_F2xyz.html</loc>
+    <lastmod>2026-07-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_fin.html</loc>
+    <lastmod>2026-07-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_finxyz.html</loc>
+    <lastmod>2026-09-06</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_finxyzM1.html</loc>
+    <lastmod>2026-09-06</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_finxyzM2.html</loc>
+    <lastmod>2026-09-06</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHC_kerr_finxyzV.html</loc>
+    <lastmod>2026-09-06</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LHCkerr.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Logistic%20Map.html</loc>
+    <lastmod>2026-10-15</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/LorentzV3.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Lorentz_Force_Simulation_EN.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Lorentz_Force_Simulation_kr.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Lorentz_Labv3.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Missile%20Pursuit%20Experiment.html</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/NavierStokes2605.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/NavierStokes2605A.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/NavierStokes2605D.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/NavierStokes2605b.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Navier_Stokes.html</loc>
+    <lastmod>2026-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Navier%E2%80%93Stokes.html</loc>
+    <lastmod>2026-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Navier%E2%80%93StokesKR.html</loc>
+    <lastmod>2026-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Part1_Coin_Flips_and_Random_Walks.html</loc>
+    <lastmod>2026-09-04</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNPA.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNPD.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNP_InteractivePage.html</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNP_InteractivePage100.html</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNP_InteractivePage50.html</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/PvsNP_InteractivePageKR.html</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Random%20Walk3D.html</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Random_walk_gravity_interactive.html</loc>
+    <lastmod>2026-11-15</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Riemann2605.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/RiemannHypothesisA.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/RiemannHypothesisD.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Separate%20the%20quarks.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Separate3D.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Vertex%20Practice.html</loc>
+    <lastmod>2026-10-13</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Volume%20of%20a%20Sphere.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/Volume%20of%20a%20SphereKR.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/archive.html</loc>
+    <lastmod>2026-08-30</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/articles.html</loc>
+    <lastmod>2026-06-15</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/bpst_instanton_3d.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/chaos3d.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/chaos3d_KR.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/collider.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/complex_plane_random_walk_v2.html</loc>
+    <lastmod>2026-09-05</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/cubic-symmetry-and-ratios_en.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/cubic-symmetry-and-ratios_kr.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/drawing_spinning_circles.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/e_interactive_en.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/e_interactive_kr.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/economic_v1.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/entropy-box-v2.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/entropy-box-v3.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/entropy-box-v3EN.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/entropy-box-v3kr.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/entropy-box3D.html</loc>
+    <lastmod>2026-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/fdtd_scattering_lab.html</loc>
+    <lastmod>2026-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/fdtd_scattering_labenfin.html</loc>
+    <lastmod>2026-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/fdtd_scattering_labkr.html</loc>
+    <lastmod>2026-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/fdtd_scattering_labori.html</loc>
+    <lastmod>2026-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/fermat_last_EN.html</loc>
+    <lastmod>2026-09-14</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/from-coefficients-to-bell-curve.html.html</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/from-coefficients-to-bell-curvel.html</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/geometric-series-to-e.html</loc>
+    <lastmod>2026-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/geometric-series-to-e_kr.html</loc>
+    <lastmod>2026-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/glasma3d2605a.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/glasma3d2605b.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/glasma3d2605c.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/gravity-lab-v2.5.html</loc>
+    <lastmod>2026-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/hydrogen_atom_simulation_reference.html</loc>
+    <lastmod>2026-09-04</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/hydrogen_standard_model_fin.html</loc>
+    <lastmod>2026-09-04</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/inflation_targeting_interactive.html</loc>
+    <lastmod>2026-10-12</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/irrational_calc.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/irrational_precise_KR.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/link1.html</loc>
+    <lastmod>2026-05-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/link2.html</loc>
+    <lastmod>2026-05-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentlf.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentz.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentzKR.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentzLabv3kr.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentzen.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/lorentzv3.html</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/mandelbrot.html</loc>
+    <lastmod>2026-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/moon_simulator2605D.html</loc>
+    <lastmod>2026-06-01</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/navierstokes3d2605.html</loc>
+    <lastmod>2026-06-01</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/navierstokes3d2605A.html</loc>
+    <lastmod>2026-06-01</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator200.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3D.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3D260922%20%282%29.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3D260922.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Dc1.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Df1.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Dfin.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Dfinv1.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Dv0.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulator3Dv260921.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulatorEN.html</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulatorKR.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulatorv0.html</loc>
+    <lastmod>2026-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/nbody_simulatorv01.html</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_interactive.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_interactive_v1_1.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_kr.html</loc>
+    <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_serious.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_serious__kr.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pi_serious_en.html</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/pvsnp.html</loc>
+    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/riemann-counterexample.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/riemann-playground.html</loc>
+    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/riemann3D.html</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/solar_simulator2605C.html</loc>
+    <lastmod>2026-06-01</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/solar_simulator2605D.html</loc>
+    <lastmod>2026-06-01</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/twist_the_field.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/vacuum.html</loc>
+    <lastmod>2026-10-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/vacuumkr.html</loc>
+    <lastmod>2026-10-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xur94-maker.github.io/SeoulInside/ym2605_2D.html</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
 </urlset>
