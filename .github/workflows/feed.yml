@@ -1,0 +1,90 @@
+name: Generate RSS feed
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - feed.xml
+      - sitemap.xml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build feed.xml
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, pathlib, html
+          from datetime import datetime
+          from email.utils import format_datetime
+          from urllib.parse import quote
+          from xml.sax.saxutils import escape
+
+          # ===== Edit these =====
+          BASE = "https://xur94-maker.github.io/SeoulInside/"
+          SITE_TITLE = "Seoul Inside"
+          SITE_DESC = "Interactive simulations and math & physics pages by B. Sun"
+          EXCLUDE_PREFIXES = ("google",)
+          EXCLUDE_CONTAINS = ("Backup", "Old")
+          MAX_ITEMS = 30
+          # ======================
+
+          def git(*args):
+              return subprocess.run(["git", *args], capture_output=True, text=True).stdout.strip()
+
+          items = []
+          for p in pathlib.Path(".").glob("*.html"):
+              name = p.name
+              if name.startswith(EXCLUDE_PREFIXES) or any(s in name for s in EXCLUDE_CONTAINS):
+                  continue
+              raw = p.read_text(encoding="utf-8", errors="ignore")
+              m = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S | re.I)
+              title = html.unescape(m.group(1).strip()) if m else name
+              d = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', raw, re.S | re.I)
+              desc = html.unescape(d.group(1).strip()) if d else ""
+              # date the page was first added to the repo
+              added = git("log", "--diff-filter=A", "--format=%cI", "--", name).splitlines()
+              if not added:
+                  continue
+              dt = datetime.fromisoformat(added[-1])
+              loc = BASE if name == "index.html" else BASE + quote(name)
+              items.append((dt, title, desc, loc))
+
+          items.sort(key=lambda x: x[0], reverse=True)
+          items = items[:MAX_ITEMS]
+
+          out = ['<?xml version="1.0" encoding="UTF-8"?>',
+                 '<rss version="2.0"><channel>',
+                 f"<title>{escape(SITE_TITLE)}</title>",
+                 f"<link>{escape(BASE)}</link>",
+                 f"<description>{escape(SITE_DESC)}</description>"]
+          if items:
+              out.append(f"<lastBuildDate>{format_datetime(items[0][0])}</lastBuildDate>")
+          for dt, title, desc, loc in items:
+              out += ["<item>",
+                      f"<title>{escape(title)}</title>",
+                      f"<link>{escape(loc)}</link>",
+                      f'<guid isPermaLink="true">{escape(loc)}</guid>',
+                      f"<pubDate>{format_datetime(dt)}</pubDate>"]
+              if desc:
+                  out.append(f"<description>{escape(desc)}</description>")
+              out.append("</item>")
+          out.append("</channel></rss>")
+          pathlib.Path("feed.xml").write_text("\n".join(out) + "\n", encoding="utf-8")
+          print(f"{len(items)} items written")
+          PY
+
+      - name: Commit feed.xml if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          git diff --cached --quiet || (git commit -m "Update feed.xml" && git pull --rebase && git push)
