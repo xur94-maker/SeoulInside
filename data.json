@@ -1,34 +1,34 @@
 {
   "globalNews": [
     {
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026 18:47:24 GMT",
+      "desc": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\"."
+    },
+    {
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 09:53:07 GMT",
+      "date": "Fri, 11 Dec 2026 11:40:39 GMT",
       "desc": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
     },
     {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 00:12:22 GMT",
-      "desc": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-    },
-    {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 00:42:04 GMT",
-      "desc": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
-    },
-    {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 10 Dec 2026 23:43:05 GMT",
-      "desc": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026 08:02:42 GMT",
+      "desc": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
     },
     {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "date": "Fri, 11 Dec 2026 17:03:26 GMT",
       "desc": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+    },
+    {
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026 15:11:21 GMT",
+      "desc": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
     }
   ],
   "koreaNews": [
@@ -39,10 +39,22 @@
       "desc": "AMRO sees South Korea growth reaching 4% in 2027&nbsp;&nbsp;upi"
     },
     {
+      "title": "Exports lift Korea’s Q3 growth above forecasts - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPam9lZFNSdGh4NUZsSTBHdkJxUzJzb2U4eDZSbW84czh3SzhCVHoxWnY0ZWdsSm1mbTkzUldscURpTXQyaS0xTGl6MFhVaFliX3hZWkh6T1IxVWREQ2xZaHU2dlZaemhndG5CZzMtb3FYYl81MW5xMXR6c19JVnNON3FfVXQ0ZUNDOHdDNVhxT0tkMmp5OGk2aTZmRzRMa28?oc=5",
+      "date": "Wed, 09 Dec 2026 01:06:11 GMT",
+      "desc": "Exports lift Korea’s Q3 growth above forecasts&nbsp;&nbsp;Korea JoongAng Daily"
+    },
+    {
       "title": "South Korea's Q3 economic growth revised up to 1.1% on strong exports - Anadolu Ajansı",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkhYeUpVZEt0bU9HOVBGOWJ2aXRXMjUtZFExelVLTFd4UjlOLTZTYTR4d1YwNjhQTWQtMEQ5S3Jqc01MaTdkMmZmaVJZT2s0amI2b0FCbmhjNHNQSU03RlVzbURZaDY0T1BFNmlfS1o1QmZfN29tckFSRUttS3B3bng5OURfQ25BTkZzRFlLdGhqcGF2RnQ1UWlvaE1Cd0hHZ1UzYmxYZ3BzWVU?oc=5",
       "date": "Wed, 09 Dec 2026 06:05:07 GMT",
       "desc": "South Korea's Q3 economic growth revised up to 1.1% on strong exports&nbsp;&nbsp;Anadolu Ajansı"
+    },
+    {
+      "title": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZTdzOHlic3ZNS2NLSVoxVDFyaUtNck1Fakd3ZTRabGluWFVpWHc4OUM3RTRCcHAxbVY1N2gxZzd3bW5HMmRZNUgzT2dRRjNJNU5RVU5JQQ?oc=5",
+      "date": "Thu, 10 Dec 2026 09:11:43 GMT",
+      "desc": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom&nbsp;&nbsp;The Korea Herald"
     },
     {
       "title": "Korea’s Semiconductor Boom Meets Wall Street’s AI Reality Check, Despite Massive Exports - Businesskorea",
@@ -51,123 +63,111 @@
       "desc": "Korea’s Semiconductor Boom Meets Wall Street’s AI Reality Check, Despite Massive Exports&nbsp;&nbsp;Businesskorea"
     },
     {
-      "title": "S. Korean economy continues to expand on AI-related investment: KDI - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vOUp0Ny1MZDBZaFBMUXMyQXJ5VVhlRlhWOTJXbU40ZDJXb2hVT2s3ZERWMjQxUHFxRS1ZU0kzSFNUSzU1enZJdjUxdWtFdzAzTmo5Z3Y1aw?oc=5",
-      "date": "Tue, 08 Dec 2026 04:22:52 GMT",
-      "desc": "S. Korean economy continues to expand on AI-related investment: KDI&nbsp;&nbsp;The Korea Herald"
-    },
-    {
-      "title": "South Korea's Exports Grow Eightfold in 30 Years, but Polarization Persists - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0teWt6UmN1QkNxNDJlN0thRGgycU9aMl9uQ0dEalFsMjBYendyWGxLYmV0eVRJN0hxLWkxQ1YzZmh6M3JvMVllN2pmN21XNzZmOGc?oc=5",
-      "date": "Fri, 11 Dec 2026 08:37:18 GMT",
-      "desc": "South Korea's Exports Grow Eightfold in 30 Years, but Polarization Persists&nbsp;&nbsp;매일경제"
-    },
-    {
       "title": "Synopsys Unveils AI Semiconductor Simulator as Samsung, SK Hynix Race to Speed Development - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OdTlJSUFfdkkwOW1aTUliODU3eG0xV3M2eVdEcHE1ZUNuWVNrRE5DeEduckU5TXV3emZ5Q01jVVY1YkZhNW1TWVA0LVdyNkhmZzluTnIwdXFJZUlaZ1o2TV9OZUZvUEdHRzAza2w5elRWZm1xdVE?oc=5",
       "date": "Fri, 11 Dec 2026 04:55:00 GMT",
       "desc": "Synopsys Unveils AI Semiconductor Simulator as Samsung, SK Hynix Race to Speed Development&nbsp;&nbsp;BigGo Finance"
     },
     {
+      "title": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027 - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESDQ2RjJiVHJBZUJfLUI3UWNWOGpTNGplT0k3Wk1ZbjlHQXN1a25ucWsxWUEtMmY0aDBlZDdRWmlaRnJYeGNSeVRMUXNVQ1BRNjNBdmZZSQ?oc=5",
+      "date": "Wed, 09 Dec 2026 04:52:18 GMT",
+      "desc": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027&nbsp;&nbsp;The Korea Herald"
+    },
+    {
       "title": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFEybjdpN0xSMFBzdWR3NFZTbVowdnRla1oyWldMVUVvcEtzQUo0VzNhTnhLdXE2Q05yN1dUTHNGanMtb3RqY0tLMlgyNEk?oc=5",
       "date": "Fri, 11 Dec 2026 01:00:36 GMT",
       "desc": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports&nbsp;&nbsp;매일경제"
-    },
-    {
-      "title": "Prosecutors say SK hynix was unaware of alleged Samsung technology leak - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGNvZVl4RVBwYzdKN0pyeFVVVDhmanVYamdrNGFYbTRaT25tX21TcVlYZGRYbXZTdmdIODhVT251ekR0UTdCUV8tUXVyaElPV0VrZkVKN2VURnNQYmpNYlZ6bWk2eGUwSVZESmk0cTVTVm52OVNUOXgzS2pubzlNZdIBlAFBVV95cUxON05pTV9fTWJueS1qQkhjSHdYdHFqT0VwVWdYSEtkaHdCQnk4NlZuRTJCcGdmWWFoLUJUSjBESzJ4Nkg3d0xnWlhaTVBMWWlmME5Ca3BobG1RaU1tR3g4SGtQNFpGcWFIQmNhUGFNTmRvSnh3a25sTlQ1bmFNU2l1dXFBS2R5b0lqV3VIZENHQkxUWU9L?oc=5",
-      "date": "Fri, 11 Dec 2026 05:57:00 GMT",
-      "desc": "Prosecutors say SK hynix was unaware of alleged Samsung technology leak&nbsp;&nbsp;Chosunbiz"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 125.57,
-      "change": -4.29,
-      "pct": -3.3,
+      "price": 128.26,
+      "change": -4.56,
+      "pct": -3.43,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 324.26,
-      "change": -13.38,
-      "pct": -3.96,
+      "price": 331.64,
+      "change": -9.79,
+      "pct": -2.87,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 407.45,
-      "change": -11.51,
-      "pct": -2.75,
+      "price": 420.92,
+      "change": -16.93,
+      "pct": -3.87,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 53.28,
-      "change": -2.07,
-      "pct": -3.74,
+      "price": 55.06,
+      "change": -2.49,
+      "pct": -4.33,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 151.96,
-      "change": -4.74,
-      "pct": -3.02,
+      "price": 156.71,
+      "change": -4.26,
+      "pct": -2.65,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 152.12,
-      "change": -1.31,
-      "pct": -0.85,
+      "price": 158.04,
+      "change": -3.1,
+      "pct": -1.92,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 271.98,
-      "change": -12.57,
-      "pct": -4.42,
+      "price": 268.07,
+      "change": -14.47,
+      "pct": -5.12,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 341.43,
-      "change": -12.62,
-      "pct": -3.56,
+      "price": 341.45,
+      "change": -10.82,
+      "pct": -3.07,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 441.6,
-      "change": -35.28,
-      "pct": -7.4,
+      "price": 441.96,
+      "change": -15.93,
+      "pct": -3.48,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7046.57,
-      "change": -210.51,
-      "pct": -2.9,
+      "price": 7107.93,
+      "change": -150.14,
+      "pct": -2.07,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 23334.34,
-      "change": -691.77,
-      "pct": -2.88,
+      "price": 23678.81,
+      "change": -384.58,
+      "pct": -1.6,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1323.78,
-      "change": 6.68,
-      "pct": 0.51,
+      "price": 1325.17,
+      "change": 8.07,
+      "pct": 0.61,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-11 11:20 UTC"
+  "updatedAt": "2026-12-11 18:53 UTC"
 }
