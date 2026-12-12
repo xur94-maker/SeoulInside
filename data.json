@@ -1,34 +1,34 @@
 {
   "globalNews": [
     {
-      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026 22:08:16 GMT",
+      "desc": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
       "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 18:47:24 GMT",
-      "desc": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\"."
+      "date": "Fri, 11 Dec 2026 22:21:56 GMT",
+      "desc": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026 01:25:30 GMT",
+      "desc": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026 20:56:01 GMT",
+      "desc": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
     },
     {
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 11 Dec 2026 11:40:39 GMT",
       "desc": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 08:02:42 GMT",
-      "desc": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 17:03:26 GMT",
-      "desc": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
-    },
-    {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026 15:11:21 GMT",
-      "desc": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
     }
   ],
   "koreaNews": [
@@ -57,10 +57,10 @@
       "desc": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "Korea’s Semiconductor Boom Meets Wall Street’s AI Reality Check, Despite Massive Exports - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xODY2R3RfdlgzcEtLWXdPLXVlTEVncXQ3cGI0cDhSWW5GX0Jfb0ZoaUNPQVprTzIwT0ZWSl9PSW90RmQ0ajNzT1V4eFc0djBUWmRLQUZlNGhubmRKcm1SR29MZVotbTRSTlptbnBscm5yaUxk?oc=5",
-      "date": "Fri, 11 Dec 2026 05:24:47 GMT",
-      "desc": "Korea’s Semiconductor Boom Meets Wall Street’s AI Reality Check, Despite Massive Exports&nbsp;&nbsp;Businesskorea"
+      "title": "South Korean Factories Race to Wire America’s Data Centers - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUE5SYnEyVVVrUldIU3pNTjJpUENpYTlSdzA1ZnNIYWlaX3d5ZjQ4ejUtQ1RZbS1VWnlSNDRuMkhKY1B4bnJWOS1mNW94OTI0ZjB2T01XNm5LSlZPYWFSYzhfZ3BIcENENE1QdndZbmZvbV96WVQ4NS1ZQ0RILU1XVWtrQzJLZGpDbmtraw?oc=5",
+      "date": "Mon, 07 Dec 2026 19:49:55 GMT",
+      "desc": "South Korean Factories Race to Wire America’s Data Centers&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
       "title": "Synopsys Unveils AI Semiconductor Simulator as Samsung, SK Hynix Race to Speed Development - BigGo Finance",
@@ -75,99 +75,99 @@
       "desc": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFEybjdpN0xSMFBzdWR3NFZTbVowdnRla1oyWldMVUVvcEtzQUo0VzNhTnhLdXE2Q05yN1dUTHNGanMtb3RqY0tLMlgyNEk?oc=5",
-      "date": "Fri, 11 Dec 2026 01:00:36 GMT",
-      "desc": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports&nbsp;&nbsp;매일경제"
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNeHkybTFBendvNXFhc2VYeVRxS3g3U29LYmdZX0h0bFFyQ3JhckdTWGxQYTVaalowQ3BBNWZsbjFhem1ra1RnSmtObUswSzh4WWFmODlCdlRqVFNkWjRNdF9aNGtVZXRtVW5tU3NnRlF6ck1EdUs1S3o3R0VxWUM5VWg0WFU2VnVpUXdESGN0bUFQcVhMemZTeHNXTEl2MGRUOC1kTkFWNjh0NU1CN0VKbjR1LVRGUXAwZHdFNXdHZmpWN3J1LTVrMWdyX0ppRGhrZXc1UVdwZ241Z1ZxdEpHbEtjU3ROU05obXVoa3pCd2hoMWkxSGlocWk1V2VMWTk3alRHNTIzUmEyZGQwVVdnclVHZVNjM1NPSGVROGcyOTFuaXBzMjRmaUhtNndLblpDalJRem5samRHcGpVUnFpcVNndXljckRWeUlXbWlPeUE1emxPSjBwMjBWbmY0QTZRa1E?oc=5",
+      "date": "Mon, 07 Dec 2026 13:02:44 GMT",
+      "desc": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval&nbsp;&n"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 128.26,
-      "change": -4.56,
-      "pct": -3.43,
+      "price": 127.53,
+      "change": -5.29,
+      "pct": -3.98,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 331.64,
-      "change": -9.79,
-      "pct": -2.87,
+      "price": 330.97,
+      "change": -10.46,
+      "pct": -3.06,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 420.92,
-      "change": -16.93,
-      "pct": -3.87,
+      "price": 420.28,
+      "change": -17.57,
+      "pct": -4.01,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 55.06,
-      "change": -2.49,
-      "pct": -4.33,
+      "price": 54.65,
+      "change": -2.9,
+      "pct": -5.04,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 156.71,
-      "change": -4.26,
-      "pct": -2.65,
+      "price": 155.65,
+      "change": -5.32,
+      "pct": -3.3,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 158.04,
-      "change": -3.1,
-      "pct": -1.92,
+      "price": 156.95,
+      "change": -4.19,
+      "pct": -2.6,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 268.07,
-      "change": -14.47,
-      "pct": -5.12,
+      "price": 268.85,
+      "change": -13.69,
+      "pct": -4.85,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 341.45,
-      "change": -10.82,
-      "pct": -3.07,
+      "price": 338.65,
+      "change": -13.62,
+      "pct": -3.87,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 441.96,
-      "change": -15.93,
-      "pct": -3.48,
+      "price": 439.91,
+      "change": -17.98,
+      "pct": -3.93,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7107.93,
-      "change": -150.14,
-      "pct": -2.07,
+      "price": 7066.17,
+      "change": -191.9,
+      "pct": -2.64,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 23678.81,
-      "change": -384.58,
-      "pct": -1.6,
+      "price": 23587.96,
+      "change": -475.42,
+      "pct": -1.98,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1325.17,
-      "change": 8.07,
-      "pct": 0.61,
+      "price": 1324.97,
+      "change": 7.87,
+      "pct": 0.6,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-11 18:53 UTC"
+  "updatedAt": "2026-12-12 02:19 UTC"
 }
