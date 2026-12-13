@@ -1,16 +1,10 @@
 {
   "globalNews": [
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 13 Dec 2026 02:09:38 GMT",
-      "desc": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
-    },
-    {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 12 Dec 2026 11:33:13 GMT",
-      "desc": "A number of people are dead and hundreds injured, local officials say."
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 13 Dec 2026 00:02:27 GMT",
+      "desc": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
     },
     {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -29,6 +23,12 @@
       "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 12 Dec 2026 22:59:55 GMT",
       "desc": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+    },
+    {
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 13 Dec 2026 04:13:21 GMT",
+      "desc": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
     }
   ],
   "koreaNews": [
@@ -39,10 +39,10 @@
       "desc": "How developed is Korea? Social, political progress lags behind economic achievements, economists say.&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "South Korea's Property Tax Revenue Share Ranks First Among OECD Members - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2hFalV4ZVhLRjVUR3ZBTFJfUEE5eWNvaXRZZkxYbk41M1JvNkd6UHhhSHppeGpocXJUU2p2c1NnMzhJVTlXWm9aSUQ1aEttOGJKR1llblJ5YVY0S0dmWkM1ZFZ1d2NMenBCSTZLcGRLdW8zMzhTaHZ4dnJqOXRyeDRvVjVDTDAyMmhwb2xR?oc=5",
-      "date": "Sun, 13 Dec 2026 03:19:40 GMT",
-      "desc": "South Korea's Property Tax Revenue Share Ranks First Among OECD Members&nbsp;&nbsp;조선일보"
+      "title": "South Korea's Q3 economic growth revised up to 1.1% on strong exports - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkhYeUpVZEt0bU9HOVBGOWJ2aXRXMjUtZFExelVLTFd4UjlOLTZTYTR4d1YwNjhQTWQtMEQ5S3Jqc01MaTdkMmZmaVJZT2s0amI2b0FCbmhjNHNQSU03RlVzbURZaDY0T1BFNmlfS1o1QmZfN29tckFSRUttS3B3bng5OURfQ25BTkZzRFlLdGhqcGF2RnQ1UWlvaE1Cd0hHZ1UzYmxYZ3BzWVU?oc=5",
+      "date": "Wed, 09 Dec 2026 06:05:07 GMT",
+      "desc": "South Korea's Q3 economic growth revised up to 1.1% on strong exports&nbsp;&nbsp;Anadolu Ajansı"
     },
     {
       "title": "ADB raises South Korea growth forecast to 3.2% - upi",
@@ -51,10 +51,10 @@
       "desc": "ADB raises South Korea growth forecast to 3.2%&nbsp;&nbsp;upi"
     },
     {
-      "title": "South Korea's Q3 economic growth revised up to 1.1% on strong exports - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkhYeUpVZEt0bU9HOVBGOWJ2aXRXMjUtZFExelVLTFd4UjlOLTZTYTR4d1YwNjhQTWQtMEQ5S3Jqc01MaTdkMmZmaVJZT2s0amI2b0FCbmhjNHNQSU03RlVzbURZaDY0T1BFNmlfS1o1QmZfN29tckFSRUttS3B3bng5OURfQ25BTkZzRFlLdGhqcGF2RnQ1UWlvaE1Cd0hHZ1UzYmxYZ3BzWVU?oc=5",
-      "date": "Wed, 09 Dec 2026 06:05:07 GMT",
-      "desc": "South Korea's Q3 economic growth revised up to 1.1% on strong exports&nbsp;&nbsp;Anadolu Ajansı"
+      "title": "South Korea's Property Tax Revenue Share Ranks First Among OECD Members - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2hFalV4ZVhLRjVUR3ZBTFJfUEE5eWNvaXRZZkxYbk41M1JvNkd6UHhhSHppeGpocXJUU2p2c1NnMzhJVTlXWm9aSUQ1aEttOGJKR1llblJ5YVY0S0dmWkM1ZFZ1d2NMenBCSTZLcGRLdW8zMzhTaHZ4dnJqOXRyeDRvVjVDTDAyMmhwb2xR?oc=5",
+      "date": "Sun, 13 Dec 2026 03:19:40 GMT",
+      "desc": "South Korea's Property Tax Revenue Share Ranks First Among OECD Members&nbsp;&nbsp;조선일보"
     },
     {
       "title": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom - The Korea Herald",
@@ -63,22 +63,22 @@
       "desc": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom&nbsp;&nbsp;The Korea Herald"
     },
     {
+      "title": "SK Hynix and Samsung HBM Market Share Gap Narrows to Single Digits - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMDJuMlBCN0ZERG1Oa2hTYmhFemVzdERFVkFfdmJQRHVMUDhmQkhUQUNMbzJDQXE1bFpIZ0Z2RTlvYXNoejFXVGRndTQxSDI2SUdSMzVWeGdvY2M4SGszM25IOVRVR1p5UVdLakFvYThwLUpkakEzaFdScTc2VEdKNk9VM1RsOS1K?oc=5",
+      "date": "Sun, 13 Dec 2026 06:11:44 GMT",
+      "desc": "SK Hynix and Samsung HBM Market Share Gap Narrows to Single Digits&nbsp;&nbsp;조선일보"
+    },
+    {
       "title": "Samsung, SK Hynix Market Cap Share Hits 7-Month Low... When Will Semiconductors Recover? - news.sbs.co.kr",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YUlNzSTdIVkNOeHRLbVJzRXRIMHNVSEd6eHJOWEQtNm1vbVo3TC11T2FLVUNaejYxZzY4elhPUmlmMWNnRXVaQlJPR0ZBWXpGVnZ1TEZieXdZLUZQdlZrQ2c0eV9meUNmMlphUlNn?oc=5",
       "date": "Sun, 13 Dec 2026 00:37:26 GMT",
       "desc": "Samsung, SK Hynix Market Cap Share Hits 7-Month Low... When Will Semiconductors Recover?&nbsp;&nbsp;news.sbs.co.kr"
     },
     {
-      "title": "Synopsys Unveils AI Semiconductor Simulator as Samsung, SK Hynix Race to Speed Development - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OdTlJSUFfdkkwOW1aTUliODU3eG0xV3M2eVdEcHE1ZUNuWVNrRE5DeEduckU5TXV3emZ5Q01jVVY1YkZhNW1TWVA0LVdyNkhmZzluTnIwdXFJZUlaZ1o2TV9OZUZvUEdHRzAza2w5elRWZm1xdVE?oc=5",
-      "date": "Fri, 11 Dec 2026 04:55:00 GMT",
-      "desc": "Synopsys Unveils AI Semiconductor Simulator as Samsung, SK Hynix Race to Speed Development&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble - TweakTown",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlRYeW84dGVTT0Ruc2RkM0N1b25ZVEM4Snl4SXBwWEF2YW13V2FjZkVUc1hMeEMtaHJOSDZUNkpHNXJYVTl4eHpUQ0d3bHZzWlVwMFBYYklFTmdaVzdPc0MzV09leGpTUENhSDRZMnNNN0tkcEJGNUt5RlVrNEtxUDI1RUJLamU3SVFiUTBYRzFTTlRCak5qVTVQWW1TTnJoOXNFYUlVOFI3TWc2UU9pWjc0cDhEOFh3OXppeThpcHZmejQxdDJZNXpuY1ZRaTI5Ync?oc=5",
-      "date": "Sat, 12 Dec 2026 08:17:14 GMT",
-      "desc": "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble&nbsp;&nbsp;TweakTown"
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNeHkybTFBendvNXFhc2VYeVRxS3g3U29LYmdZX0h0bFFyQ3JhckdTWGxQYTVaalowQ3BBNWZsbjFhem1ra1RnSmtObUswSzh4WWFmODlCdlRqVFNkWjRNdF9aNGtVZXRtVW5tU3NnRlF6ck1EdUs1S3o3R0VxWUM5VWg0WFU2VnVpUXdESGN0bUFQcVhMemZTeHNXTEl2MGRUOC1kTkFWNjh0NU1CN0VKbjR1LVRGUXAwZHdFNXdHZmpWN3J1LTVrMWdyX0ppRGhrZXc1UVdwZ241Z1ZxdEpHbEtjU3ROU05obXVoa3pCd2hoMWkxSGlocWk1V2VMWTk3alRHNTIzUmEyZGQwVVdnclVHZVNjM1NPSGVROGcyOTFuaXBzMjRmaUhtNndLblpDalJRem5samRHcGpVUnFpcVNndXljckRWeUlXbWlPeUE1emxPSjBwMjBWbmY0QTZRa1E?oc=5",
+      "date": "Mon, 07 Dec 2026 13:02:44 GMT",
+      "desc": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval&nbsp;&n"
     }
   ],
   "worldStocks": [
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-13 05:25 UTC"
+  "updatedAt": "2026-12-13 09:23 UTC"
 }
