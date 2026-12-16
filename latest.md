@@ -2,6 +2,7 @@
 
 - **모아봐** — http://www.moabbs.com/board/cboard?cid=21 
 - **aagag.com** — https://aagag.com/
+- **etoland** - https://etoland.co.kr/b/star02/list
 
 ## 뉴스 / 트렌드 포털
 - **다음뉴스 실시간 트렌드** — https://news.daum.net/
