@@ -1,37 +1,67 @@
 {
   "globalNews": [
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 10:02:36 GMT",
-      "desc": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 01:44:27 GMT",
-      "desc": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 18:08:21 GMT",
+      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
     },
     {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 13:16:43 GMT",
-      "desc": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
+      "date": "Wed, 16 Dec 2026 14:22:58 GMT",
+      "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 00:07:01 GMT",
-      "desc": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests."
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 16:54:50 GMT",
+      "desc": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
     },
     {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 07:38:40 GMT",
-      "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 14:21:56 GMT",
+      "desc": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+    },
+    {
+      "title": "US immigration agent charged over death of Alex Pretti still being sought",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 18:53:22 GMT",
+      "desc": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
     }
   ],
   "koreaNews": [
+    {
+      "title": "The Binance Hack Tests U.S.-South Korea Crypto Coordination - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0VwMXhWTWJ3TlFDLTYzZXFKUmVtbG9JRnpmQm95V3RNbm1KSXVDYk11ZW10Y1o0OXIzUXBUVTEtbkRkbWQ3anNoRnFDUEtOR29hYkJrWnVMWGhsVi0xUi1EbFhXbmdjZkFMMjVGcXRGLVVMMS04T2NyU0xjcVR0LUg4bnM5U3FHSEhzMGJn?oc=5",
+      "date": "Wed, 16 Dec 2026 15:40:54 GMT",
+      "desc": "The Binance Hack Tests U.S.-South Korea Crypto Coordination&nbsp;&nbsp;Korea Economic Institute of America -"
+    },
+    {
+      "title": "China, Japan and South Korea bring competing interests to G20 - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWlNHRkhDNlpJcGZobFdBcGNaS09xYWtpS3pfMlJhVEkzYmoxSU1jMUFYX3lwNGpodXZoNEY2alBiWkdlOUhFSGdnYmhjVGY1S0JMeUZxMDhCS192YlBRblJUcWF1R3J4YXNzbnZfTDE5Y05BUHVWcnp4SGl3ZDVhMHVfMjhSRHVzWHRSNVdzdlVVR0VpeW1SRGEyN0lCUnV2RmFVZHNSTDHSAa4BQVVfeXFMT2NDVTkxMEk5MVRIUFRvSmdpWnViRGxZcmFYU1Z5WkUxS195MjFYVXc0MllwcjktR1NaTU1pWjQxc0pBZGxxMWUxUWZlaktybzBzaXJWNDc5NkU1Um1VdG53OEdKdTVESTRIZXFwM3ZjTmQtSEhKanZZTGtuZTliT2JpSnhSSWJBUmNpVGRRUUhXVENpUURtWFhjaXRQVVB2eGJHZTdVazVrNzA3V0x3?oc=5",
+      "date": "Mon, 14 Dec 2026 09:59:57 GMT",
+      "desc": "China, Japan and South Korea bring competing interests to G20&nbsp;&nbsp;Al Jazeera"
+    },
+    {
+      "title": "Korea's economy continues to grow. So why is consumption in a funk? - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUZYYmNzdnRQbDdValExdDludXZBbFAxUzY2RkhhN20tUGZNRVlSc1pRa0t1VS1KWTZVUW5zcnhTWlhJY0lRR291clp4NVJSaUVGczItYVJXUC0zQlhnc3B1UWV0NkZrZ2ZRWUZzN1Y4VjIzMGRrdWR0MWpJdDI0cmRHNlBnYkYyVXNjQ19KdUhpa056VDNUSEtubzFON3N5bnNOZndWdkdYNW9vN01SNUp0ZmNxd0kw?oc=5",
+      "date": "Tue, 15 Dec 2026 22:02:41 GMT",
+      "desc": "Korea's economy continues to grow. So why is consumption in a funk?&nbsp;&nbsp;Korea JoongAng Daily"
+    },
+    {
+      "title": "SK Chairman Chey Tae-won Warns South Korea Has Five Years to Find New Growth Engine or 60-Year Growth Miracle Ends - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vc2ViaXloNUUzbFltSGMyWjBsbndhTk9JLUJ0Z0pjSWFXUUZ4Y3FNd1RIR0oxV0dmalJCTTMwbUR5MVREVkhpU1lqcEdpMkNwMlppcnBMNDdXZ3pNekc5Q3Bub29GY0VCa3hMQXZ5VHBvc3BtUlE?oc=5",
+      "date": "Wed, 16 Dec 2026 03:55:00 GMT",
+      "desc": "SK Chairman Chey Tae-won Warns South Korea Has Five Years to Find New Growth Engine or 60-Year Growth Miracle Ends&nbsp;&nbsp;BigGo Finance"
+    },
+    {
+      "title": "What Korea Tells Us About the Next Phase of the AI Boom - AMRO ASIA",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVXI2RWtpMlFXWk9lUGJNZzFWR1A5eEJ3SU83Szc1MTNUc01QcjYyWFo5SDVDSHRrblVXTV91b3dQY1Z2WFpPYkdIdDBYaUtjT2JCOVhURDlRaUhwQ3F5UjA1UFlhUlVtU1EzeVctVU5OaDZrc2ZQcWd3WWhWVkMzM0VYV3hxM0Jr?oc=5",
+      "date": "Wed, 16 Dec 2026 06:34:39 GMT",
+      "desc": "What Korea Tells Us About the Next Phase of the AI Boom&nbsp;&nbsp;AMRO ASIA"
+    },
     {
       "title": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWGV0YWFtSnBpVVJlM0Z4UTNNZEdHYTFBQ180Z2hKV1c2TlFnLWZXNzYyOEp1dEdQYVNfVVZvQnJwb2VMano4VTd0RTBocVFxOXZnNnlkdV83T1NON2pDcFFuT2o5QmptWkZOS2o0S3JPR3lUYnc?oc=5",
@@ -45,111 +75,99 @@
       "desc": "Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit&nbsp;&nbsp;digitimes"
     },
     {
-      "title": "South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52emIwMFRodXRpMEVyUzI5eWVtMUlYcEMxV2VKOWFVOXBXeGF5QmtBN0NxQVZTcW1LdFdVNzQ2Z0FGcEFLd09QRVBEQmdCek9FUENhUFpIcnVzb2VXSGRyaXhreU9xdHo3ZG5iWkthbHlsOWxx?oc=5",
-      "date": "Wed, 16 Dec 2026 11:05:52 GMT",
-      "desc": "South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix&nbsp;&nbsp;Businesskorea"
-    },
-    {
       "title": "Foreign Investors Dumped 2.5 Trillion Won of Samsung Electronics and SK Hynix in Two Days, but Bought Semiconductor ETFs Instead ... Why? - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mU2plVk5nejhMUWk3eVhJUlZEM1NUaXgweWRjVVd5d2pLUmpha2l0MWNaNnVYYjdINUFRczlmb3Z4UFlrdlphTW82VUEzTHM?oc=5",
       "date": "Wed, 16 Dec 2026 08:54:55 GMT",
       "desc": "Foreign Investors Dumped 2.5 Trillion Won of Samsung Electronics and SK Hynix in Two Days, but Bought Semiconductor ETFs Instead ... Why?&nbsp;&nbsp;매일경제"
-    },
-    {
-      "title": "U.S. AI Semiconductor Stocks Weaken; Samsung, SK Hynix Fall 1%-2% in Premarket - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtUUtGS0hQakNoNnVNbFdzbGtKVEl4aHZmaFhkTmZLSXljTDg5VmRDRkJ5RFVlRzRWNklhVWdYaUJsU2FqRGlZQmZubnJ3TmRFWWtXQQ?oc=5",
-      "date": "Tue, 15 Dec 2026 23:25:06 GMT",
-      "desc": "U.S. AI Semiconductor Stocks Weaken; Samsung, SK Hynix Fall 1%-2% in Premarket&nbsp;&nbsp;뉴스1"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 119.22,
-      "change": -8.31,
-      "pct": -6.52,
+      "price": 121.84,
+      "change": -1.78,
+      "pct": -1.44,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 317.41,
-      "change": -13.56,
-      "pct": -4.1,
+      "price": 332.08,
+      "change": 8.88,
+      "pct": 2.75,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 415.79,
-      "change": -4.49,
-      "pct": -1.07,
+      "price": 452.33,
+      "change": 43.83,
+      "pct": 10.73,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 51.32,
-      "change": -3.33,
-      "pct": -6.09,
+      "price": 53.68,
+      "change": 1.82,
+      "pct": 3.51,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 145.98,
-      "change": -9.67,
-      "pct": -6.21,
+      "price": 156.32,
+      "change": 7.97,
+      "pct": 5.37,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 156.44,
-      "change": -0.51,
-      "pct": -0.32,
+      "price": 170.74,
+      "change": 18.84,
+      "pct": 12.4,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 262.57,
-      "change": -6.28,
-      "pct": -2.34,
+      "price": 266.02,
+      "change": -0.57,
+      "pct": -0.21,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 327.68,
-      "change": -10.97,
-      "pct": -3.24,
+      "price": 326.97,
+      "change": -5.7,
+      "pct": -1.71,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 422.28,
-      "change": -17.63,
-      "pct": -4.01,
+      "price": 424.52,
+      "change": -3.67,
+      "pct": -0.86,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 6893.46,
-      "change": -172.71,
-      "pct": -2.44,
+      "price": 6979.08,
+      "change": -5.5,
+      "pct": -0.08,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 23106.43,
-      "change": -481.53,
-      "pct": -2.04,
+      "price": 23464.85,
+      "change": 156.1,
+      "pct": 0.67,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -205,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1353.09,
-      "change": 29.85,
-      "pct": 2.26,
+      "price": 1355.71,
+      "change": 32.47,
+      "pct": 2.45,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-16 13:51 UTC"
+  "updatedAt": "2026-12-16 19:22 UTC"
 }
