@@ -3,7 +3,7 @@
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 15:16:26 GMT",
+      "date": "Fri, 18 Dec 2026 18:22:59 GMT",
       "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
@@ -15,7 +15,7 @@
     {
       "title": "German states back commission to assess possible ban on far-right AfD",
       "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 14:01:45 GMT",
+      "date": "Fri, 18 Dec 2026 15:51:58 GMT",
       "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
     },
     {
@@ -25,10 +25,10 @@
       "desc": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     },
     {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 07:48:21 GMT",
-      "desc": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 16:24:32 GMT",
+      "desc": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
     }
   ],
   "koreaNews": [
@@ -57,10 +57,10 @@
       "desc": "The Binance Hack Tests U.S.-South Korea Crypto Coordination&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
-      "title": "South Korea’s Economic Miracle - Cato Institute",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlJCUk5TbjNpYTFHZDZkaWdsVm9UR0VCclhvWG9kcWV4N2QyUDRtd0kydGJ2R2ZBVDl6RXg5VXFoQVhId2RhTFVEMldJMEpuMFVod3FuS0J2UkJmWEFSSXNESUNpejUzeVBVekFya3psWXpCOEhMd21IaEc4YWV1MS13?oc=5",
-      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "desc": "South Korea’s Economic Miracle&nbsp;&nbsp;Cato Institute"
+      "title": "Trump hosts South Korea’s Lee in Palm Beach - Semafor",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNm8ycWxFcG85bEkxclJHQkpjb1B1d1Q5ZHN1bXVVbEEwdy11QVZtajlDcDRBQzFDNy1lZTB3c2ROOTRKSUZxeHlKdUM0cGx1X0hfcXR0NW14QUVOLUdGdVE3cWpUU1VVNURxYVhmMGgzbGR3UTZYOEI5ajJvcm1jd1dMMzZxUElSMGxyQVhR?oc=5",
+      "date": "Fri, 18 Dec 2026 09:58:00 GMT",
+      "desc": "Trump hosts South Korea’s Lee in Palm Beach&nbsp;&nbsp;Semafor"
     },
     {
       "title": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks - Invezz",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 136.34,
-      "change": 13.06,
-      "pct": 10.59,
+      "price": 139.17,
+      "change": 15.89,
+      "pct": 12.89,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 352.29,
-      "change": 18.89,
-      "pct": 5.66,
+      "price": 356.82,
+      "change": 23.42,
+      "pct": 7.02,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 499.82,
-      "change": 45.37,
-      "pct": 9.98,
+      "price": 512.61,
+      "change": 58.16,
+      "pct": 12.8,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 56.65,
-      "change": 3.0,
-      "pct": 5.59,
+      "price": 58.26,
+      "change": 4.61,
+      "pct": 8.59,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 165.75,
-      "change": 8.54,
-      "pct": 5.43,
+      "price": 169.61,
+      "change": 12.4,
+      "pct": 7.89,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 189.5,
-      "change": 18.71,
-      "pct": 10.95,
+      "price": 194.48,
+      "change": 23.69,
+      "pct": 13.87,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 278.83,
-      "change": 12.83,
-      "pct": 4.82,
+      "price": 282.27,
+      "change": 16.27,
+      "pct": 6.12,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 335.49,
-      "change": 8.92,
-      "pct": 2.73,
+      "price": 337.65,
+      "change": 11.08,
+      "pct": 3.39,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 447.68,
-      "change": 25.39,
-      "pct": 6.01,
+      "price": 448.03,
+      "change": 25.74,
+      "pct": 6.1,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7253.01,
-      "change": 278.93,
-      "pct": 4.0,
+      "price": 7295.49,
+      "change": 321.41,
+      "pct": 4.61,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24585.98,
-      "change": 1137.48,
-      "pct": 4.85,
+      "price": 24782.88,
+      "change": 1334.38,
+      "pct": 5.69,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1344.31,
-      "change": -8.89,
-      "pct": -0.66,
+      "price": 1340.71,
+      "change": -12.49,
+      "pct": -0.92,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-18 15:40 UTC"
+  "updatedAt": "2026-12-18 18:30 UTC"
 }
