@@ -1,28 +1,28 @@
 {
   "globalNews": [
     {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 23:57:19 GMT",
+      "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+    },
+    {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026 11:20:14 GMT",
       "desc": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+    },
+    {
       "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026 15:55:52 GMT",
       "desc": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 14:55:05 GMT",
-      "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
-    },
-    {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 15:54:00 GMT",
-      "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
     },
     {
       "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -51,16 +51,22 @@
       "desc": "S. Korean economy growing at solid pace, while consumption slows: finance ministry&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "Paradox of 4% Growth: Korea’s Chip Boom Masks a 39% Surge in Corporate Distress - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QYjFoeFVhM1J1Z05NbU5iM1l0LXI5endxNjhNcUstY3pDLThuQzFTSWJXZ2xkT3cyOWdObFRyUWlBSkZxM3cwal84a3M1eHcxNTdvaG5FcTBRRUlXT1VSNXNnd25OQWFsSHp2REFvaWlCMXkt?oc=5",
-      "date": "Thu, 17 Dec 2026 03:42:43 GMT",
-      "desc": "Paradox of 4% Growth: Korea’s Chip Boom Masks a 39% Surge in Corporate Distress&nbsp;&nbsp;Businesskorea"
+      "title": "South Korea’s Economic Miracle - Cato Institute",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlJCUk5TbjNpYTFHZDZkaWdsVm9UR0VCclhvWG9kcWV4N2QyUDRtd0kydGJ2R2ZBVDl6RXg5VXFoQVhId2RhTFVEMldJMEpuMFVod3FuS0J2UkJmWEFSSXNESUNpejUzeVBVekFya3psWXpCOEhMd21IaEc4YWV1MS13?oc=5",
+      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "desc": "South Korea’s Economic Miracle&nbsp;&nbsp;Cato Institute"
     },
     {
-      "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea - The Quantum Insider",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWIzbUdLRng5djkwUkNPdEpsQXBMYUlLZHVTR1NfZUpGR0xkTllvUHdmeHdVSXlfY2Q3aHpzS0J4MVJObU5JOTZtNGlfSVM4anlZSl9TM1hQZXJEQWdiTXI3QXZLeUlVQWJnc0QwVGxTR25UNFVZMlN2X1ZDYWdubHowYnhscnBuMGRSU0Qxb1FUUmlS?oc=5",
-      "date": "Thu, 17 Dec 2026 12:42:47 GMT",
-      "desc": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea&nbsp;&nbsp;The Quantum Insider"
+      "title": "South Korea’s Economy Grows Faster Than Expected in Third Quarter - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdZa2s4Tl9abC1VNTVrc08zclh0T3M0TE1PWEpMSjc4N1dOdlV1T3l2eG1QN3JHRVdMajdlTlFPQ0ZWSmFNYjJ5QzU0UURDX1RFVmotY0VqT3hhV3dtd21wZlhPWVl1VktWd05hbVRfTEM4ZF9WZG1UUUNPSHFMWkpNbllzNDdJNW5sRkJkMUdNcjhHVmlUWGZFOUNBU0JLbGJF?oc=5",
+      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "desc": "South Korea’s Economy Grows Faster Than Expected in Third Quarter&nbsp;&nbsp;WSJ"
+    },
+    {
+      "title": "Kospi Reclaims 5,200 as Samsung Electronics, SK Hynix Rebound Despite Foreign Selling - bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdzQyUVdvVTdzTko5RW96bzBCTXJoSEFUblpvY25zRm03NEhXQnNUZ1djLW1Ibm4yMk4zam95MG5iTkcya3VqNzJiU09FV3hXUUktVg?oc=5",
+      "date": "Fri, 18 Dec 2026 00:53:49 GMT",
+      "desc": "Kospi Reclaims 5,200 as Samsung Electronics, SK Hynix Rebound Despite Foreign Selling&nbsp;&nbsp;bloomingbit"
     },
     {
       "title": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance - 매일경제",
@@ -69,105 +75,99 @@
       "desc": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance&nbsp;&nbsp;매일경제"
     },
     {
-      "title": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWGV0YWFtSnBpVVJlM0Z4UTNNZEdHYTFBQ180Z2hKV1c2TlFnLWZXNzYyOEp1dEdQYVNfVVZvQnJwb2VMano4VTd0RTBocVFxOXZnNnlkdV83T1NON2pDcFFuT2o5QmptWkZOS2o0S3JPR3lUYnc?oc=5",
-      "date": "Wed, 16 Dec 2026 08:25:00 GMT",
-      "desc": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Korean chipmakers turn to Japan as advanced packaging becomes next competitive advantage - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSU1TTW5DRE9kQkMwQk9mLTYwRV8zbkxOUGVqd1Q2VG40YkplVjd5U2wxdDJtczNvQWxjQjlneEF4ZzJsOE94dmc1cEZTeXI3cjVxOFpNYU5wSThCZExBTER2VU16UTdLaWwzWmJibHAtVmxvVFlkY1pLQlN3X0t3Y0dVUkFHUURUZE1aZTZvRHB2eUdDSWg1T2l3dEJfa1hUYkFoTmk1X3lmMERXVWUwZVpMdVVEeFd5bWFRdzY0WUxZclBGaWhkZE01WkhvX3lncWhqNUhTM1Q?oc=5",
-      "date": "Wed, 16 Dec 2026 22:03:32 GMT",
-      "desc": "Korean chipmakers turn to Japan as advanced packaging becomes next competitive advantage&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5",
+      "date": "Thu, 17 Dec 2026 15:35:00 GMT",
+      "desc": "On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows&nbsp;&nbsp;BigGo Finance"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 137.29,
-      "change": 18.07,
-      "pct": 15.16,
+      "price": 137.77,
+      "change": 18.55,
+      "pct": 15.56,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 355.29,
-      "change": 37.88,
-      "pct": 11.93,
+      "price": 357.07,
+      "change": 39.66,
+      "pct": 12.49,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 500.37,
-      "change": 84.58,
-      "pct": 20.34,
+      "price": 507.18,
+      "change": 91.39,
+      "pct": 21.98,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 57.98,
-      "change": 6.66,
-      "pct": 12.97,
+      "price": 58.59,
+      "change": 7.27,
+      "pct": 14.17,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 166.03,
-      "change": 20.05,
-      "pct": 13.73,
+      "price": 168.01,
+      "change": 22.03,
+      "pct": 15.09,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 189.99,
-      "change": 33.55,
-      "pct": 21.45,
+      "price": 192.6,
+      "change": 36.16,
+      "pct": 23.11,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 279.48,
-      "change": 16.91,
-      "pct": 6.44,
+      "price": 279.92,
+      "change": 17.35,
+      "pct": 6.61,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 328.8,
-      "change": 1.12,
-      "pct": 0.34,
+      "price": 328.73,
+      "change": 1.05,
+      "pct": 0.32,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 440.48,
-      "change": 18.2,
-      "pct": 4.31,
+      "price": 439.2,
+      "change": 16.92,
+      "pct": 4.01,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7174.96,
-      "change": 281.5,
-      "pct": 4.08,
+      "price": 7196.6,
+      "change": 303.14,
+      "pct": 4.4,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24357.45,
-      "change": 1251.02,
-      "pct": 5.41,
+      "price": 24420.18,
+      "change": 1313.75,
+      "pct": 5.69,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 179000.0,
-      "change": 7300.0,
-      "pct": 4.25,
+      "price": 180100.0,
+      "change": 6100.0,
+      "pct": 3.51,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1224000.0,
-      "change": 69000.0,
-      "pct": 5.97,
+      "price": 1247000.0,
+      "change": 71000.0,
+      "pct": 6.04,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 265000.0,
-      "change": -4000.0,
-      "pct": -1.49,
+      "price": 272000.0,
+      "change": 6000.0,
+      "pct": 2.26,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 95200.0,
-      "change": -3700.0,
-      "pct": -3.74,
+      "price": 97100.0,
+      "change": 1000.0,
+      "pct": 1.04,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 149200.0,
-      "change": -6700.0,
-      "pct": -4.3,
+      "price": 151000.0,
+      "change": 3300.0,
+      "pct": 2.23,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5153.66,
-      "change": 143.62,
-      "pct": 2.87,
+      "price": 5214.04,
+      "change": 174.35,
+      "pct": 3.46,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1341.45,
-      "change": 0.56,
-      "pct": 0.04,
+      "price": 1339.53,
+      "change": -13.67,
+      "pct": -1.01,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-17 18:44 UTC"
+  "updatedAt": "2026-12-18 01:10 UTC"
 }
