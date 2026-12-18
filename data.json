@@ -1,48 +1,60 @@
 {
   "globalNews": [
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 23:57:19 GMT",
+      "date": "Fri, 18 Dec 2026 05:44:39 GMT",
       "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
     },
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 11:20:14 GMT",
-      "desc": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 08:22:27 GMT",
+      "desc": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 08:07:32 GMT",
+      "desc": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 03:13:59 GMT",
+      "desc": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+    },
+    {
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026 00:32:48 GMT",
       "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 15:55:52 GMT",
-      "desc": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026 16:38:34 GMT",
-      "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
     }
   ],
   "koreaNews": [
+    {
+      "title": "South Korea's small businesses contribute up to $720 billion a year - upi",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXE5amNINU5rbk5RYXVkQ2NyOFZiUXZZUGdwVGdGU3FFVTNkT2xlaURLNlE2U1FTUnNyRDBmazRNU3FXbFBiRi1LSTJKaV9wb0lDS1RFVldJazAwLS1yM3kyWTMyQjdzLTU2emxVVTFDajBaYTVoVFZGcGZ2QmxyVExjNzdhTUZTNTRsVmJPR1RNUTNlU3VhZWg1cjJQZ9IBowFBVV95cUxQbTY5YTZQekZETlFWd1h0ai1LXzhrTkNhZmhUWEFBenJvYzJuUzRIeXNVRzVvdHE3ZkFMVGFIVzRyYTZJYmVxREVwSUFWTC1oRmRUd3FoRWhqQnJIRXd6WGlRSHB5dWdPQTFSR2dkTmU0RUhia2VZTWF0NTZOMmNVSVgyRWpTNjEtM1IyMl9SNG5CSDAzanluMG02WTR6X2htUFdJ?oc=5",
+      "date": "Fri, 18 Dec 2026 01:12:18 GMT",
+      "desc": "South Korea's small businesses contribute up to $720 billion a year&nbsp;&nbsp;upi"
+    },
+    {
+      "title": "Exclusive: Global Economists Warn Bank of Korea Relocation Could Shake Korean Economy Trust - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRFF0b2dkYnBPTlExTkx3MGpLQld6d1MzUUdWTzhiRXhteTNOTTVPcTF2TS02OUJDX2l4S19hTzNEMkNiSk5sblFweElBQ2NyaU93R3EwZzZXVUZkTmd6ZEp5N2tMNFBFSUZNd1N5dFZMZGRZMXljUnByNUFhWXBmTnFuY2JSUDZOelQ0NGdR?oc=5",
+      "date": "Fri, 18 Dec 2026 06:06:07 GMT",
+      "desc": "Exclusive: Global Economists Warn Bank of Korea Relocation Could Shake Korean Economy Trust&nbsp;&nbsp;조선일보"
+    },
+    {
+      "title": "Regulator vows to close gap between upbeat data and household reality in 2027 - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1lMSVFweTEtc0JnWWdGTDM2dW1fRmhMMnliNDNybHR1NWd0NVJvQUhpR3FMMmx2YjRGczhVSHVjNUJ5NE1hUkNRQWtqdDk3QkRnREpFU1hzUGd5cDFiVXk2RUdLN0FoSmttSFlOMU9jZWhfZ0ZCZlZTVTFYZGIxYkFkRnplRzBmY0hxTE5qMEZvekZfWXNPQ1l0QUlXRktBbFl4T1BhUUh0RmxyQ1pCNFpJWnBESnJ2TExQTkFaZ3paaW44RFFRQzBR?oc=5",
+      "date": "Fri, 18 Dec 2026 07:33:08 GMT",
+      "desc": "Regulator vows to close gap between upbeat data and household reality in 2027&nbsp;&nbsp;Korea JoongAng Daily"
+    },
     {
       "title": "Trust Built the U.S.-South Korea Alliance. Speed Will Decide Its AI Future. - Korea Economic Institute of America -",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0JpM2xDS243T3BjVjRQZXk5NzdCdWUtdThYXzM2M21naVNydVVqN2MwWlQ4Y3BzZmRPRm1CX0JTT0RmTUZUdHNwbHUzNGhiekxiYjRJSzNMZ0FqOWhCazZFRlZGeG12TVFiWG5pcGRWdXpYeEVfbWZUZTNaY0FlQXRXSDNTTFJUTG1SX2lfbm5XOWJxdmhkWUpDR1FmajZq?oc=5",
       "date": "Thu, 17 Dec 2026 16:02:47 GMT",
       "desc": "Trust Built the U.S.-South Korea Alliance. Speed Will Decide Its AI Future.&nbsp;&nbsp;Korea Economic Institute of America -"
-    },
-    {
-      "title": "South Korea and Europe: A Partnership at a Crossroads - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDRTcmwwdDgzVHFJbTdEckJoUjh0NU1wZzhLRFp3LVN6MXVrZ3YzSWJ2dllyX1BZblpNVUE5SHNuaUZMT2lqakU0TDBadjFyVkJxdVAyMV9DLVlRcTVXOVdhaERKbGtaSXAxczV2MGt5R1pWeTQzajRCQU5icW5WWDdCM2tpbHdIeXpPMTF3?oc=5",
-      "date": "Thu, 17 Dec 2026 16:44:33 GMT",
-      "desc": "South Korea and Europe: A Partnership at a Crossroads&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
     },
     {
       "title": "S. Korean economy growing at solid pace, while consumption slows: finance ministry - The Korea Herald",
@@ -51,34 +63,22 @@
       "desc": "S. Korean economy growing at solid pace, while consumption slows: finance ministry&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "South Korea’s Economic Miracle - Cato Institute",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlJCUk5TbjNpYTFHZDZkaWdsVm9UR0VCclhvWG9kcWV4N2QyUDRtd0kydGJ2R2ZBVDl6RXg5VXFoQVhId2RhTFVEMldJMEpuMFVod3FuS0J2UkJmWEFSSXNESUNpejUzeVBVekFya3psWXpCOEhMd21IaEc4YWV1MS13?oc=5",
-      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "desc": "South Korea’s Economic Miracle&nbsp;&nbsp;Cato Institute"
+      "title": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdjRrbTBaVHFzdEFTUExKMnI5MVIwMzJFcXlRRmp5WVk0R3FKbnNPVWhOQmhTYUFkOXFhXzQzNUw2YjcwNF93RFRyRlItanNqekUwX0c3MjhubUN4X2s1SVlON3pydll6d2R6cjZVSmJZeHdrLTdPM1JUcWc3ZWNwYTZFRjU1bjJsMnc?oc=5",
+      "date": "Fri, 18 Dec 2026 05:38:12 GMT",
+      "desc": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks&nbsp;&nbsp;Invezz"
     },
     {
-      "title": "South Korea’s Economy Grows Faster Than Expected in Third Quarter - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdZa2s4Tl9abC1VNTVrc08zclh0T3M0TE1PWEpMSjc4N1dOdlV1T3l2eG1QN3JHRVdMajdlTlFPQ0ZWSmFNYjJ5QzU0UURDX1RFVmotY0VqT3hhV3dtd21wZlhPWVl1VktWd05hbVRfTEM4ZF9WZG1UUUNPSHFMWkpNbllzNDdJNW5sRkJkMUdNcjhHVmlUWGZFOUNBU0JLbGJF?oc=5",
-      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "desc": "South Korea’s Economy Grows Faster Than Expected in Third Quarter&nbsp;&nbsp;WSJ"
+      "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
+      "date": "Fri, 18 Dec 2026 02:35:00 GMT",
+      "desc": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Kospi Reclaims 5,200 as Samsung Electronics, SK Hynix Rebound Despite Foreign Selling - bloomingbit",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdzQyUVdvVTdzTko5RW96bzBCTXJoSEFUblpvY25zRm03NEhXQnNUZ1djLW1Ibm4yMk4zam95MG5iTkcya3VqNzJiU09FV3hXUUktVg?oc=5",
       "date": "Fri, 18 Dec 2026 00:53:49 GMT",
       "desc": "Kospi Reclaims 5,200 as Samsung Electronics, SK Hynix Rebound Despite Foreign Selling&nbsp;&nbsp;bloomingbit"
-    },
-    {
-      "title": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iYk1lTWUtWEwyaU1CZTJ6S2k1TzN4NUhzNERnR3VSZmRsQkVhbjJydXdHejk4V1ZxQlNYRDBHSlNvbnBfN2ZVU1BMdlFtWU0?oc=5",
-      "date": "Thu, 17 Dec 2026 06:28:17 GMT",
-      "desc": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance&nbsp;&nbsp;매일경제"
-    },
-    {
-      "title": "On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5",
-      "date": "Thu, 17 Dec 2026 15:35:00 GMT",
-      "desc": "On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows&nbsp;&nbsp;BigGo Finance"
     }
   ],
   "worldStocks": [
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 180100.0,
-      "change": 6100.0,
-      "pct": 3.51,
+      "price": 178100.0,
+      "change": 4100.0,
+      "pct": 2.36,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1247000.0,
-      "change": 71000.0,
-      "pct": 6.04,
+      "price": 1225000.0,
+      "change": 49000.0,
+      "pct": 4.17,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 272000.0,
-      "change": 6000.0,
-      "pct": 2.26,
+      "price": 272500.0,
+      "change": 6500.0,
+      "pct": 2.44,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 97100.0,
-      "change": 1000.0,
-      "pct": 1.04,
+      "price": 96300.0,
+      "change": 200.0,
+      "pct": 0.21,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 151000.0,
-      "change": 3300.0,
-      "pct": 2.23,
+      "price": 150900.0,
+      "change": 3200.0,
+      "pct": 2.17,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5214.04,
-      "change": 174.35,
-      "pct": 3.46,
+      "price": 5150.48,
+      "change": 110.79,
+      "pct": 2.2,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1339.53,
-      "change": -13.67,
-      "pct": -1.01,
+      "price": 1345.78,
+      "change": -7.42,
+      "pct": -0.55,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-18 01:10 UTC"
+  "updatedAt": "2026-12-18 09:00 UTC"
 }
