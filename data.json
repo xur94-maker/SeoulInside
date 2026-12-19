@@ -1,6 +1,18 @@
 {
   "globalNews": [
     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026 15:59:59 GMT",
+      "desc": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+    },
+    {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026 23:54:54 GMT",
@@ -13,22 +25,10 @@
       "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 07:27:23 GMT",
-      "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-    },
-    {
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 19 Dec 2026 13:01:23 GMT",
       "desc": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
-    },
-    {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
     }
   ],
   "koreaNews": [
@@ -45,12 +45,6 @@
       "desc": "South Korea's small businesses contribute up to $720 billion a year&nbsp;&nbsp;upi"
     },
     {
-      "title": "South Korea's Lee says countries should take responsibility for their own defense - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUGRxOE1QZkZhbGh1b1hVNzNvVkhDYUZIZF9iSGtCMVpXQ3lFMUdNcm9WNGJmN3hoMF9MaEVNR0pfb2gyS1dhbHQxeU1XeDlSQ3ZjSmU5YktYYTdoUW1iVzFwR0dmVU5QZ2w4c1BhVGhrQnVfQVJjUEh2MzVOdnpnX0MzXzdBQnVranBIM0VoN3g5UmkxYVRPZXB6Y2xjN2packxib3BhWFpGMzJwU0tGbm9OQk42V1MyOU5VNGItVQ?oc=5",
-      "date": "Fri, 18 Dec 2026 23:34:21 GMT",
-      "desc": "South Korea's Lee says countries should take responsibility for their own defense&nbsp;&nbsp;Anadolu Ajansı"
-    },
-    {
       "title": "S. Korean economy growing at solid pace, while consumption slows: finance ministry - The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sajBfWGVqcnhtRHlEdndCbjVxZXdqWXlfdlNOcVowbnlzMTBERVY0UkgzeG9tVzAzc3RPZ2JJRW9RWUVEYTA5SWZ4bUtaZU5yMndlZnQ0TQ?oc=5",
       "date": "Thu, 17 Dec 2026 01:13:51 GMT",
@@ -61,6 +55,12 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0VwMXhWTWJ3TlFDLTYzZXFKUmVtbG9JRnpmQm95V3RNbm1KSXVDYk11ZW10Y1o0OXIzUXBUVTEtbkRkbWQ3anNoRnFDUEtOR29hYkJrWnVMWGhsVi0xUi1EbFhXbmdjZkFMMjVGcXRGLVVMMS04T2NyU0xjcVR0LUg4bnM5U3FHSEhzMGJn?oc=5",
       "date": "Wed, 16 Dec 2026 15:40:54 GMT",
       "desc": "The Binance Hack Tests U.S.-South Korea Crypto Coordination&nbsp;&nbsp;Korea Economic Institute of America -"
+    },
+    {
+      "title": "South Korea's Lee says countries should take responsibility for their own defense - US Muslims",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVFta1VUcGxIdENfQy1rclVIRlJtcllYUDVHN0pkZm8wTDAwdnN0VjZSVVBRbnlhSEV4VlJINkNfejFMTnFBLXg0UEFjazI5bm10LXI1bTFYak85TVowbGxwdXAzOXhCU0pqaDZsVUNvT3dCaVc2S1ZyZjUtY2JzeThxTERjZG9yY3NfaU1Ick55VnlkbXlhTEF6Um9qdHVNSzZDZVc0NjBxSkNnNHA00gG_AUFVX3lxTE4wV3Q1aXZVdEZ2Ui1BeUI3SVZtZEk2OGpYd1RJVDMxZ0ViLWh2NXdoX1ZJeEZVdHBkX25USlA0V3IyR3lQaWVITWQ1MmRacDF6YlR3Y1dWRE90SUk1N2dpSVhHOHdwYzR4Y1RFWG5sLTJaZFNDNjdCbUs5eGVqU2p4TjJLa1AyeEZNTHRIb2k2Rmh2M0I4VXROQXI5NUlfMUZMblZjdlFXbGt5TDhZODE1dmpwM0M2UmUyRnM3ZmNV?oc=5",
+      "date": "Fri, 18 Dec 2026 22:28:12 GMT",
+      "desc": "South Korea's Lee says countries should take responsibility for their own defense&nbsp;&nbsp;US Muslims"
     },
     {
       "title": "Micron Posts Record Results, but South Korea's Samsung Electronics and SK Hynix Stay Cold… Concerns Over Supply-Demand Gap as Foreigners Sell ₩12.6 Trillion Net - BigGo Finance",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-19 14:55 UTC"
+  "updatedAt": "2026-12-19 17:57 UTC"
 }
