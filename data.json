@@ -1,66 +1,72 @@
 {
   "globalNews": [
     {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 23:54:54 GMT",
+      "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+    },
+    {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 18:22:59 GMT",
+      "date": "Fri, 18 Dec 2026 21:45:15 GMT",
       "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 12:49:23 GMT",
-      "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026 19:55:02 GMT",
+      "desc": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
     },
     {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 15:51:58 GMT",
-      "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
-    },
-    {
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 08:22:27 GMT",
-      "desc": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
-    },
-    {
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026 16:24:32 GMT",
-      "desc": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026 00:33:50 GMT",
+      "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
     }
   ],
   "koreaNews": [
     {
-      "title": "South Korea's small businesses contribute up to $720 billion a year - upi",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXE5amNINU5rbk5RYXVkQ2NyOFZiUXZZUGdwVGdGU3FFVTNkT2xlaURLNlE2U1FTUnNyRDBmazRNU3FXbFBiRi1LSTJKaV9wb0lDS1RFVldJazAwLS1yM3kyWTMyQjdzLTU2emxVVTFDajBaYTVoVFZGcGZ2QmxyVExjNzdhTUZTNTRsVmJPR1RNUTNlU3VhZWg1cjJQZ9IBowFBVV95cUxQbTY5YTZQekZETlFWd1h0ai1LXzhrTkNhZmhUWEFBenJvYzJuUzRIeXNVRzVvdHE3ZkFMVGFIVzRyYTZJYmVxREVwSUFWTC1oRmRUd3FoRWhqQnJIRXd6WGlRSHB5dWdPQTFSR2dkTmU0RUhia2VZTWF0NTZOMmNVSVgyRWpTNjEtM1IyMl9SNG5CSDAzanluMG02WTR6X2htUFdJ?oc=5",
-      "date": "Fri, 18 Dec 2026 01:12:18 GMT",
-      "desc": "South Korea's small businesses contribute up to $720 billion a year&nbsp;&nbsp;upi"
+      "title": "South Korea's Lee says countries should take responsibility for their own defense - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUGRxOE1QZkZhbGh1b1hVNzNvVkhDYUZIZF9iSGtCMVpXQ3lFMUdNcm9WNGJmN3hoMF9MaEVNR0pfb2gyS1dhbHQxeU1XeDlSQ3ZjSmU5YktYYTdoUW1iVzFwR0dmVU5QZ2w4c1BhVGhrQnVfQVJjUEh2MzVOdnpnX0MzXzdBQnVranBIM0VoN3g5UmkxYVRPZXB6Y2xjN2packxib3BhWFpGMzJwU0tGbm9OQk42V1MyOU5VNGItVQ?oc=5",
+      "date": "Fri, 18 Dec 2026 23:34:21 GMT",
+      "desc": "South Korea's Lee says countries should take responsibility for their own defense&nbsp;&nbsp;Anadolu Ajansı"
     },
     {
-      "title": "Regulator vows to close gap between upbeat data and household reality in 2027 - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1lMSVFweTEtc0JnWWdGTDM2dW1fRmhMMnliNDNybHR1NWd0NVJvQUhpR3FMMmx2YjRGczhVSHVjNUJ5NE1hUkNRQWtqdDk3QkRnREpFU1hzUGd5cDFiVXk2RUdLN0FoSmttSFlOMU9jZWhfZ0ZCZlZTVTFYZGIxYkFkRnplRzBmY0hxTE5qMEZvekZfWXNPQ1l0QUlXRktBbFl4T1BhUUh0RmxyQ1pCNFpJWnBESnJ2TExQTkFaZ3paaW44RFFRQzBR?oc=5",
-      "date": "Fri, 18 Dec 2026 07:33:08 GMT",
-      "desc": "Regulator vows to close gap between upbeat data and household reality in 2027&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRDdfTnRFYk5URDI3Y1ZRR09nTlRnYzl3dlhYWGlqa3U1QjFZbmw1RkZWLWJtQS1WODJaV1YwcGxOWFJsOHNNa1F4QlA5MWNJWmE1M0h5UkhHUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 23:34:00 GMT",
+      "desc": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security&nbsp;&nbsp;Yonhap News Agency"
     },
     {
-      "title": "S. Korean economy growing at solid pace, while consumption slows: finance ministry - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sajBfWGVqcnhtRHlEdndCbjVxZXdqWXlfdlNOcVowbnlzMTBERVY0UkgzeG9tVzAzc3RPZ2JJRW9RWUVEYTA5SWZ4bUtaZU5yMndlZnQ0TQ?oc=5",
-      "date": "Thu, 17 Dec 2026 01:13:51 GMT",
-      "desc": "S. Korean economy growing at solid pace, while consumption slows: finance ministry&nbsp;&nbsp;The Korea Herald"
+      "title": "Lee says US cooperation stabilizes South Korea's economy and security - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjl4QVZodGV5SU9kNHQ4dnJ5VnZJaXRPV0lhc1dOUUhjMkR2VWprcGdWZVkxWEduTGNYZ2NxWUZfeDg1dF9raHRPVjh6XzBreVdLbHZWdTdNZi0wQndTaG05T3ZKVGVubEFzWFd3bWlNTjhzN2RnN2Vxc1dWUkMwREt0MlMtQWZ10gGcAUFVX3lxTFBjN3paOW0zOXZXZXVBN3hLRWxjemZhdmREb241RkJTOHExWW5nVTUxc2xhRkR4RDlSRkFkdS1NeVpqX1JvU2VwRU9XVjlTSUdNcm0ySWJUcmJzUGoyV3pUXzZqaXl4VTd3Z1p6bVBWQ1d3b1hqbmVJeVZ3cGVmVVd4LTNfbUVMakhaUVNIaTBUYzRKVk1ERkNDTVFYNA?oc=5",
+      "date": "Fri, 18 Dec 2026 22:01:00 GMT",
+      "desc": "Lee says US cooperation stabilizes South Korea's economy and security&nbsp;&nbsp;Chosunbiz"
     },
     {
-      "title": "The Binance Hack Tests U.S.-South Korea Crypto Coordination - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0VwMXhWTWJ3TlFDLTYzZXFKUmVtbG9JRnpmQm95V3RNbm1KSXVDYk11ZW10Y1o0OXIzUXBUVTEtbkRkbWQ3anNoRnFDUEtOR29hYkJrWnVMWGhsVi0xUi1EbFhXbmdjZkFMMjVGcXRGLVVMMS04T2NyU0xjcVR0LUg4bnM5U3FHSEhzMGJn?oc=5",
-      "date": "Wed, 16 Dec 2026 15:40:54 GMT",
-      "desc": "The Binance Hack Tests U.S.-South Korea Crypto Coordination&nbsp;&nbsp;Korea Economic Institute of America -"
+      "title": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy Stances - Forth.News",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5saG5mVC1rOFBIanlpV05WaWR1Y3luWnRqdGIwclRjWWpzYUtvQXdZSlo0R3cxRHVWWlRLMUd1VXlaaFZCTWNsbXkya2ZsLS1aWWZnLXVVakgxUFZ4dFd6clR3?oc=5",
+      "date": "Fri, 18 Dec 2026 23:12:11 GMT",
+      "desc": "Trump Signals 2027 North Korea Meeting, Highlights Economy and Foreign Policy Stances&nbsp;&nbsp;Forth.News"
     },
     {
-      "title": "Trump hosts South Korea’s Lee in Palm Beach - Semafor",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNm8ycWxFcG85bEkxclJHQkpjb1B1d1Q5ZHN1bXVVbEEwdy11QVZtajlDcDRBQzFDNy1lZTB3c2ROOTRKSUZxeHlKdUM0cGx1X0hfcXR0NW14QUVOLUdGdVE3cWpUU1VVNURxYVhmMGgzbGR3UTZYOEI5ajJvcm1jd1dMMzZxUElSMGxyQVhR?oc=5",
-      "date": "Fri, 18 Dec 2026 09:58:00 GMT",
-      "desc": "Trump hosts South Korea’s Lee in Palm Beach&nbsp;&nbsp;Semafor"
+      "title": "President Lee: \"South Korea's Economy and Security Stabilizing Thanks to U.S. Cooperation... Trump's Great Leadership\" - news.sbs.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JM0NMbXNSVTRoOTg1OThINDllU0FXWjZ5ZFJJYWRsSHI0RFA5N3BzOC1sX3BENTJBSUZwZmd2QWV3WDdpQ3pobTJoa0NSeUpNeTB0bWFOMEhxN2ExMHhPZWFNaFcwWW9QM0ZPSGNB?oc=5",
+      "date": "Fri, 18 Dec 2026 21:47:42 GMT",
+      "desc": "President Lee: \"South Korea's Economy and Security Stabilizing Thanks to U.S. Cooperation... Trump's Great Leadership\"&nbsp;&nbsp;news.sbs.co.kr"
+    },
+    {
+      "title": "Samsung Electronics: ₩600,000 vs. ₩230,000; SK hynix: ₩3,800,000 vs. ₩1,050,000—Why Such a Wide Gap in Price Targets? - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KWkItaGhCNVp3LUFDd3ZjWGI5ZmRIYzhnNE12cUZtWkpBbW9pN1VSYjRtaWFVUzhjQTd6UUxkR0ZZQ0NKM1Jjbk1MOUdzVVk?oc=5",
+      "date": "Fri, 18 Dec 2026 21:04:52 GMT",
+      "desc": "Samsung Electronics: ₩600,000 vs. ₩230,000; SK hynix: ₩3,800,000 vs. ₩1,050,000—Why Such a Wide Gap in Price Targets?&nbsp;&nbsp;매일경제"
     },
     {
       "title": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks - Invezz",
@@ -69,105 +75,99 @@
       "desc": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks&nbsp;&nbsp;Invezz"
     },
     {
-      "title": "\"30 Years Until Samsung Electronics Hits 180,000 Won and SK hynix 1.2 Million Won Again?\"... Semiconductor Expert's Chilling Warning - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85eFR5MXBpdU94M1FUMW8yM1VwdzJydk96RGJ0VGotMkNTbjFTUEpvS1daMW05eURFNnUtZDFoYU1MenhQalRJa01VblJIcm5jVTQyY2xHdk16bnBCR254RVBFWWJoOHN6THFseXdzenp5Y2ljX1FBTA?oc=5",
-      "date": "Fri, 18 Dec 2026 11:18:20 GMT",
-      "desc": "\"30 Years Until Samsung Electronics Hits 180,000 Won and SK hynix 1.2 Million Won Again?\"... Semiconductor Expert's Chilling Warning&nbsp;&nbsp;아시아경제"
-    },
-    {
-      "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
-      "date": "Fri, 18 Dec 2026 02:35:00 GMT",
-      "desc": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge&nbsp;&nbsp;BigGo Finance"
+      "title": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWGV0YWFtSnBpVVJlM0Z4UTNNZEdHYTFBQ180Z2hKV1c2TlFnLWZXNzYyOEp1dEdQYVNfVVZvQnJwb2VMano4VTd0RTBocVFxOXZnNnlkdV83T1NON2pDcFFuT2o5QmptWkZOS2o0S3JPR3lUYnc?oc=5",
+      "date": "Wed, 16 Dec 2026 08:25:00 GMT",
+      "desc": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs&nbsp;&nbsp;BigGo Finance"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 139.17,
-      "change": 15.89,
-      "pct": 12.89,
+      "price": 141.22,
+      "change": 17.94,
+      "pct": 14.55,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 356.82,
-      "change": 23.42,
-      "pct": 7.02,
+      "price": 355.06,
+      "change": 21.66,
+      "pct": 6.5,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 512.61,
-      "change": 58.16,
-      "pct": 12.8,
+      "price": 512.84,
+      "change": 58.39,
+      "pct": 12.85,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 58.26,
-      "change": 4.61,
-      "pct": 8.59,
+      "price": 58.8,
+      "change": 5.15,
+      "pct": 9.6,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 169.61,
-      "change": 12.4,
-      "pct": 7.89,
+      "price": 168.85,
+      "change": 11.64,
+      "pct": 7.4,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 194.48,
-      "change": 23.69,
-      "pct": 13.87,
+      "price": 195.25,
+      "change": 24.46,
+      "pct": 14.32,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 282.27,
-      "change": 16.27,
-      "pct": 6.12,
+      "price": 282.49,
+      "change": 16.49,
+      "pct": 6.2,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 337.65,
-      "change": 11.08,
-      "pct": 3.39,
+      "price": 337.76,
+      "change": 11.19,
+      "pct": 3.43,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 448.03,
-      "change": 25.74,
-      "pct": 6.1,
+      "price": 452.15,
+      "change": 29.86,
+      "pct": 7.07,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7295.49,
-      "change": 321.41,
-      "pct": 4.61,
+      "price": 7301.33,
+      "change": 327.25,
+      "pct": 4.69,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24782.88,
-      "change": 1334.38,
-      "pct": 5.69,
+      "price": 24888.18,
+      "change": 1439.68,
+      "pct": 6.14,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1340.71,
-      "change": -12.49,
-      "pct": -0.92,
+      "price": 1344.02,
+      "change": -9.18,
+      "pct": -0.68,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-18 18:30 UTC"
+  "updatedAt": "2026-12-19 00:59 UTC"
 }
