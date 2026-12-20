@@ -1,9 +1,21 @@
 {
   "globalNews": [
     {
-      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 14:38:23 GMT",
+      "desc": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 14:42:11 GMT",
+      "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
+    },
+    {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 05:48:41 GMT",
+      "date": "Sun, 20 Dec 2026 11:14:22 GMT",
       "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
     },
     {
@@ -13,22 +25,10 @@
       "desc": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
     },
     {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 05:26:43 GMT",
-      "desc": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 04:15:07 GMT",
-      "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-    },
-    {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 19:12:38 GMT",
-      "desc": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 13:11:23 GMT",
+      "desc": "Its government releases documents dating back to the 16th Century it says support the historic claim."
     }
   ],
   "koreaNews": [
@@ -39,10 +39,16 @@
       "desc": "South Korea's small businesses contribute up to $720 billion a year&nbsp;&nbsp;upi"
     },
     {
-      "title": "Chinese own most foreign-held homes in South Korea. Where are they settling? - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaVp1LXAtV3MxUUFOV3RvTm1Bak5zVVJBV2RFa3JVcEV2YVlFZThHcHZkTjRyNE5aSlhGTmF6SXZMMkZVRjRHSTd5dGwwTEVFOEc0M3IzNlRLSmo2eDRXYUVpUUUzeHFsbGpmTWdxWXpqZi0tU1BMTndZaXVmTk52djJyUi1qS01DeXdCQVVGeGdwZHY5SmdBU0lFYm5tRHZVbFlEa3dQMVRxdElWMVZndzE0a2tUanoxdWtyM1VtTm4wcTA0VUFhRXJ4eGNPaknSAc8BQVVfeXFMUHBJb0RsTmJsS0duZ242X1d2OTBkSGZYUkw2UXh0c2FjYlVlRjBEYUt6cy1RSTdCVHB1Z0otRUtGdVFmemh5cXIwODhzUXpEU1NtMW45dlZBcTNIZTIzZWNNVHlCOWNyckRqZEF6dGtGcXdTWG5sOTU4U2FWQTgxOE5CNldRODloYXRobU43X09iUUxfUVdJazRKaDJzMDdSOERTVE5qeWN6U3Z6MzVVeVFBUm94TG51SVY3OGt5bzg5QlNWRnZnUzVRNXFJQVhB?oc=5",
-      "date": "Sun, 20 Dec 2026 08:00:08 GMT",
-      "desc": "Chinese own most foreign-held homes in South Korea. Where are they settling?&nbsp;&nbsp;South China Morning Post"
+      "title": "South Korea’s Economic Miracle - Cato Institute",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlJCUk5TbjNpYTFHZDZkaWdsVm9UR0VCclhvWG9kcWV4N2QyUDRtd0kydGJ2R2ZBVDl6RXg5VXFoQVhId2RhTFVEMldJMEpuMFVod3FuS0J2UkJmWEFSSXNESUNpejUzeVBVekFya3psWXpCOEhMd21IaEc4YWV1MS13?oc=5",
+      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "desc": "South Korea’s Economic Miracle&nbsp;&nbsp;Cato Institute"
+    },
+    {
+      "title": "South Korea’s Economy Grows Faster Than Expected in Third Quarter - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdZa2s4Tl9abC1VNTVrc08zclh0T3M0TE1PWEpMSjc4N1dOdlV1T3l2eG1QN3JHRVdMajdlTlFPQ0ZWSmFNYjJ5QzU0UURDX1RFVmotY0VqT3hhV3dtd21wZlhPWVl1VktWd05hbVRfTEM4ZF9WZG1UUUNPSHFMWkpNbllzNDdJNW5sRkJkMUdNcjhHVmlUWGZFOUNBU0JLbGJF?oc=5",
+      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "desc": "South Korea’s Economy Grows Faster Than Expected in Third Quarter&nbsp;&nbsp;WSJ"
     },
     {
       "title": "The Binance Hack Tests U.S.-South Korea Crypto Coordination - Korea Economic Institute of America -",
@@ -51,16 +57,10 @@
       "desc": "The Binance Hack Tests U.S.-South Korea Crypto Coordination&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
-      "title": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRDdfTnRFYk5URDI3Y1ZRR09nTlRnYzl3dlhYWGlqa3U1QjFZbmw1RkZWLWJtQS1WODJaV1YwcGxOWFJsOHNNa1F4QlA5MWNJWmE1M0h5UkhHUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 23:34:00 GMT",
-      "desc": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security&nbsp;&nbsp;Yonhap News Agency"
-    },
-    {
-      "title": "Korea's economy continues to grow. So why is consumption in a funk? - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUZYYmNzdnRQbDdValExdDludXZBbFAxUzY2RkhhN20tUGZNRVlSc1pRa0t1VS1KWTZVUW5zcnhTWlhJY0lRR291clp4NVJSaUVGczItYVJXUC0zQlhnc3B1UWV0NkZrZ2ZRWUZzN1Y4VjIzMGRrdWR0MWpJdDI0cmRHNlBnYkYyVXNjQ19KdUhpa056VDNUSEtubzFON3N5bnNOZndWdkdYNW9vN01SNUp0ZmNxd0kw?oc=5",
-      "date": "Tue, 15 Dec 2026 22:02:41 GMT",
-      "desc": "Korea's economy continues to grow. So why is consumption in a funk?&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "South Korea: Export Nation or Ecosystem Power? - CSIS | Center for Strategic and International Studies",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBeEl6MG8wY0VEbDdUZnVrXzBVUWRVRjRDNjN2Qm1UYW85NWNsclZ5WlE4OEV6N3AxaFo3MEhXSy1pYm9wSGlLQXBhUFl4d0xyVXh1dzZuaW94YjJBRjB6SVBIZFMtSV9CMXNnd2s4V1R3bHpnMnhkWmstWnRIbXc?oc=5",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "desc": "South Korea: Export Nation or Ecosystem Power?&nbsp;&nbsp;CSIS | Center for Strategic and International Studies"
     },
     {
       "title": "Falling memory prices rattle Samsung, SK hynix investors as peak fears grow - Korea JoongAng Daily",
@@ -69,10 +69,10 @@
       "desc": "Falling memory prices rattle Samsung, SK hynix investors as peak fears grow&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZHpnS3hweW9BNjlsb25IRk90eUY4M2ljN0xqbmNTZ0Jhdk1aWlluUXpXcHNvWm5odWZCeVlQd1o5VzdIeXhLQnBkUkptUW93NWRTbG1uaC1uaXNqclprWVBLbTNDWi10ZEl4bnc4cm9LamFiQlE?oc=5",
-      "date": "Sat, 19 Dec 2026 21:35:00 GMT",
-      "desc": "Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy&nbsp;&nbsp;BigGo Finance"
+      "title": "US Think Tank: Samsung, SK Should Sell HBM Only to US-Approved Firms, Expanding China Sanctions to Customer Controls - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41aTVsTlBxYnB5SEZLT0lYdkpXQklOYXdwQ3QyQ3h0dWJzWVpPY1dybjZlTFNQcV9aR3laVlB4VG5UTktabjFxWE4xUTEzVkRIanhvZF9Nd203ZThIU2pOREVCaDdVWG1oTk53elZiWnlldHBZS1E?oc=5",
+      "date": "Sun, 20 Dec 2026 10:00:32 GMT",
+      "desc": "US Think Tank: Samsung, SK Should Sell HBM Only to US-Approved Firms, Expanding China Sanctions to Customer Controls&nbsp;&nbsp;BigGo Finance"
     },
     {
       "title": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks - Invezz",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-20 08:54 UTC"
+  "updatedAt": "2026-12-20 15:09 UTC"
 }
