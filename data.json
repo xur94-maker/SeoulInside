@@ -1,19 +1,25 @@
 {
   "globalNews": [
     {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 21 Dec 2026 15:54:41 GMT",
+      "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+    },
+    {
       "title": "Four Seasons singer Frankie Valli dies aged 92",
       "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 05:35:00 GMT",
+      "date": "Mon, 21 Dec 2026 13:26:08 GMT",
       "desc": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
     },
     {
       "title": "European investigators to help Serbia establish cause of deadly explosion",
       "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 05:14:59 GMT",
+      "date": "Mon, 21 Dec 2026 13:08:30 GMT",
       "desc": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
     },
     {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 21 Dec 2026 09:41:29 GMT",
       "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
@@ -23,50 +29,26 @@
       "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 21 Dec 2026 00:12:22 GMT",
       "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
-    },
-    {
-      "title": "Stanford student charged with rape returned to class - many on campus now want to know why",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 02:48:47 GMT",
-      "desc": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
     }
   ],
   "koreaNews": [
-    {
-      "title": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ieDRhN25OZ0ZXOVN6ejZIdjlVTHNES0ZMbFFWdDAyZ1EwQ1VSN3h1YlUxMVNiRDBWLXVwUlg3MFpPcl8tSU9HUmhpQndXdGtIOVdQLWRqdjNiNzNZWnprTG1ZOU9pdWo3LUdpWWxhbGVtT3kx?oc=5",
-      "date": "Mon, 21 Dec 2026 01:44:45 GMT",
-      "desc": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure&nbsp;&nbsp;Businesskorea"
-    },
-    {
-      "title": "Which economy did best in 2026? - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
-      "date": "Sun, 20 Dec 2026 15:56:00 GMT",
-      "desc": "Which economy did best in 2026?&nbsp;&nbsp;The Economist"
-    },
-    {
-      "title": "S. Korean economy growing at solid pace, while consumption slows: finance ministry - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sajBfWGVqcnhtRHlEdndCbjVxZXdqWXlfdlNOcVowbnlzMTBERVY0UkgzeG9tVzAzc3RPZ2JJRW9RWUVEYTA5SWZ4bUtaZU5yMndlZnQ0TQ?oc=5",
-      "date": "Thu, 17 Dec 2026 01:13:51 GMT",
-      "desc": "S. Korean economy growing at solid pace, while consumption slows: finance ministry&nbsp;&nbsp;The Korea Herald"
-    },
-    {
-      "title": "Topic: Korea economy growth - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FV0JVN0xOM095ZXNmRUpUdUU2MVA4d1ZDUnlKbGVIdnp0dVNhOFJ4N0R6enEtZ0VlYld0XzIyWmVTZ0FUZ0NsdWhrX2MzT255UEd6NFNlYWp0cFcxOE5FTl90cjdzUQ?oc=5",
-      "date": "Sun, 20 Dec 2026 18:07:21 GMT",
-      "desc": "Topic: Korea economy growth&nbsp;&nbsp;The Korea Times"
-    },
-    {
-      "title": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security - Yonhap News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRDdfTnRFYk5URDI3Y1ZRR09nTlRnYzl3dlhYWGlqa3U1QjFZbmw1RkZWLWJtQS1WODJaV1YwcGxOWFJsOHNNa1F4QlA5MWNJWmE1M0h5UkhHUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 23:34:00 GMT",
-      "desc": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security&nbsp;&nbsp;Yonhap News Agency"
-    },
     {
       "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch - The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoSTNUaUFEWU9WY25IUUYyVGZnUlFDX2hxZEVwd1V1c0RYSFpfQVZkRnlqaHJrNnJhakhHc3hILXBBWXVtamV1aXk4aDYyM0x5NlAya1VXdw?oc=5",
       "date": "Mon, 21 Dec 2026 06:00:36 GMT",
       "desc": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch&nbsp;&nbsp;The Korea Herald"
+    },
+    {
+      "title": "Samsung, SK Hynix face shortage of Japanese chip equipment parts - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkpORHNTOVJBQ0xMUnotN0lsa3JjNENScVNZNlJfZE9RVUFEa2ltRXAxYlNkTjlsMTQzelJGZHZsUVVMVXF3NUZCeUNyY050SGhYTkp2U3lJNDNWT3FlYWVLZFhITmNWN3Zmc19UNHNPYkZsN1N5SXJaVlZmNWRONnY2ckJ0NVhnZGk4dTl5ZkloaTBXaHZaMw?oc=5",
+      "date": "Mon, 21 Dec 2026 03:25:00 GMT",
+      "desc": "Samsung, SK Hynix face shortage of Japanese chip equipment parts&nbsp;&nbsp;digitimes"
+    },
+    {
+      "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries - TrendForce",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
+      "date": "Mon, 21 Dec 2026 01:33:47 GMT",
+      "desc": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries&nbsp;&nbsp;TrendForce"
     },
     {
       "title": "Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보",
@@ -75,99 +57,99 @@
       "desc": "Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Component Shortages May Delay Chip Tool Deliveries in 2027 - TrendForce",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
-      "date": "Mon, 21 Dec 2026 01:33:47 GMT",
-      "desc": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Component Shortages May Delay Chip Tool Deliveries in 2027&nbsp;&nbsp;TrendForce"
+      "title": "Samsung, SK hynix to Pour Over 120 Trillion Won Into Chip Plants This Year - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TzBDNk53LW9lcUprSjQ0MnpNZ3NxaTI1UGVFcVU1Um1yWUZ6LWJMM0kxZVdJOEc4R0ZubThEZjRGYVNuTEJZN3djMlJ0cHM1SnR3SkZKN1VTQ1E2amdZWjZHZmZXZjFJT0VyMHdNaXZRQjh3WVE?oc=5",
+      "date": "Mon, 21 Dec 2026 08:55:00 GMT",
+      "desc": "Samsung, SK hynix to Pour Over 120 Trillion Won Into Chip Plants This Year&nbsp;&nbsp;BigGo Finance"
     }
   ],
   "worldStocks": [
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.22,
-      "change": 17.94,
-      "pct": 14.55,
+      "price": 141.71,
+      "change": 3.94,
+      "pct": 2.86,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 355.06,
-      "change": 21.66,
-      "pct": 6.5,
+      "price": 356.12,
+      "change": -0.95,
+      "pct": -0.27,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 512.84,
-      "change": 58.39,
-      "pct": 12.85,
+      "price": 500.0,
+      "change": -7.18,
+      "pct": -1.42,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 58.8,
-      "change": 5.15,
-      "pct": 9.6,
+      "price": 58.37,
+      "change": -0.23,
+      "pct": -0.38,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 168.85,
-      "change": 11.64,
-      "pct": 7.4,
+      "price": 164.29,
+      "change": -3.72,
+      "pct": -2.21,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 195.25,
-      "change": 24.46,
-      "pct": 14.32,
+      "price": 195.6,
+      "change": 3.0,
+      "pct": 1.56,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 282.49,
-      "change": 16.49,
-      "pct": 6.2,
+      "price": 290.11,
+      "change": 10.19,
+      "pct": 3.64,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 337.76,
-      "change": 11.19,
-      "pct": 3.43,
+      "price": 341.57,
+      "change": 12.84,
+      "pct": 3.91,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 452.15,
-      "change": 29.86,
-      "pct": 7.07,
+      "price": 459.49,
+      "change": 20.29,
+      "pct": 4.62,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7301.33,
-      "change": 327.25,
-      "pct": 4.69,
+      "price": 7339.44,
+      "change": 142.84,
+      "pct": 1.98,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24888.18,
-      "change": 1439.68,
-      "pct": 6.14,
+      "price": 24969.8,
+      "change": 549.62,
+      "pct": 2.25,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +205,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1333.63,
-      "change": -5.17,
-      "pct": -0.39,
+      "price": 1333.21,
+      "change": -5.59,
+      "pct": -0.42,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-21 09:56 UTC"
+  "updatedAt": "2026-12-21 18:46 UTC"
 }
