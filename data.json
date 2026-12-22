@@ -3,8 +3,14 @@
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 01:35:15 GMT",
-      "desc": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      "date": "Tue, 22 Dec 2026 06:54:51 GMT",
+      "desc": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
+    },
+    {
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 06:00:17 GMT",
+      "desc": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
     },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -13,30 +19,42 @@
       "desc": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
     },
     {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 17:59:27 GMT",
-      "desc": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+      "title": "India bans foreigners from joining anti-government protests",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 07:46:08 GMT",
+      "desc": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
     },
     {
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 21 Dec 2026 22:44:35 GMT",
       "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 18:58:37 GMT",
-      "desc": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
     }
   ],
   "koreaNews": [
+    {
+      "title": "South Korea’s central bank fights plan to move it out of Seoul - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNDNIbEJJTGQ1UUo3ZDAwOGNIVkpIUHAzVVdFcVB6bW84MXlfc1hPcDZKU2ZoMjdVT2FKWlNOVzlfTnVlbmtXcHFyZ3JyQmdXeDFuQ2VBWGRrSV9sQldJWFpBQUtSdUYwQ0NoaUx3U2o?oc=5",
+      "date": "Tue, 22 Dec 2026 01:53:18 GMT",
+      "desc": "South Korea’s central bank fights plan to move it out of Seoul&nbsp;&nbsp;Financial Times"
+    },
     {
       "title": "South Korea sees stronger economic growth next year, aims to target inequality - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5",
       "date": "Tue, 22 Dec 2026 01:43:43 GMT",
       "desc": "South Korea sees stronger economic growth next year, aims to target inequality&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6LW1xQVBNU0tha3BUUXlKcHVXWkxjNTZCb041OUkxQ01ib0hsTlluZ0U5cVhXcHBfaXlycVpuSm0yUWF5YnZWZmpmM1ZQcHdaVUxNaldJTQ?oc=5",
+      "date": "Tue, 22 Dec 2026 04:26:02 GMT",
+      "desc": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's&nbsp;&nbsp;The Korea Herald"
+    },
+    {
+      "title": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5",
+      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "desc": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand&nbsp;&nbsp;Bloomberg.com"
     },
     {
       "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027 - WSJ",
@@ -45,40 +63,22 @@
       "desc": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "South Korea’s central bank hits out at government over possible relocation - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNDNIbEJJTGQ1UUo3ZDAwOGNIVkpIUHAzVVdFcVB6bW84MXlfc1hPcDZKU2ZoMjdVT2FKWlNOVzlfTnVlbmtXcHFyZ3JyQmdXeDFuQ2VBWGRrSV9sQldJWFpBQUtSdUYwQ0NoaUx3U2o?oc=5",
-      "date": "Tue, 22 Dec 2026 01:53:18 GMT",
-      "desc": "South Korea’s central bank hits out at government over possible relocation&nbsp;&nbsp;Financial Times"
+      "title": "U.S. chip bill clouds license renewals for Samsung, SK hynix plants in China - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlJwUURtTFZoTkpEbGI4Zm5XZkZXWjJMYXN1WkZ6Z1E3T0dDWnVDSjJKY2p3WFNTZ1l2SlNpOFl2d016SjhyQldfZGlqTXJFeUk2UjZDWHI0MHFTcHktRzMteU9NUGd2bHJ6dzN0QjB1UTZqaFVwUkprd1Fac01UeTlwQVJ2Zy16ZV9ZM01UN21uZ2F3cUVjYmt3MGVncTVmekxxTU9pWU9SbWFCazBfS2pWWm02cTM1LWVwWnJWN3M2MVVCMEZRMmln?oc=5",
+      "date": "Tue, 22 Dec 2026 09:24:38 GMT",
+      "desc": "U.S. chip bill clouds license renewals for Samsung, SK hynix plants in China&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound - K-VIBE",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNkw2Q1Y5N2pLQW1FbHJiYWw3UWdtYW1sZG1wVm5JNlg2V0dOLXBkZGQ2b2VYN0pPS29sYkhtNWtxVWF3N0hKb3JJSzBxTkxiT1FiMXhLRTRWLWvSAVZBVV95cUxQVGc2NkIyRC1YdVR0dFlhZXJyTk11ODFzUVpxYjRaUS1feDZjNjVXS1NjZk11X3lvZ3M3VGtiLXlmOWRCZUk1N0Q1clRVLXhNYXZVdGd3Zw?oc=5",
-      "date": "Tue, 22 Dec 2026 01:29:18 GMT",
-      "desc": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound&nbsp;&nbsp;K-VIBE"
+      "title": "Why are Samsung and SK Hynix stocks plunging over 4% today? - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanN4dlNWMVZ3ZDdNdGZMcmVfODJiWXB2UVJrSkhRQ2phWkJXc2t6ZnFEbTlUNy1nODY2SHQ2dkFMUTA4UGQ0dmFBX0Q4ZDdHNEZUNF9jUGtPV0lRVm1KVW56WF84WE03eW9oZmtjZGlvM0lTT1NYb2pVOVkxOFNwbjNNc2d3a0xiVzVVVU5admxscVZURkxEUw?oc=5",
+      "date": "Tue, 22 Dec 2026 05:12:31 GMT",
+      "desc": "Why are Samsung and SK Hynix stocks plunging over 4% today?&nbsp;&nbsp;Invezz"
     },
     {
-      "title": "(News Focus) S. Korea seeks to narrow economic divide in 2027 amid AI boom - Yonhap News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZWtUVXpOS1VVTXlkZXJ4c0pOS3hCSDl3UFRROEh6SnlrZG1ObDNyTEtsYWZzS0Z2UGNPcjhoWjFLdzFRRjE5WDFTVFd2NzY5T1FmY3VpMXRCUQ?oc=5",
-      "date": "Tue, 22 Dec 2026 01:31:36 GMT",
-      "desc": "(News Focus) S. Korea seeks to narrow economic divide in 2027 amid AI boom&nbsp;&nbsp;Yonhap News Agency"
-    },
-    {
-      "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoSTNUaUFEWU9WY25IUUYyVGZnUlFDX2hxZEVwd1V1c0RYSFpfQVZkRnlqaHJrNnJhakhHc3hILXBBWXVtamV1aXk4aDYyM0x5NlAya1VXdw?oc=5",
-      "date": "Mon, 21 Dec 2026 06:00:36 GMT",
-      "desc": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch&nbsp;&nbsp;The Korea Herald"
-    },
-    {
-      "title": "South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vdnBYeHhQa3pGTl9ad2NiMzlVNUFDNkZoR21CWkJmTS1YYWF0aXI4aXBXdnpNbDEwcDB6cEI5WnFVQnJnU0ZxLUlzZlhqWUV5VHdGWnJXamQ5Qkg4S2hDT0VabGJfYUlHMUtmdVlldERUczUtV1E?oc=5",
-      "date": "Tue, 22 Dec 2026 00:05:00 GMT",
-      "desc": "South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls&nbsp;&nbsp;BigGo Finance"
-    },
-    {
-      "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026 - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZllqeGdqYkFqZjdQa0RDbGFPUFFpdmFxTHRYVnBKUWdzdmlwdUE2cWpGcFIwX2RVSFh4T3BVeEJValdzdzRwNWtpZlgxVnBPcTFaNm9kQnNPTzUyT2hxRlZnekFTcDlmQ3B4dXY1SVB3X1F4VGlPYzJtQlZDUTRDenBjVVctcjVfbnpBQkNtU3NKVGF1THRQWA?oc=5",
-      "date": "Mon, 21 Dec 2026 07:42:47 GMT",
-      "desc": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026&nbsp;&nbsp;digitimes"
+      "title": "Samsung, SK hynix face tougher fight to sustain China operations - The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2ZzaDlXT2NybkZ6WXAxN3I5TkxpZVFzRGpCZnBHX1JNOV9MOXJqUHFzZzA0RC1QbEUxZlJVVnZLZWpuOUc1d01VSTh6VU9xUUFxVXA2cmdkSE5KT3FlLTEydkp4aFVFV2tjVEN0anRteUdGelF0SnRZQ0tvOG1fUWhCRXdSRXhvTWJMVnBPYVVzLTVmYTZ4eEpWcjhxazRLM3FJalV0c09PNk1fSmdJZFBzOE5nRTI4cnVERk1iMGLSAcYBQVVfeXFMTUZrNWJZazFKRW5yeXFacHAwVHNmZGpfaWtHZzZ0bEhVZm1QR0pvbWVScl80OGdCY283ZkZnalp6VTZMMzU5d3E2LXlFUExwS0lGUHhTMHh4QzFfVHdWVVlULUFtQ243YnlJOEpsdFhNbGFjUUdiVGRENFpIZEx6dFBPckRlWnlkakwycFZReWJkM09xazJ2MnNLU3VBYW4ybDJpX29uZFF4UGE4cVZ3WDFzWkN2cHVJZVl5ZnVPMmw2RzZSQk53?oc=5",
+      "date": "Tue, 22 Dec 2026 06:20:04 GMT",
+      "desc": "Samsung, SK hynix face tougher fight to sustain China operations&nbsp;&nbsp;The Korea Times"
     }
   ],
   "worldStocks": [
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 180900.0,
-      "change": 2800.0,
-      "pct": 1.57,
+      "price": 178900.0,
+      "change": 800.0,
+      "pct": 0.45,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1192000.0,
-      "change": -33000.0,
-      "pct": -2.69,
+      "price": 1182000.0,
+      "change": -43000.0,
+      "pct": -3.51,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 314000.0,
-      "change": 41500.0,
-      "pct": 15.23,
+      "price": 316000.0,
+      "change": 43500.0,
+      "pct": 15.96,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 107500.0,
-      "change": 11200.0,
-      "pct": 11.63,
+      "price": 107000.0,
+      "change": 10700.0,
+      "pct": 11.11,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 156900.0,
-      "change": 6000.0,
-      "pct": 3.98,
+      "price": 155800.0,
+      "change": 4900.0,
+      "pct": 3.25,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5202.43,
-      "change": 51.95,
-      "pct": 1.01,
+      "price": 5173.41,
+      "change": 22.93,
+      "pct": 0.45,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1339.68,
-      "change": -2.72,
-      "pct": -0.2,
+      "price": 1339.26,
+      "change": -3.14,
+      "pct": -0.23,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-22 02:58 UTC"
+  "updatedAt": "2026-12-22 09:43 UTC"
 }
