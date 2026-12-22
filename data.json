@@ -1,16 +1,16 @@
 {
   "globalNews": [
     {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 01:35:15 GMT",
+      "desc": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+    },
+    {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 21 Dec 2026 18:35:49 GMT",
       "desc": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 15:54:41 GMT",
-      "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -19,48 +19,48 @@
       "desc": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
     },
     {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+    },
+    {
       "title": "Two polar bears killed in Iceland after rare sighting in country",
       "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 21 Dec 2026 18:58:37 GMT",
       "desc": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 13:26:08 GMT",
-      "desc": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
     }
   ],
   "koreaNews": [
     {
-      "title": "What lower chip prices could mean for South Korea's economy - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY2x5WnRONXBfXzg2ZFc5NFVRcWJGbzE3UkhIblZfY291aEZnMF90MWJ1RGF0YXBSYldYYWdoOVRzc05qNGVKNnlHc3I2VDM2NXkyNklNRmxCMmh4akdxQ3h4Mno1QUdPWG5DRDB4WHpxQk1mZ2NaN1RvRV93RVk2RS0zMDltZTZkck5qSkJtaVJlX2tiNjJHVHRKTGc3SjRyV1JuS2pPQmFMQUdqcEpnS2Zxd3VPLVdnNHVKMndhemlNOTllZFhnZA?oc=5",
-      "date": "Mon, 21 Dec 2026 10:22:15 GMT",
-      "desc": "What lower chip prices could mean for South Korea's economy&nbsp;&nbsp;TradingView"
+      "title": "South Korea sees stronger economic growth next year, aims to target inequality - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5",
+      "date": "Tue, 22 Dec 2026 01:43:43 GMT",
+      "desc": "South Korea sees stronger economic growth next year, aims to target inequality&nbsp;&nbsp;Reuters"
     },
     {
-      "title": "South Korea Sends Antitrust Official to Washington as US Scrutinizes Digital Rules - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRC1JdWIxemhYemF2N2picGE1cUYwdUsxTjU1dVoyX01rbXdQTTBwTTRNdkw5d3pYZzlMdDUzWVF6aFhmZXp5TVJST0VvbHd6ZXdKeWRUdko5WWZ1WnRTYUtqYnh3cVJyeUZYTnYwZWhTeDkxSVVkSUVEZnBmUFVBbllkLV95WlVaOTdUczhRbE5NTUx3UUhxbUcxa1p5VUs2TWhuVnR4ODFkWTlpRzBYdUprRnUzYWs?oc=5",
-      "date": "Mon, 21 Dec 2026 18:47:35 GMT",
-      "desc": "South Korea Sends Antitrust Official to Washington as US Scrutinizes Digital Rules&nbsp;&nbsp;PYMNTS.com"
+      "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027 - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3R0ODVMUUtGdHVLME9DOHQ0NjdvdkJrQktrdkVEc2xuYk5DSXZ6TWVtbjBDeGFnMEtHdUQzRWNvYllzNjNtMnNVWV9nMXA4V29lbWlfWkFoaGVaLWUxMFJzcFk1cERqZlVNcVh3VzBldTllSUdSSXB3R1VwWVJ5SHdFUTRBaTRWX19KWW1RZGVxaHRCbnpZcDFuSFg?oc=5",
+      "date": "Tue, 22 Dec 2026 02:04:00 GMT",
+      "desc": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027&nbsp;&nbsp;WSJ"
     },
     {
-      "title": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ieDRhN25OZ0ZXOVN6ejZIdjlVTHNES0ZMbFFWdDAyZ1EwQ1VSN3h1YlUxMVNiRDBWLXVwUlg3MFpPcl8tSU9HUmhpQndXdGtIOVdQLWRqdjNiNzNZWnprTG1ZOU9pdWo3LUdpWWxhbGVtT3kx?oc=5",
-      "date": "Mon, 21 Dec 2026 01:44:45 GMT",
-      "desc": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure&nbsp;&nbsp;Businesskorea"
+      "title": "South Korea’s central bank hits out at government over possible relocation - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNDNIbEJJTGQ1UUo3ZDAwOGNIVkpIUHAzVVdFcVB6bW84MXlfc1hPcDZKU2ZoMjdVT2FKWlNOVzlfTnVlbmtXcHFyZ3JyQmdXeDFuQ2VBWGRrSV9sQldJWFpBQUtSdUYwQ0NoaUx3U2o?oc=5",
+      "date": "Tue, 22 Dec 2026 01:53:18 GMT",
+      "desc": "South Korea’s central bank hits out at government over possible relocation&nbsp;&nbsp;Financial Times"
     },
     {
-      "title": "South Korea's small businesses contribute up to $720 billion a year - upi",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXE5amNINU5rbk5RYXVkQ2NyOFZiUXZZUGdwVGdGU3FFVTNkT2xlaURLNlE2U1FTUnNyRDBmazRNU3FXbFBiRi1LSTJKaV9wb0lDS1RFVldJazAwLS1yM3kyWTMyQjdzLTU2emxVVTFDajBaYTVoVFZGcGZ2QmxyVExjNzdhTUZTNTRsVmJPR1RNUTNlU3VhZWg1cjJQZ9IBowFBVV95cUxQbTY5YTZQekZETlFWd1h0ai1LXzhrTkNhZmhUWEFBenJvYzJuUzRIeXNVRzVvdHE3ZkFMVGFIVzRyYTZJYmVxREVwSUFWTC1oRmRUd3FoRWhqQnJIRXd6WGlRSHB5dWdPQTFSR2dkTmU0RUhia2VZTWF0NTZOMmNVSVgyRWpTNjEtM1IyMl9SNG5CSDAzanluMG02WTR6X2htUFdJ?oc=5",
-      "date": "Fri, 18 Dec 2026 01:12:18 GMT",
-      "desc": "South Korea's small businesses contribute up to $720 billion a year&nbsp;&nbsp;upi"
+      "title": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound - K-VIBE",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNkw2Q1Y5N2pLQW1FbHJiYWw3UWdtYW1sZG1wVm5JNlg2V0dOLXBkZGQ2b2VYN0pPS29sYkhtNWtxVWF3N0hKb3JJSzBxTkxiT1FiMXhLRTRWLWvSAVZBVV95cUxQVGc2NkIyRC1YdVR0dFlhZXJyTk11ODFzUVpxYjRaUS1feDZjNjVXS1NjZk11X3lvZ3M3VGtiLXlmOWRCZUk1N0Q1clRVLXhNYXZVdGd3Zw?oc=5",
+      "date": "Tue, 22 Dec 2026 01:29:18 GMT",
+      "desc": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound&nbsp;&nbsp;K-VIBE"
     },
     {
-      "title": "Ministry of Finance and Economy Cautions Against Bank of Korea Relocation - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTJNcnF2dHA3STdTZHJnX3MtZFBZTUxxVlhIbW1rWGFyRlNjM2ZrTWdJN3p3Z2NxOVRsZTM5cFpady1uMEVaNTZxNHBVVHBsLVNmLWNqNG5LNUlraU56ZUZpd2dXQkhQdkpWSzJ3Smstc0FtWnA1MjNGUnF4WVJ1RVZXQndNdGJvSU9KdHNB?oc=5",
-      "date": "Mon, 21 Dec 2026 15:35:41 GMT",
-      "desc": "Ministry of Finance and Economy Cautions Against Bank of Korea Relocation&nbsp;&nbsp;조선일보"
+      "title": "(News Focus) S. Korea seeks to narrow economic divide in 2027 amid AI boom - Yonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZWtUVXpOS1VVTXlkZXJ4c0pOS3hCSDl3UFRROEh6SnlrZG1ObDNyTEtsYWZzS0Z2UGNPcjhoWjFLdzFRRjE5WDFTVFd2NzY5T1FmY3VpMXRCUQ?oc=5",
+      "date": "Tue, 22 Dec 2026 01:31:36 GMT",
+      "desc": "(News Focus) S. Korea seeks to narrow economic divide in 2027 amid AI boom&nbsp;&nbsp;Yonhap News Agency"
     },
     {
       "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch - The Korea Herald",
@@ -69,16 +69,16 @@
       "desc": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch&nbsp;&nbsp;The Korea Herald"
     },
     {
+      "title": "South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vdnBYeHhQa3pGTl9ad2NiMzlVNUFDNkZoR21CWkJmTS1YYWF0aXI4aXBXdnpNbDEwcDB6cEI5WnFVQnJnU0ZxLUlzZlhqWUV5VHdGWnJXamQ5Qkg4S2hDT0VabGJfYUlHMUtmdVlldERUczUtV1E?oc=5",
+      "date": "Tue, 22 Dec 2026 00:05:00 GMT",
+      "desc": "South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls&nbsp;&nbsp;BigGo Finance"
+    },
+    {
       "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026 - digitimes",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZllqeGdqYkFqZjdQa0RDbGFPUFFpdmFxTHRYVnBKUWdzdmlwdUE2cWpGcFIwX2RVSFh4T3BVeEJValdzdzRwNWtpZlgxVnBPcTFaNm9kQnNPTzUyT2hxRlZnekFTcDlmQ3B4dXY1SVB3X1F4VGlPYzJtQlZDUTRDenBjVVctcjVfbnpBQkNtU3NKVGF1THRQWA?oc=5",
       "date": "Mon, 21 Dec 2026 07:42:47 GMT",
       "desc": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026&nbsp;&nbsp;digitimes"
-    },
-    {
-      "title": "Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5",
-      "date": "Mon, 21 Dec 2026 05:42:10 GMT",
-      "desc": "Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix&nbsp;&nbsp;조선일보"
     }
   ],
   "worldStocks": [
@@ -175,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 185600.0,
-      "change": 6600.0,
-      "pct": 3.69,
+      "price": 180900.0,
+      "change": 2800.0,
+      "pct": 1.57,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1247000.0,
-      "change": 23000.0,
-      "pct": 1.88,
+      "price": 1192000.0,
+      "change": -33000.0,
+      "pct": -2.69,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
       "price": 314000.0,
-      "change": 49000.0,
-      "pct": 18.49,
+      "change": 41500.0,
+      "pct": 15.23,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 103200.0,
-      "change": 8000.0,
-      "pct": 8.4,
+      "price": 107500.0,
+      "change": 11200.0,
+      "pct": 11.63,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 156600.0,
-      "change": 7400.0,
-      "pct": 4.96,
+      "price": 156900.0,
+      "change": 6000.0,
+      "pct": 3.98,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5290.34,
-      "change": 136.68,
-      "pct": 2.65,
+      "price": 5202.43,
+      "change": 51.95,
+      "pct": 1.01,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1333.46,
-      "change": -5.34,
-      "pct": -0.4,
+      "price": 1339.68,
+      "change": -2.72,
+      "pct": -0.2,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-21 21:53 UTC"
+  "updatedAt": "2026-12-22 02:58 UTC"
 }
