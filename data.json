@@ -1,34 +1,34 @@
 {
   "globalNews": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 15:18:27 GMT",
+      "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 16:22:21 GMT",
+      "desc": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 12:57:35 GMT",
+      "desc": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 06:54:51 GMT",
-      "desc": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
+      "date": "Tue, 22 Dec 2026 14:38:28 GMT",
+      "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 06:00:17 GMT",
-      "desc": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-    },
-    {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 18:35:49 GMT",
-      "desc": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "title": "India bans foreigners from joining anti-government protests",
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 07:46:08 GMT",
-      "desc": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
-    },
-    {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026 22:44:35 GMT",
-      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 14:07:48 GMT",
+      "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
     }
   ],
   "koreaNews": [
@@ -37,6 +37,12 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNDNIbEJJTGQ1UUo3ZDAwOGNIVkpIUHAzVVdFcVB6bW84MXlfc1hPcDZKU2ZoMjdVT2FKWlNOVzlfTnVlbmtXcHFyZ3JyQmdXeDFuQ2VBWGRrSV9sQldJWFpBQUtSdUYwQ0NoaUx3U2o?oc=5",
       "date": "Tue, 22 Dec 2026 01:53:18 GMT",
       "desc": "South Korea’s central bank fights plan to move it out of Seoul&nbsp;&nbsp;Financial Times"
+    },
+    {
+      "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027 - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3R0ODVMUUtGdHVLME9DOHQ0NjdvdkJrQktrdkVEc2xuYk5DSXZ6TWVtbjBDeGFnMEtHdUQzRWNvYllzNjNtMnNVWV9nMXA4V29lbWlfWkFoaGVaLWUxMFJzcFk1cERqZlVNcVh3VzBldTllSUdSSXB3R1VwWVJ5SHdFUTRBaTRWX19KWW1RZGVxaHRCbnpZcDFuSFg?oc=5",
+      "date": "Tue, 22 Dec 2026 02:04:00 GMT",
+      "desc": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027&nbsp;&nbsp;WSJ"
     },
     {
       "title": "South Korea sees stronger economic growth next year, aims to target inequality - Reuters",
@@ -55,12 +61,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5",
       "date": "Mon, 21 Dec 2026 00:00:00 GMT",
       "desc": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand&nbsp;&nbsp;Bloomberg.com"
-    },
-    {
-      "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027 - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3R0ODVMUUtGdHVLME9DOHQ0NjdvdkJrQktrdkVEc2xuYk5DSXZ6TWVtbjBDeGFnMEtHdUQzRWNvYllzNjNtMnNVWV9nMXA4V29lbWlfWkFoaGVaLWUxMFJzcFk1cERqZlVNcVh3VzBldTllSUdSSXB3R1VwWVJ5SHdFUTRBaTRWX19KWW1RZGVxaHRCbnpZcDFuSFg?oc=5",
-      "date": "Tue, 22 Dec 2026 02:04:00 GMT",
-      "desc": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027&nbsp;&nbsp;WSJ"
     },
     {
       "title": "U.S. chip bill clouds license renewals for Samsung, SK hynix plants in China - Korea JoongAng Daily",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.44,
-      "change": 3.67,
-      "pct": 2.66,
+      "price": 135.31,
+      "change": -5.91,
+      "pct": -4.19,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 358.04,
-      "change": 0.97,
-      "pct": 0.27,
+      "price": 342.04,
+      "change": -13.02,
+      "pct": -3.67,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 504.94,
-      "change": -2.24,
-      "pct": -0.44,
+      "price": 469.21,
+      "change": -43.63,
+      "pct": -8.51,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 59.2,
-      "change": 0.61,
-      "pct": 1.04,
+      "price": 55.58,
+      "change": -3.22,
+      "pct": -5.48,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 165.15,
-      "change": -2.86,
-      "pct": -1.7,
+      "price": 158.89,
+      "change": -9.96,
+      "pct": -5.9,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 197.2,
-      "change": 4.6,
-      "pct": 2.39,
+      "price": 186.19,
+      "change": -9.06,
+      "pct": -4.64,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 290.16,
-      "change": 10.24,
-      "pct": 3.66,
+      "price": 288.27,
+      "change": 5.78,
+      "pct": 2.05,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 342.01,
-      "change": 13.28,
-      "pct": 4.04,
+      "price": 341.17,
+      "change": 3.41,
+      "pct": 1.01,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 458.76,
-      "change": 19.56,
-      "pct": 4.45,
+      "price": 456.8,
+      "change": 4.65,
+      "pct": 1.03,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7349.16,
-      "change": 152.56,
-      "pct": 2.12,
+      "price": 7295.49,
+      "change": -5.84,
+      "pct": -0.08,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 25017.28,
-      "change": 597.1,
-      "pct": 2.45,
+      "price": 24638.73,
+      "change": -249.45,
+      "pct": -1.0,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1339.26,
-      "change": -3.14,
-      "pct": -0.23,
+      "price": 1336.82,
+      "change": -5.58,
+      "pct": -0.42,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-22 09:43 UTC"
+  "updatedAt": "2026-12-22 16:34 UTC"
 }
