@@ -1,42 +1,54 @@
 {
   "globalNews": [
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 01:08:35 GMT",
-      "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 06:15:28 GMT",
-      "desc": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 09:23:59 GMT",
-      "desc": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+      "date": "Wed, 23 Dec 2026 13:37:26 GMT",
+      "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 13:25:05 GMT",
+      "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 12:36:17 GMT",
+      "desc": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 23 Dec 2026 08:03:46 GMT",
       "desc": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 00:36:26 GMT",
-      "desc": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
     }
   ],
   "koreaNews": [
+    {
+      "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
+      "date": "Wed, 23 Dec 2026 14:55:29 GMT",
+      "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
+    },
     {
       "title": "South Korea sees stronger economic growth next year, aims to target inequality - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5",
       "date": "Tue, 22 Dec 2026 01:38:00 GMT",
       "desc": "South Korea sees stronger economic growth next year, aims to target inequality&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "South Korea announces plans to move institutions, prompting protest - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CRHJ3YVRDOXRhQTZyOFhMWFp0U3dfN1JXT0c3N1ZYSDltVEJsZ002RGtoeDdSXzNYdUw2LWRHLVVMbjNBMzdfU3JObw?oc=5",
+      "date": "Wed, 23 Dec 2026 10:02:51 GMT",
+      "desc": "South Korea announces plans to move institutions, prompting protest&nbsp;&nbsp;AFP.com"
     },
     {
       "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
@@ -45,22 +57,10 @@
       "desc": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "The G20 and the Limits of Transactional Diplomacy - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnB6R3dnSDVad0ljWjR5WmxpWlVWQVc1TC1OT2xVcEhaUDFjRV9UQVFLeHZKd1BpVXNYcFhXQXR5YzdDZHJ2eFJiV2ZFb0RBbE9lWUJsQUotZXhHZVduTjFOeHNQMjYyMHJ1em1MY25VeXV3QWtkcmhQSFRHLU9EN3hB?oc=5",
-      "date": "Tue, 22 Dec 2026 17:13:02 GMT",
-      "desc": "The G20 and the Limits of Transactional Diplomacy&nbsp;&nbsp;Korea Economic Institute of America -"
-    },
-    {
-      "title": "South Korea forecasts per capita income of $45,000 in 2026 - upi",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVpabUMtZUUtblFjbFNaaW9KQjY4RmhEVkFoT1YweDkwZmpoNUo5Q2d6UVNlRzV5U0dKNXhpM1h0WS1hNm9teTlvR2RkUFgtODlDcy1jM1hTaWY2Vi1FUS15SjVFa2ZZN0NGamYyMldha0NoWndyR2ZmOUZkbExCbEd6dWZBX09qcGtuaE9LTF8zREg5OFozWUd2UkJmdnlXWExpUElnQm3SAa4BQVVfeXFMT2ppSng5azZ4S0NWZ2pCdjAxQjlGb3pESW5rMWFmdWtINXpZangyUk9ERDg0c3hXVTYyajdkcWVxZVRKZXY1N2Jldmctck5uZW80eGdyQ0J6T3NJOVppbmxkN0lIVDRoR1R6bERjNXlEQTJ3dEhiUk04MVByTThKWmFTSUJ4MUZ5VnZBMG1RNnR1RF9OclY4N1ZndWZ1dFNyX1lscU5oT0tMVzlFX3FR?oc=5",
-      "date": "Tue, 22 Dec 2026 22:46:46 GMT",
-      "desc": "South Korea forecasts per capita income of $45,000 in 2026&nbsp;&nbsp;upi"
-    },
-    {
-      "title": "EU Eyes FTA Overhaul Amid U.S. Raising Export Alarm to South Korea - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xdG1ETy1iU0xQbUhSSVpnOEo3MEpsaUoxRXVYU0pKakU1T3BBa1lFN1B3UE9jRjMwaXlBY2tPZWFITHRSX2JkeFl6WElDeEpONFI1aHVxb2paY3lMTnBVY3E0ZDJIZTRTcW93WVFrZlp2UUlP?oc=5",
-      "date": "Wed, 23 Dec 2026 03:45:01 GMT",
-      "desc": "EU Eyes FTA Overhaul Amid U.S. Raising Export Alarm to South Korea&nbsp;&nbsp;Businesskorea"
+      "title": "North Korea crop output falls slightly in 2026, while economy shows solid growth - NK News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3BJY2I5dGhnQXVqcm10Y1BvZVNzU2J5VEpyMldGN09pWW9sR1gwM1Z0SVk5am12aHY0WEE0WjN4ZzVCSnRJY1U4TWJtRUJyNG9UQ3FTbTBmYmRld3JMOU8zaXpEVHN1TWl6Qy1UZ2t0WERaMzM0MDdOQlhMQTMtck5FSUFVUGhiQUJjbENaOTdqR19wNU90VjRVT2EtaU0xQnhxVkMzQ2NBbVBmQlkxeQ?oc=5",
+      "date": "Tue, 22 Dec 2026 09:06:52 GMT",
+      "desc": "North Korea crop output falls slightly in 2026, while economy shows solid growth&nbsp;&nbsp;NK News"
     },
     {
       "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch - The Korea Herald",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 134.93,
-      "change": -6.29,
-      "pct": -4.45,
+      "price": 135.75,
+      "change": -5.69,
+      "pct": -4.02,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 347.09,
-      "change": -7.97,
-      "pct": -2.24,
+      "price": 344.0,
+      "change": -14.04,
+      "pct": -3.92,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 475.64,
-      "change": -37.2,
-      "pct": -7.25,
+      "price": 474.87,
+      "change": -30.07,
+      "pct": -5.96,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 56.87,
-      "change": -1.93,
-      "pct": -3.28,
+      "price": 56.38,
+      "change": -2.82,
+      "pct": -4.76,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 161.79,
-      "change": -7.06,
-      "pct": -4.18,
+      "price": 162.25,
+      "change": -2.9,
+      "pct": -1.76,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 187.13,
-      "change": -8.12,
-      "pct": -4.16,
+      "price": 184.0,
+      "change": -13.2,
+      "pct": -6.7,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 289.92,
-      "change": 7.43,
-      "pct": 2.63,
+      "price": 288.04,
+      "change": -2.12,
+      "pct": -0.73,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 341.54,
-      "change": 3.78,
-      "pct": 1.12,
+      "price": 341.13,
+      "change": -0.88,
+      "pct": -0.26,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 458.91,
-      "change": 6.76,
-      "pct": 1.5,
+      "price": 457.01,
+      "change": -1.75,
+      "pct": -0.38,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7318.07,
-      "change": 16.74,
-      "pct": 0.23,
+      "price": 7326.74,
+      "change": -22.42,
+      "pct": -0.31,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24745.98,
-      "change": -142.2,
-      "pct": -0.57,
+      "price": 24815.64,
+      "change": -201.64,
+      "pct": -0.81,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1339.29,
-      "change": 7.78,
-      "pct": 0.58,
+      "price": 1339.37,
+      "change": 7.86,
+      "pct": 0.59,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-23 09:24 UTC"
+  "updatedAt": "2026-12-23 16:25 UTC"
 }
