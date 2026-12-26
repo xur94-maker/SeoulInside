@@ -1,34 +1,34 @@
 {
   "globalNews": [
     {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 07:32:20 GMT",
-      "desc": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say."
+      "date": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 13:50:26 GMT",
+      "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "date": "Sat, 26 Dec 2026 15:19:58 GMT",
       "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 14:01:20 GMT",
-      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 12:10:29 GMT",
+      "desc": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
     },
     {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 19:26:38 GMT",
-      "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 05:10:00 GMT",
+      "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
     }
   ],
   "koreaNews": [
@@ -51,10 +51,10 @@
       "desc": "South Korea sees stronger economic growth next year, aims to target inequality&nbsp;&nbsp;Yahoo Finance"
     },
     {
-      "title": "North Korea’s Kim Opens Ski Resort as Daughter Hits Slopes - Kyiv Post",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JOEVTSVR6cFVYLWNidzlGRGpFcTVwM1Q1Z1lxYkRHYmxSaUJiVHRIZDFCLTQ4NWJFYkZuSWYyc1RSTWhvYTRHWTZUTQ?oc=5",
-      "date": "Sat, 26 Dec 2026 06:13:02 GMT",
-      "desc": "North Korea’s Kim Opens Ski Resort as Daughter Hits Slopes&nbsp;&nbsp;Kyiv Post"
+      "title": "North Korea crop output falls slightly in 2026, while economy shows solid growth - NK News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3BJY2I5dGhnQXVqcm10Y1BvZVNzU2J5VEpyMldGN09pWW9sR1gwM1Z0SVk5am12aHY0WEE0WjN4ZzVCSnRJY1U4TWJtRUJyNG9UQ3FTbTBmYmRld3JMOU8zaXpEVHN1TWl6Qy1UZ2t0WERaMzM0MDdOQlhMQTMtck5FSUFVUGhiQUJjbENaOTdqR19wNU90VjRVT2EtaU0xQnhxVkMzQ2NBbVBmQlkxeQ?oc=5",
+      "date": "Tue, 22 Dec 2026 09:06:52 GMT",
+      "desc": "North Korea crop output falls slightly in 2026, while economy shows solid growth&nbsp;&nbsp;NK News"
     },
     {
       "title": "Memory Peak Debate, Global Tightening, and AI Backlash: South Korea's Economic 'Triple Challenge' for 2027 - BigGo Finance",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-26 09:16 UTC"
+  "updatedAt": "2026-12-26 15:36 UTC"
 }
