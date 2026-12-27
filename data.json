@@ -1,16 +1,10 @@
 {
   "globalNews": [
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 06:48:17 GMT",
+      "date": "Sun, 27 Dec 2026 12:53:59 GMT",
       "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 09:13:58 GMT",
-      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     },
     {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -19,24 +13,36 @@
       "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 13:05:14 GMT",
-      "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 09:13:58 GMT",
+      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 16:48:08 GMT",
-      "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 12:01:12 GMT",
+      "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 13:34:38 GMT",
+      "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
     }
   ],
   "koreaNews": [
     {
-      "title": "Data Center Backlash Is the New Risk to U.S.-South Korea AI Cooperation - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU54QnJsS3BKRUp5Vk1sdnRMTWtnMEdTNHdzQ0tRRlRZVHhrMktPNGV3bjdfeUgwRGV4MHBteHJ0ZUhESnlDYzVwVlZnWWh5bFk5VVpiYUJfNGlKS1BCdEZlSTB4Zl8wcjUzcXRSMUlrVGNJa3V6OFlwTGxaTzlaSy1DTzJfdzBPMlVaTnpjTVBlOEl6MkZNYW1fZGlXR0JX?oc=5",
-      "date": "Sat, 26 Dec 2026 15:46:08 GMT",
-      "desc": "Data Center Backlash Is the New Risk to U.S.-South Korea AI Cooperation&nbsp;&nbsp;Korea Economic Institute of America -"
+      "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
+      "date": "Wed, 23 Dec 2026 14:55:29 GMT",
+      "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
+    },
+    {
+      "title": "GT Voice: S.Korea’s memory chip advances bode well for regional cooperation - Global Times",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NenlkZ0hCRHUzLTF5ZEluRjN1VXZDS2ZTUks0M0V0UFBBeHdjRVdWUl9LSTdRQjVEN2V1ZFlFTG9NSGl6R2U1RmVKQ1lRQkhxaXBrbURJVHFIUXNXd0I3amJ3?oc=5",
+      "date": "Sun, 27 Dec 2026 14:09:00 GMT",
+      "desc": "GT Voice: S.Korea’s memory chip advances bode well for regional cooperation&nbsp;&nbsp;Global Times"
     },
     {
       "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next - Yonhap News Agency",
@@ -45,22 +51,16 @@
       "desc": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next&nbsp;&nbsp;Yonhap News Agency"
     },
     {
-      "title": "BOK Drops Reference to Rate Direction in Annual Statement - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkdzUFJnV1dLMXNILVUxMXY5RDdySUdBT3ktWUlKWURCX0ZDMlJTVUsxbUI0MnZlTmY0WFR0MWFTbk5MTFYyUGpndVoyM3Z1UVNlTzJUZ2RPSmxOMGdQOGUxUklfSmdYLTFOTEpDbjZYeXplRDZWMzhIMU1XUTR1U2xRU0hBVU44MHFfMFRHV2VzM0dMRDF5X1VlZXBCOUptalU1QTJvTWhoNXZr?oc=5",
-      "date": "Sun, 27 Dec 2026 03:00:00 GMT",
-      "desc": "BOK Drops Reference to Rate Direction in Annual Statement&nbsp;&nbsp;Bloomberg.com"
-    },
-    {
       "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6LW1xQVBNU0tha3BUUXlKcHVXWkxjNTZCb041OUkxQ01ib0hsTlluZ0U5cVhXcHBfaXlycVpuSm0yUWF5YnZWZmpmM1ZQcHdaVUxNaldJTQ?oc=5",
       "date": "Wed, 23 Dec 2026 02:03:13 GMT",
       "desc": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
-      "date": "Wed, 23 Dec 2026 14:55:29 GMT",
-      "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
+      "title": "BOK Drops Reference to Rate Direction in Annual Statement - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkdzUFJnV1dLMXNILVUxMXY5RDdySUdBT3ktWUlKWURCX0ZDMlJTVUsxbUI0MnZlTmY0WFR0MWFTbk5MTFYyUGpndVoyM3Z1UVNlTzJUZ2RPSmxOMGdQOGUxUklfSmdYLTFOTEpDbjZYeXplRDZWMzhIMU1XUTR1U2xRU0hBVU44MHFfMFRHV2VzM0dMRDF5X1VlZXBCOUptalU1QTJvTWhoNXZr?oc=5",
+      "date": "Sun, 27 Dec 2026 03:00:00 GMT",
+      "desc": "BOK Drops Reference to Rate Direction in Annual Statement&nbsp;&nbsp;Bloomberg.com"
     },
     {
       "title": "SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-27 09:40 UTC"
+  "updatedAt": "2026-12-27 15:58 UTC"
 }
