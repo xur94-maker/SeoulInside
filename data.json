@@ -1,10 +1,22 @@
 {
   "globalNews": [
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "date": "Sun, 27 Dec 2026 06:48:17 GMT",
       "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 09:13:58 GMT",
+      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -17,25 +29,13 @@
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 26 Dec 2026 16:48:08 GMT",
       "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 19:03:59 GMT",
-      "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-    },
-    {
-      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 00:40:13 GMT",
-      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     }
   ],
   "koreaNews": [
     {
       "title": "Data Center Backlash Is the New Risk to U.S.-South Korea AI Cooperation - Korea Economic Institute of America -",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU54QnJsS3BKRUp5Vk1sdnRMTWtnMEdTNHdzQ0tRRlRZVHhrMktPNGV3bjdfeUgwRGV4MHBteHJ0ZUhESnlDYzVwVlZnWWh5bFk5VVpiYUJfNGlKS1BCdEZlSTB4Zl8wcjUzcXRSMUlrVGNJa3V6OFlwTGxaTzlaSy1DTzJfdzBPMlVaTnpjTVBlOEl6MkZNYW1fZGlXR0JX?oc=5",
-      "date": "Sat, 26 Dec 2026 15:22:47 GMT",
+      "date": "Sat, 26 Dec 2026 15:46:08 GMT",
       "desc": "Data Center Backlash Is the New Risk to U.S.-South Korea AI Cooperation&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
@@ -45,40 +45,40 @@
       "desc": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next&nbsp;&nbsp;Yonhap News Agency"
     },
     {
+      "title": "BOK Drops Reference to Rate Direction in Annual Statement - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkdzUFJnV1dLMXNILVUxMXY5RDdySUdBT3ktWUlKWURCX0ZDMlJTVUsxbUI0MnZlTmY0WFR0MWFTbk5MTFYyUGpndVoyM3Z1UVNlTzJUZ2RPSmxOMGdQOGUxUklfSmdYLTFOTEpDbjZYeXplRDZWMzhIMU1XUTR1U2xRU0hBVU44MHFfMFRHV2VzM0dMRDF5X1VlZXBCOUptalU1QTJvTWhoNXZr?oc=5",
+      "date": "Sun, 27 Dec 2026 03:00:00 GMT",
+      "desc": "BOK Drops Reference to Rate Direction in Annual Statement&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
       "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6LW1xQVBNU0tha3BUUXlKcHVXWkxjNTZCb041OUkxQ01ib0hsTlluZ0U5cVhXcHBfaXlycVpuSm0yUWF5YnZWZmpmM1ZQcHdaVUxNaldJTQ?oc=5",
       "date": "Wed, 23 Dec 2026 02:03:13 GMT",
       "desc": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's&nbsp;&nbsp;The Korea Herald"
     },
     {
-      "title": "South Korea sees stronger economic growth next year, aims to target inequality - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmFVdXk3YTA2azZOb09INHEyN2duUDZvMGduU0JRNmx4UTQtSDN4S3BZdE1CM2VWUzVpblZBSHZpeVM1ZGJMeHNKVV9pS2xwMkVPcEg0UzhoVURVWEVzLXhLUVliTGF4cUZFbGtWY1FaUmQ0aWdyRllKOHM0enRBTU83NnM2dmRENlNBYlRZZlQ4SXFDdERHY0RBWHFjMFNP?oc=5",
-      "date": "Tue, 22 Dec 2026 01:37:00 GMT",
-      "desc": "South Korea sees stronger economic growth next year, aims to target inequality&nbsp;&nbsp;Yahoo Finance"
+      "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
+      "date": "Wed, 23 Dec 2026 14:55:29 GMT",
+      "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
-      "title": "North Korea crop output falls slightly in 2026, while economy shows solid growth - NK News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3BJY2I5dGhnQXVqcm10Y1BvZVNzU2J5VEpyMldGN09pWW9sR1gwM1Z0SVk5am12aHY0WEE0WjN4ZzVCSnRJY1U4TWJtRUJyNG9UQ3FTbTBmYmRld3JMOU8zaXpEVHN1TWl6Qy1UZ2t0WERaMzM0MDdOQlhMQTMtck5FSUFVUGhiQUJjbENaOTdqR19wNU90VjRVT2EtaU0xQnhxVkMzQ2NBbVBmQlkxeQ?oc=5",
-      "date": "Tue, 22 Dec 2026 09:06:52 GMT",
-      "desc": "North Korea crop output falls slightly in 2026, while economy shows solid growth&nbsp;&nbsp;NK News"
+      "title": "SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5",
+      "date": "Sun, 27 Dec 2026 05:14:20 GMT",
+      "desc": "SK Hynix Starts Mass Production of 7th-Gen HBM4E&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFhZY2NkR1AxMUZsZnBhQjlibDV5blpZWjN3bTkycFZBT0VJcTJYLXBYZ3VKdW8yWmMxUFJKNlNJVHpSbmg2QmE4cnVaRWhQZ3VHcFNOQmxpODVkWWNyblJaMmZTaTcwWXJaY3dnNHV3blpqRjVNZERKNDFTQjRXelVwLTdRVldQbVo3WHQ1NmZrSXJwc0hjSTJaYlFiOUdYbEVVVENwZ3hhREhTUTNEY2lwSXZmSjZyQ1hZc25sWllXQQ?oc=5",
-      "date": "Thu, 24 Dec 2026 08:58:45 GMT",
-      "desc": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "Samsung eyes HBM crown as Nvidia's dominance wanes - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjYzd3c5Xzl2cE8wUndLd1pzRTlDdHVPSmg4WHFZVEQyOUJ2TVJPMzR6aUpXUlBmM0FlWnY1YnU4aHZkZTZBV2E1akpuYlY1X0U5UlpJOXEyb25BLThTNVh3cVBHV0oxYUNzeUJ1NkFmaFoxZWE1QU90MDNIcUhTNElNUWdXNU1OU1NNd0FWUW1yakNlZUstdWZ6bnZxQWwxY2I4VA?oc=5",
+      "date": "Sun, 27 Dec 2026 05:04:27 GMT",
+      "desc": "Samsung eyes HBM crown as Nvidia's dominance wanes&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
-      "date": "Thu, 17 Dec 2026 13:27:00 GMT",
-      "desc": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix&nbsp;&nbsp;The Information"
-    },
-    {
-      "title": "Samsung, SK hynix face tougher fight to sustain China operations - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2ZzaDlXT2NybkZ6WXAxN3I5TkxpZVFzRGpCZnBHX1JNOV9MOXJqUHFzZzA0RC1QbEUxZlJVVnZLZWpuOUc1d01VSTh6VU9xUUFxVXA2cmdkSE5KT3FlLTEydkp4aFVFV2tjVEN0anRteUdGelF0SnRZQ0tvOG1fUWhCRXdSRXhvTWJMVnBPYVVzLTVmYTZ4eEpWcjhxazRLM3FJalV0c09PNk1fSmdJZFBzOE5nRTI4cnVERk1iMGLSAcYBQVVfeXFMTUZrNWJZazFKRW5yeXFacHAwVHNmZGpfaWtHZzZ0bEhVZm1QR0pvbWVScl80OGdCY283ZkZnalp6VTZMMzU5d3E2LXlFUExwS0lGUHhTMHh4QzFfVHdWVVlULUFtQ243YnlJOEpsdFhNbGFjUUdiVGRENFpIZEx6dFBPckRlWnlkakwycFZReWJkM09xazJ2MnNLU3VBYW4ybDJpX29uZFF4UGE4cVZ3WDFzWkN2cHVJZVl5ZnVPMmw2RzZSQk53?oc=5",
-      "date": "Tue, 22 Dec 2026 06:20:04 GMT",
-      "desc": "Samsung, SK hynix face tougher fight to sustain China operations&nbsp;&nbsp;The Korea Times"
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5",
+      "date": "Sun, 27 Dec 2026 01:09:00 GMT",
+      "desc": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies&nbsp;&nbsp;Nikkei Asia"
     }
   ],
   "worldStocks": [
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-27 01:08 UTC"
+  "updatedAt": "2026-12-27 09:40 UTC"
 }
