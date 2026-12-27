@@ -1,9 +1,9 @@
 {
   "globalNews": [
     {
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 12:53:59 GMT",
+      "date": "Sun, 27 Dec 2026 17:51:10 GMT",
       "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
@@ -13,22 +13,22 @@
       "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 09:13:58 GMT",
-      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 12:01:12 GMT",
-      "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
-    },
-    {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026 13:34:38 GMT",
       "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
     }
   ],
   "koreaNews": [
@@ -45,12 +45,6 @@
       "desc": "GT Voice: S.Korea’s memory chip advances bode well for regional cooperation&nbsp;&nbsp;Global Times"
     },
     {
-      "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next - Yonhap News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QWUc3WmFaZFJjUklTYVZxbElrZ1J6UFlKSG4yOVRWQVBQenJtWUFxSlVWTFBzMlB3Vnd3eDB6ZHJBX3RuMkYySHFCd0JsSkRUWWFxWV93OWYtQQ?oc=5",
-      "date": "Sat, 26 Dec 2026 22:00:12 GMT",
-      "desc": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next&nbsp;&nbsp;Yonhap News Agency"
-    },
-    {
       "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6LW1xQVBNU0tha3BUUXlKcHVXWkxjNTZCb041OUkxQ01ib0hsTlluZ0U5cVhXcHBfaXlycVpuSm0yUWF5YnZWZmpmM1ZQcHdaVUxNaldJTQ?oc=5",
       "date": "Wed, 23 Dec 2026 02:03:13 GMT",
@@ -63,16 +57,22 @@
       "desc": "BOK Drops Reference to Rate Direction in Annual Statement&nbsp;&nbsp;Bloomberg.com"
     },
     {
+      "title": "North Korea crop output falls slightly in 2026, while economy shows solid growth - NK News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3BJY2I5dGhnQXVqcm10Y1BvZVNzU2J5VEpyMldGN09pWW9sR1gwM1Z0SVk5am12aHY0WEE0WjN4ZzVCSnRJY1U4TWJtRUJyNG9UQ3FTbTBmYmRld3JMOU8zaXpEVHN1TWl6Qy1UZ2t0WERaMzM0MDdOQlhMQTMtck5FSUFVUGhiQUJjbENaOTdqR19wNU90VjRVT2EtaU0xQnhxVkMzQ2NBbVBmQlkxeQ?oc=5",
+      "date": "Tue, 22 Dec 2026 09:06:52 GMT",
+      "desc": "North Korea crop output falls slightly in 2026, while economy shows solid growth&nbsp;&nbsp;NK News"
+    },
+    {
       "title": "SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5",
       "date": "Sun, 27 Dec 2026 05:14:20 GMT",
       "desc": "SK Hynix Starts Mass Production of 7th-Gen HBM4E&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "Samsung eyes HBM crown as Nvidia's dominance wanes - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjYzd3c5Xzl2cE8wUndLd1pzRTlDdHVPSmg4WHFZVEQyOUJ2TVJPMzR6aUpXUlBmM0FlWnY1YnU4aHZkZTZBV2E1akpuYlY1X0U5UlpJOXEyb25BLThTNVh3cVBHV0oxYUNzeUJ1NkFmaFoxZWE1QU90MDNIcUhTNElNUWdXNU1OU1NNd0FWUW1yakNlZUstdWZ6bnZxQWwxY2I4VA?oc=5",
-      "date": "Sun, 27 Dec 2026 05:04:27 GMT",
-      "desc": "Samsung eyes HBM crown as Nvidia's dominance wanes&nbsp;&nbsp;Korea JoongAng Daily"
+      "title": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFhZY2NkR1AxMUZsZnBhQjlibDV5blpZWjN3bTkycFZBT0VJcTJYLXBYZ3VKdW8yWmMxUFJKNlNJVHpSbmg2QmE4cnVaRWhQZ3VHcFNOQmxpODVkWWNyblJaMmZTaTcwWXJaY3dnNHV3blpqRjVNZERKNDFTQjRXelVwLTdRVldQbVo3WHQ1NmZrSXJwc0hjSTJaYlFiOUdYbEVVVENwZ3hhREhTUTNEY2lwSXZmSjZyQ1hZc25sWllXQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 08:58:45 GMT",
+      "desc": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-27 15:58 UTC"
+  "updatedAt": "2026-12-27 18:38 UTC"
 }
