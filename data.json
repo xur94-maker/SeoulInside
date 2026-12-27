@@ -1,6 +1,12 @@
 {
   "globalNews": [
     {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 26 Dec 2026 13:05:14 GMT",
@@ -13,22 +19,16 @@
       "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 18:27:47 GMT",
-      "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 18:18:43 GMT",
-      "desc": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria."
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 16:14:23 GMT",
-      "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     }
   ],
   "koreaNews": [
@@ -37,6 +37,12 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNU54QnJsS3BKRUp5Vk1sdnRMTWtnMEdTNHdzQ0tRRlRZVHhrMktPNGV3bjdfeUgwRGV4MHBteHJ0ZUhESnlDYzVwVlZnWWh5bFk5VVpiYUJfNGlKS1BCdEZlSTB4Zl8wcjUzcXRSMUlrVGNJa3V6OFlwTGxaTzlaSy1DTzJfdzBPMlVaTnpjTVBlOEl6MkZNYW1fZGlXR0JX?oc=5",
       "date": "Sat, 26 Dec 2026 15:22:47 GMT",
       "desc": "Data Center Backlash Is the New Risk to U.S.-South Korea AI Cooperation&nbsp;&nbsp;Korea Economic Institute of America -"
+    },
+    {
+      "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next - Yonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QWUc3WmFaZFJjUklTYVZxbElrZ1J6UFlKSG4yOVRWQVBQenJtWUFxSlVWTFBzMlB3Vnd3eDB6ZHJBX3RuMkYySHFCd0JsSkRUWWFxWV93OWYtQQ?oc=5",
+      "date": "Sat, 26 Dec 2026 22:00:12 GMT",
+      "desc": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next&nbsp;&nbsp;Yonhap News Agency"
     },
     {
       "title": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's - The Korea Herald",
@@ -57,22 +63,16 @@
       "desc": "North Korea crop output falls slightly in 2026, while economy shows solid growth&nbsp;&nbsp;NK News"
     },
     {
-      "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
-      "date": "Wed, 23 Dec 2026 14:55:29 GMT",
-      "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
-    },
-    {
-      "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDJvVnBaV3hiVkpreVN1YXRxdU9CcXd5RHFWN1cwV3VnWkl6dVdLLTI4TGF2dnBkSzlmYWZDTEprUEcyLU9SMVNmS0F1c1hOUHlwQlg2bV9CVU5NaVdKVThvUU55SURiYkRTUEN4b1FUQ1o3ZW01T0hzam8xOWhSVGZFbXlDbmszLXI2MU9qSWZvQXRu?oc=5",
-      "date": "Thu, 24 Dec 2026 03:45:51 GMT",
-      "desc": "Samsung, SK Hynix reportedly extend memory supply deals to seven years&nbsp;&nbsp;digitimes"
-    },
-    {
       "title": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix - Korea JoongAng Daily",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFhZY2NkR1AxMUZsZnBhQjlibDV5blpZWjN3bTkycFZBT0VJcTJYLXBYZ3VKdW8yWmMxUFJKNlNJVHpSbmg2QmE4cnVaRWhQZ3VHcFNOQmxpODVkWWNyblJaMmZTaTcwWXJaY3dnNHV3blpqRjVNZERKNDFTQjRXelVwLTdRVldQbVo3WHQ1NmZrSXJwc0hjSTJaYlFiOUdYbEVVVENwZ3hhREhTUTNEY2lwSXZmSjZyQ1hZc25sWllXQQ?oc=5",
       "date": "Thu, 24 Dec 2026 08:58:45 GMT",
       "desc": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix&nbsp;&nbsp;Korea JoongAng Daily"
+    },
+    {
+      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+      "date": "Thu, 17 Dec 2026 13:27:00 GMT",
+      "desc": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix&nbsp;&nbsp;The Information"
     },
     {
       "title": "Samsung, SK hynix face tougher fight to sustain China operations - The Korea Times",
@@ -229,5 +229,5 @@
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-26 18:32 UTC"
+  "updatedAt": "2026-12-27 01:08 UTC"
 }
