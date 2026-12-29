@@ -1,37 +1,43 @@
 {
   "globalNews": [
     {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 01:41:10 GMT",
+      "desc": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+    },
+    {
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 29 Dec 2026 00:02:30 GMT",
       "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 08:29:23 GMT",
-      "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 20:03:17 GMT",
+      "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 03:37:58 GMT",
-      "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 09:13:04 GMT",
+      "desc": "One survivor was recovered after the plane came down on Monday, authorities say."
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 23:05:52 GMT",
-      "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 03:10:33 GMT",
-      "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 05:11:42 GMT",
+      "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
     }
   ],
   "koreaNews": [
+    {
+      "title": "Outlook '27: Korea's economy set for its best two years in 16 years - Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xQjcwblZNdU1IYXQzUVczeFVudUM1bk1ZOVQ5a0E1RHNSZE5lcEhHOXpLX2FaV3JNeWE0dXlzNWVKQ2V2ZWM1YlpDMVVXaktmTERBRk9mWnlDQjg?oc=5",
+      "date": "Tue, 29 Dec 2026 07:44:33 GMT",
+      "desc": "Outlook '27: Korea's economy set for its best two years in 16 years&nbsp;&nbsp;Aju Press"
+    },
     {
       "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHhiTWJvdjl1RHoxZmdpT1NyNlpoVkh6Skp3YWM4OUVmSW9LazhqRzVEeHhkRzNpalU5OHRRcFpmUXVEcGhlSjlrVDQ4ZUlSRzI4SVk3NzBOY05OWmR4RVBsMHN5eENMSHA2U2luZ25iLU0xa2htWWVUaC1VMDNYWVJlcE4zT1h5b2JLM2x6eXdyZW9pSFgxdm9VZmM?oc=5",
@@ -51,16 +57,28 @@
       "desc": "Regional GDP rises 4.4 percent as Gyeonggi leads Korea's economy in 2025&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "Why South Korea's students have lost faith in another leader - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDhvSUpsMlM0YzBPN2E5WVVBbmJlWFZmQmRPM0pwQWgyZ1lEX2hzSXRsWm1NSU9mOTY2RVZPazBkSXF4YmR4ZmxWYWV5YWthUmRkTFNrRGs2bWpKcld3MGpXbE1TbjdHWGZUZmwyTERkNW43eHI3YUhJSUN3SS0wRG9XUUJ6YmcteW9WNmJ6eGZLN2MxVnpj0gGXAUFVX3lxTE5tZm56WHZMT0RSN2hESkwweElVcE9tSW0zR2RPLXdwYXVJTjF0ZkR0NnRBOFZGX25UYklTUU9WcW9XdTlYX080dkdsNXlWUlJJR1k3Z0ZBOEhDMUNncGljOTNKV05hSjFvZ1ZoYmU3ZDc0MHA4RWJ2SDdEX1JndW1TYVhTTnFDeHRIMjdXOVd0WGRwYTI2N00?oc=5",
-      "date": "Mon, 28 Dec 2026 18:45:40 GMT",
-      "desc": "Why South Korea's students have lost faith in another leader&nbsp;&nbsp;DW.com"
+      "title": "[Insights] South Korea Extends $65B FX Swap with National Pension - Businesskorea",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZHpDVnozZ0pvbXo2VkktME40WDVKNjhiWWhyLVpUYzJENE1HSGcyVWhxYnJWdWxfU0Q3eWJZbWhIQmc1SXc1ZEdvTkFIQXZaRHVBZHdlaUtTR2Y2Q2pmdC1uSk03Q2J5TTQ5RDVLeldDNVhE?oc=5",
+      "date": "Tue, 29 Dec 2026 04:23:49 GMT",
+      "desc": "[Insights] South Korea Extends $65B FX Swap with National Pension&nbsp;&nbsp;Businesskorea"
     },
     {
-      "title": "South Korea’s Economy Grows Faster Than Expected in Third Quarter - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdZa2s4Tl9abC1VNTVrc08zclh0T3M0TE1PWEpMSjc4N1dOdlV1T3l2eG1QN3JHRVdMajdlTlFPQ0ZWSmFNYjJ5QzU0UURDX1RFVmotY0VqT3hhV3dtd21wZlhPWVl1VktWd05hbVRfTEM4ZF9WZG1UUUNPSHFMWkpNbllzNDdJNW5sRkJkMUdNcjhHVmlUWGZFOUNBU0JLbGJF?oc=5",
-      "date": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "desc": "South Korea’s Economy Grows Faster Than Expected in Third Quarter&nbsp;&nbsp;WSJ"
+      "title": "Samsung and SK Hynix Fade as Next Year's Top Stocks Emerge - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTdhWEZacFZhdVVrLUxMRlVONktVRU9HbGpLbFpsLWw0MzBNc2xjTExlNlhaYWZMcDJZZlc1aUdoTzNXRXU4UWZUczloUTk0VXh2Zk83YVh5Y3FGNHQxZnhKRmd1WUxkM2pkNXB6MjF2YzNNWDBOZVVmdEhqNDhrZVdEZmxBZlloTzRJMzRR?oc=5",
+      "date": "Mon, 28 Dec 2026 23:37:03 GMT",
+      "desc": "Samsung and SK Hynix Fade as Next Year's Top Stocks Emerge&nbsp;&nbsp;조선일보"
+    },
+    {
+      "title": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xR2psSEVlRHhvWFpCcEhiYXc0RUk5WWZHdm5xdVRYZ0dlZTdRNmNVbU5DbGtJNElSTjZpR1RsZGdTaHczOFBkMlBLWVVUOEJfYktSSE1ZdzhTSHdrYzVRMHFyd2IxUXp3ZkM3dC1MTld0YlgwbHc?oc=5",
+      "date": "Tue, 29 Dec 2026 01:05:00 GMT",
+      "desc": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day&nbsp;&nbsp;BigGo Finance"
+    },
+    {
+      "title": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFhZY2NkR1AxMUZsZnBhQjlibDV5blpZWjN3bTkycFZBT0VJcTJYLXBYZ3VKdW8yWmMxUFJKNlNJVHpSbmg2QmE4cnVaRWhQZ3VHcFNOQmxpODVkWWNyblJaMmZTaTcwWXJaY3dnNHV3blpqRjVNZERKNDFTQjRXelVwLTdRVldQbVo3WHQ1NmZrSXJwc0hjSTJaYlFiOUdYbEVVVENwZ3hhREhTUTNEY2lwSXZmSjZyQ1hZc25sWllXQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 08:58:45 GMT",
+      "desc": "SNU seeks to open chip department that guarantees jobs at Samsung, SK hynix&nbsp;&nbsp;Korea JoongAng Daily"
     }
   ],
   "worldStocks": [
@@ -157,59 +175,59 @@
     {
       "symbol": "005930.KS",
       "label": "Samsung",
-      "price": 180800.0,
-      "change": -2900.0,
-      "pct": -1.58,
+      "price": 181100.0,
+      "change": -2600.0,
+      "pct": -1.42,
       "url": "https://finance.yahoo.com/quote/005930.KS"
     },
     {
       "symbol": "000660.KS",
       "label": "SK Hynix",
-      "price": 1170000.0,
-      "change": -8000.0,
-      "pct": -0.68,
+      "price": 1157000.0,
+      "change": -21000.0,
+      "pct": -1.78,
       "url": "https://finance.yahoo.com/quote/000660.KS"
     },
     {
       "symbol": "005380.KS",
       "label": "Hyundai",
-      "price": 316000.0,
-      "change": -10500.0,
-      "pct": -3.22,
+      "price": 318000.0,
+      "change": -8500.0,
+      "pct": -2.6,
       "url": "https://finance.yahoo.com/quote/005380.KS"
     },
     {
       "symbol": "000270.KS",
       "label": "Kia",
-      "price": 108400.0,
-      "change": -3100.0,
-      "pct": -2.78,
+      "price": 109100.0,
+      "change": -2400.0,
+      "pct": -2.15,
       "url": "https://finance.yahoo.com/quote/000270.KS"
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
-      "price": 157200.0,
-      "change": -1300.0,
-      "pct": -0.82,
+      "price": 157700.0,
+      "change": -800.0,
+      "pct": -0.5,
       "url": "https://finance.yahoo.com/quote/035420.KS"
     },
     {
       "symbol": "^KS11",
       "label": "KOSPI",
-      "price": 5225.14,
-      "change": -21.29,
-      "pct": -0.41,
+      "price": 5238.44,
+      "change": -7.99,
+      "pct": -0.15,
       "url": "https://finance.yahoo.com/quote/%5EKS11"
     },
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1332.98,
-      "change": -0.27,
-      "pct": -0.02,
+      "price": 1329.58,
+      "change": -3.67,
+      "pct": -0.28,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-29 04:06 UTC"
+  "updatedAt": "2026-12-29 10:16 UTC"
 }
