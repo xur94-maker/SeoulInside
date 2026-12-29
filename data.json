@@ -1,6 +1,12 @@
 {
   "globalNews": [
     {
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 13:34:52 GMT",
+      "desc": "Satellite images showed at least one building had been almost entirely destroyed."
+    },
+    {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 29 Dec 2026 01:41:10 GMT",
@@ -13,22 +19,16 @@
       "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 20:03:17 GMT",
-      "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 14:27:41 GMT",
+      "desc": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
     },
     {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 29 Dec 2026 09:13:04 GMT",
-      "desc": "One survivor was recovered after the plane came down on Monday, authorities say."
-    },
-    {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 29 Dec 2026 05:11:42 GMT",
-      "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 11:19:52 GMT",
+      "desc": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
     }
   ],
   "koreaNews": [
@@ -45,22 +45,22 @@
       "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
+      "title": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
+      "date": "Tue, 29 Dec 2026 05:48:05 GMT",
+      "desc": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll&nbsp;&nbsp;Reuters"
+    },
+    {
+      "title": "Why South Korea's students have lost faith in another leader - dw.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDhvSUpsMlM0YzBPN2E5WVVBbmJlWFZmQmRPM0pwQWgyZ1lEX2hzSXRsWm1NSU9mOTY2RVZPazBkSXF4YmR4ZmxWYWV5YWthUmRkTFNrRGs2bWpKcld3MGpXbE1TbjdHWGZUZmwyTERkNW43eHI3YUhJSUN3SS0wRG9XUUJ6YmcteW9WNmJ6eGZLN2MxVnpj0gGXAUFVX3lxTE5tZm56WHZMT0RSN2hESkwweElVcE9tSW0zR2RPLXdwYXVJTjF0ZkR0NnRBOFZGX25UYklTUU9WcW9XdTlYX080dkdsNXlWUlJJR1k3Z0ZBOEhDMUNncGljOTNKV05hSjFvZ1ZoYmU3ZDc0MHA4RWJ2SDdEX1JndW1TYVhTTnFDeHRIMjdXOVd0WGRwYTI2N00?oc=5",
+      "date": "Tue, 29 Dec 2026 04:48:59 GMT",
+      "desc": "Why South Korea's students have lost faith in another leader&nbsp;&nbsp;dw.com"
+    },
+    {
       "title": "South Korea’s Economy Is Growing, but Its Small Factories and Restaurants Are Disappearing - Koreabizwire",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlItM1MyMFlMdWhjVFpIUzI3SDhGSVl5TTY4N09FdHNtenBPRVluWVpCMkszQ3UzYUFPWjJERTcybHJXUW1qYTYzTnp5b0t2R3p5MWdpZjcyc0xlOExJZzNaSDgyandLUXdwRm4zc1AxRDZEYndtU0lVQ2VxaEpmT1hpWDYyVVJGQnUtejRfbEFoS0haME81eVpmYTVtcE1tYUw1ZTR0MVExNVlOQ0x4anRnR0NiZ0l6S0ow?oc=5",
       "date": "Tue, 29 Dec 2026 01:55:30 GMT",
       "desc": "South Korea’s Economy Is Growing, but Its Small Factories and Restaurants Are Disappearing&nbsp;&nbsp;Koreabizwire"
-    },
-    {
-      "title": "Regional GDP rises 4.4 percent as Gyeonggi leads Korea's economy in 2025 - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUldwU2d6Y3VTcDdBLTBOdkdSeHNLR3RVM2piUDM0UUtuVmY0RzlhbnVlYUhvQVo4T2FqS0dESEd3ejBaVlhrWkhzSThoTV9tTllDcDNVQm5Tempxb0l1b044RzBVMklyRVV6U3BSVGZyYUFnbjBIYjF6M0lnbUZ2MGlTdEpObG1lV3AwYVdsRWFpU3JjSFVBcFFmTWRIcktRTGxHcXNGOU5UbFRWRTRYZm1tQ0pxTmlzZFhPMXZSYk4?oc=5",
-      "date": "Tue, 29 Dec 2026 03:30:18 GMT",
-      "desc": "Regional GDP rises 4.4 percent as Gyeonggi leads Korea's economy in 2025&nbsp;&nbsp;Korea JoongAng Daily"
-    },
-    {
-      "title": "[Insights] South Korea Extends $65B FX Swap with National Pension - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZHpDVnozZ0pvbXo2VkktME40WDVKNjhiWWhyLVpUYzJENE1HSGcyVWhxYnJWdWxfU0Q3eWJZbWhIQmc1SXc1ZEdvTkFIQXZaRHVBZHdlaUtTR2Y2Q2pmdC1uSk03Q2J5TTQ5RDVLeldDNVhE?oc=5",
-      "date": "Tue, 29 Dec 2026 04:23:49 GMT",
-      "desc": "[Insights] South Korea Extends $65B FX Swap with National Pension&nbsp;&nbsp;Businesskorea"
     },
     {
       "title": "Samsung and SK Hynix Fade as Next Year's Top Stocks Emerge - 조선일보",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.85,
-      "change": 1.04,
-      "pct": 0.74,
+      "price": 140.4,
+      "change": -1.43,
+      "pct": -1.01,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 348.03,
-      "change": -1.82,
-      "pct": -0.52,
+      "price": 343.77,
+      "change": -4.34,
+      "pct": -1.25,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 484.13,
-      "change": -3.49,
-      "pct": -0.72,
+      "price": 478.04,
+      "change": -3.06,
+      "pct": -0.64,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 58.44,
-      "change": 0.44,
-      "pct": 0.76,
+      "price": 57.48,
+      "change": 0.41,
+      "pct": 0.71,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 164.41,
-      "change": 0.22,
-      "pct": 0.13,
+      "price": 163.03,
+      "change": -1.83,
+      "pct": -1.11,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 187.12,
-      "change": -0.48,
-      "pct": -0.26,
+      "price": 181.84,
+      "change": -2.95,
+      "pct": -1.6,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 290.16,
-      "change": 0.74,
-      "pct": 0.26,
+      "price": 286.59,
+      "change": -6.32,
+      "pct": -2.16,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 343.76,
-      "change": 1.33,
-      "pct": 0.39,
+      "price": 343.39,
+      "change": -2.28,
+      "pct": -0.66,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 463.73,
-      "change": 3.52,
-      "pct": 0.76,
+      "price": 461.33,
+      "change": -5.3,
+      "pct": -1.14,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7418.97,
-      "change": 40.53,
-      "pct": 0.55,
+      "price": 7393.12,
+      "change": -37.81,
+      "pct": -0.51,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 25090.63,
-      "change": 61.67,
-      "pct": 0.25,
+      "price": 24999.81,
+      "change": -187.35,
+      "pct": -0.74,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1329.58,
-      "change": -3.67,
-      "pct": -0.28,
+      "price": 1332.25,
+      "change": -1.0,
+      "pct": -0.08,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-29 10:16 UTC"
+  "updatedAt": "2026-12-29 17:02 UTC"
 }
