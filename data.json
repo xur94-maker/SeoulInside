@@ -7,9 +7,9 @@
       "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 17:35:51 GMT",
+      "date": "Wed, 30 Dec 2026 18:49:24 GMT",
       "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
     },
     {
@@ -25,19 +25,13 @@
       "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
     },
     {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 15:35:16 GMT",
-      "desc": "The latest attacks have drawn condemnation from countries around the world."
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 30 Dec 2026 18:02:06 GMT",
+      "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     }
   ],
   "koreaNews": [
-    {
-      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3Zjbk9TZkpIR1JCclFhSEZoeDhJeUJJaGFCUmdtZGtGTERSZjM3VlptV2stZnJxUkhwemx1Mms2MGxNWEk0TXJPTUpSbkcweHVyck1BLU13M2k3aHgzMkg4RnJ2dlNuMFpfZkRNQjFhRTZZZlpPUlVmQzNKbnRRZVhZN2oxQkt1d1Fmemp0MlJEbGpkb2tSZ29MLW1jQQ?oc=5",
-      "date": "Wed, 30 Dec 2026 14:18:12 GMT",
-      "desc": "Kim Signals Goodwill to Trump and Total Rejection of South Korea&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
-    },
     {
       "title": "Korean economy in contraction phase after peaking in September 2022: Data Ministry - Korea JoongAng Daily",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGU5ZUdyZDY3Z0pRbXVIdlBPTXY3ODZkeW9iWVIwQlBJaDhvdnlmX0prRkZ5OE1QT25qbENVa0NHMkdkZ1hrWS1GdS1EMVdSbXRSR1AzazZaLVV3UXBQYWRPVV9jRXFkTHg4ckNtZ3lJOTNmOGNLSnh3Y0ZhVFlrVXRtZ2pfZjI2SlJUajFYZFoydEFKbm40NnlHaDZVTUVZMkd4MzhrUW45YUlPTlowRUZiakRPTEN4VnBEVW8wam8zd1hWSkxfQmlRSkh3Ulk?oc=5",
@@ -49,6 +43,12 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYTdXWURlaklhLUF5b2I5X25TcUl5Ml9oYms0c1BQT0ZXaWd4eGxvaWpkamtpdmNSTTRTczIxaExjNnVFUVBVQVNjY3htTVkwQXJYNTNzZ05meXpEb21vckhpa012WHB6Tl9FaFhob0tQekUy?oc=5",
       "date": "Wed, 30 Dec 2026 03:35:01 GMT",
       "desc": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors&nbsp;&nbsp;Businesskorea"
+    },
+    {
+      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3Zjbk9TZkpIR1JCclFhSEZoeDhJeUJJaGFCUmdtZGtGTERSZjM3VlptV2stZnJxUkhwemx1Mms2MGxNWEk0TXJPTUpSbkcweHVyck1BLU13M2k3aHgzMkg4RnJ2dlNuMFpfZkRNQjFhRTZZZlpPUlVmQzNKbnRRZVhZN2oxQkt1d1Fmemp0MlJEbGpkb2tSZ29MLW1jQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 14:18:12 GMT",
+      "desc": "Kim Signals Goodwill to Trump and Total Rejection of South Korea&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
     },
     {
       "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 136.66,
-      "change": -5.19,
-      "pct": -3.66,
+      "price": 136.25,
+      "change": -5.6,
+      "pct": -3.95,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 341.37,
-      "change": -6.66,
-      "pct": -1.91,
+      "price": 341.49,
+      "change": -6.54,
+      "pct": -1.88,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 472.45,
-      "change": -11.68,
-      "pct": -2.41,
+      "price": 473.22,
+      "change": -10.91,
+      "pct": -2.25,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 56.38,
-      "change": -2.06,
-      "pct": -3.52,
+      "price": 56.76,
+      "change": -1.68,
+      "pct": -2.88,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 160.31,
-      "change": -4.1,
-      "pct": -2.5,
+      "price": 160.59,
+      "change": -3.81,
+      "pct": -2.32,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 174.82,
-      "change": -12.3,
-      "pct": -6.57,
+      "price": 175.15,
+      "change": -11.97,
+      "pct": -6.4,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 280.94,
-      "change": -9.22,
-      "pct": -3.18,
+      "price": 281.69,
+      "change": -8.47,
+      "pct": -2.92,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 338.62,
-      "change": -5.13,
-      "pct": -1.49,
+      "price": 339.24,
+      "change": -4.52,
+      "pct": -1.31,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 460.17,
-      "change": -3.56,
+      "price": 460.15,
+      "change": -3.58,
       "pct": -0.77,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7328.23,
-      "change": -90.74,
-      "pct": -1.22,
+      "price": 7322.21,
+      "change": -96.76,
+      "pct": -1.3,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24683.97,
-      "change": -406.66,
-      "pct": -1.62,
+      "price": 24677.66,
+      "change": -412.97,
+      "pct": -1.65,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1335.34,
-      "change": -1.8,
-      "pct": -0.13,
+      "price": 1335.07,
+      "change": -2.07,
+      "pct": -0.15,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-30 18:25 UTC"
+  "updatedAt": "2026-12-30 20:29 UTC"
 }
