@@ -1,37 +1,43 @@
 {
   "globalNews": [
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 09:34:08 GMT",
+      "desc": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed."
+    },
+    {
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 21:03:27 GMT",
-      "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      "date": "Thu, 31 Dec 2026 06:49:42 GMT",
+      "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 16:12:12 GMT",
-      "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 18:49:24 GMT",
-      "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 08:35:33 GMT",
+      "desc": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
     },
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 16:27:31 GMT",
-      "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 01:52:39 GMT",
+      "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems."
     }
   ],
   "koreaNews": [
+    {
+      "title": "South Korea Manufacturing Industry Slump: Overshadowed by Booming Semiconductor Sector - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBYVRlM1NfazNKQXlmaWhnSTZTQWlQQjFFSHI2MVUtYllzdW9kdHlvMHdyTnhiSFl0cFpkTGRfbThiQzdRZ0JFYmRERTdheWZhV21B?oc=5",
+      "date": "Thu, 31 Dec 2026 09:41:15 GMT",
+      "desc": "South Korea Manufacturing Industry Slump: Overshadowed by Booming Semiconductor Sector&nbsp;&nbsp;36Kr"
+    },
     {
       "title": "South Korea’s Annual Inflation Accelerates in 2026 - WSJ",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlFrNGp4V290dFhBSldKb2lUUjFtTGxfWUxtMHRWVUJzNDNZd0JieVJ3MTB2RDJad0IyZEdJUXlnRDZnM1BaUlpJR0dUai1BTGV4NVdrbXJnREtNWjVIbWdtVDBfb2ZaN0w0bFZqX3huZ2F1RWlsQUJjTmJQbHRnTy1vOTlwdlJ0R1llWlZnWQ?oc=5",
@@ -51,34 +57,28 @@
       "desc": "Korean economy in contraction phase after peaking in September 2022: Data Ministry&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3Zjbk9TZkpIR1JCclFhSEZoeDhJeUJJaGFCUmdtZGtGTERSZjM3VlptV2stZnJxUkhwemx1Mms2MGxNWEk0TXJPTUpSbkcweHVyck1BLU13M2k3aHgzMkg4RnJ2dlNuMFpfZkRNQjFhRTZZZlpPUlVmQzNKbnRRZVhZN2oxQkt1d1Fmemp0MlJEbGpkb2tSZ29MLW1jQQ?oc=5",
-      "date": "Wed, 30 Dec 2026 14:18:12 GMT",
-      "desc": "Kim Signals Goodwill to Trump and Total Rejection of South Korea&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
+      "title": "Korea in 2026: The light and shadow of economic growth - Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdnl4Y0RrZkx6cDhCNHJFZDkwbHFWd0MxUWRObXU3T1hVeWtpV1hWM0c0NW1JUW8zOFlZdXV6Wm15ZWFfOXg2UUdob19LMTRuajNUWk5IZGd1NEU?oc=5",
+      "date": "Thu, 31 Dec 2026 09:10:36 GMT",
+      "desc": "Korea in 2026: The light and shadow of economic growth&nbsp;&nbsp;Aju Press"
     },
     {
-      "title": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYTdXWURlaklhLUF5b2I5X25TcUl5Ml9oYms0c1BQT0ZXaWd4eGxvaWpkamtpdmNSTTRTczIxaExjNnVFUVBVQVNjY3htTVkwQXJYNTNzZ05meXpEb21vckhpa012WHB6Tl9FaFhob0tQekUy?oc=5",
-      "date": "Wed, 30 Dec 2026 03:35:01 GMT",
-      "desc": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors&nbsp;&nbsp;Businesskorea"
+      "title": "[News] Samsung, SK hynix Reportedly Favor NAND Upgrades Over New Capacity in 2027 Amid Oversupply Risks - TrendForce",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3c0M3NHUnBrYWRPY0lLY0hLanh3MWE1Y1hkVzJaUDhIMnJQck94c3lBa2lZb0RsQWJIQmpmeGRnOUUzbnF4RTdtZFBFTWNNYnRYUHRTOE15R0R5X3hoX0hFZnRqbU1SWlpfOU85b1JBLW15X0h1Q29MNXhFYmc0OGF3UVpCY1RZVU9FempVLU9FemlMZ1kyajh2NHQzSmV4MG1zNl91U3pTM01BM1F0dEJpVm1XOWxYS2NRRk5WQjdhOWZMVHFCLXFIbTRUemtQczVGVEx5RmlkM3pV?oc=5",
+      "date": "Thu, 31 Dec 2026 01:11:33 GMT",
+      "desc": "[News] Samsung, SK hynix Reportedly Favor NAND Upgrades Over New Capacity in 2027 Amid Oversupply Risks&nbsp;&nbsp;TrendForce"
     },
     {
-      "title": "Samsung, SK Hynix Miss Year-End Deadline for China Plant Equipment Permits; Case-by-Case Approval Starts in January - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lTVdrMklmZ1FzVmpmRXFCTjJzZkxUXzdMalNTQUF1N0tnUFk2cVc4Yms5SjQ1VDdKOFVFSlVmV25RVHhzb000WmItbm1DUmhMZWJFaHFadXVmZDBGdUtVRlZ4dmhRSVFyYnI2MWpMNzNyUGJlOGc?oc=5",
-      "date": "Wed, 30 Dec 2026 09:25:00 GMT",
-      "desc": "Samsung, SK Hynix Miss Year-End Deadline for China Plant Equipment Permits; Case-by-Case Approval Starts in January&nbsp;&nbsp;BigGo Finance"
+      "title": "Samsung and SK Hynix Face Delays in U.S. Permit Renewal for China - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTBTeVBMaGZPWThtVXctdnZLT21HRWtEMkxDOG9xQVIwa3AyZmhaOHVaLUh0blI4YlpxRDlwcTZBQTN2Ym02QXdSai1lQWJKNmg3c2ptUmhEakxvVFlSUzFwWnRyakJoQkJYdUNNTmhwRlc2M01JWWJPLU5LQ2FPY3VhOHNSZzU0?oc=5",
+      "date": "Thu, 31 Dec 2026 06:31:04 GMT",
+      "desc": "Samsung and SK Hynix Face Delays in U.S. Permit Renewal for China&nbsp;&nbsp;조선일보"
     },
     {
-      "title": "Samsung, SK hynix Face Steep Target Price Cuts as Memory Market Outlook Deteriorates - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zSW5QVloyR2MtcjNVdFNxcU50elRFOUQwZm5pUzdsZEpLNVpUNzhSZlFEcjRvZ1NCelBablE2UjQwd1BSXzJMYzVsNlBpSzhrRTlLSFJCRW1SSXFicVFJNWh6TjlINWFHUWJGZW9XM25FZm8w?oc=5",
-      "date": "Wed, 30 Dec 2026 03:52:04 GMT",
-      "desc": "Samsung, SK hynix Face Steep Target Price Cuts as Memory Market Outlook Deteriorates&nbsp;&nbsp;Businesskorea"
-    },
-    {
-      "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027 - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2t0MU9jWHJjUWM4NERKUk5wMmtkQmZKS1VJTVNkVjVsRzRpU3Qybk43Z29SbUhDcnh5ZGtaX0RoMUlzMDFld05GV1gtU1p0anVnTVFlNGRRRkR3MGQwTEF2S1pvRzNnYWxNM2wtSVB1TW9jWmNZZkpXY0l1bzgtdHpiaFZKSGZPOXdLQVhYTzM?oc=5",
-      "date": "Wed, 30 Dec 2026 03:26:09 GMT",
-      "desc": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027&nbsp;&nbsp;digitimes"
+      "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race - digitimes",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkVRYjBuMl9PeHZKR0VZN1pwcGhESjB3d29xeERXcHNtTld0NTluUVhadVU3RWROWmFGbWdzUHF6MmdkVVJkZlNCd29DcURmVGNFSzZUY2JFOUdUQTJEUXRXcTBzRkhCd25Pb3J6ZGM0SzVRa2lKSTVuUlJINkVnRHU3YjhjQQ?oc=5",
+      "date": "Thu, 31 Dec 2026 04:12:30 GMT",
+      "desc": "Samsung, SK Hynix could gain an edge in the 3D DRAM race&nbsp;&nbsp;digitimes"
     }
   ],
   "worldStocks": [
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1331.88,
-      "change": 1.33,
-      "pct": 0.1,
+      "price": 1330.78,
+      "change": 0.23,
+      "pct": 0.02,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-31 02:06 UTC"
+  "updatedAt": "2026-12-31 09:59 UTC"
 }
