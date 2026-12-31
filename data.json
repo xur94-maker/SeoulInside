@@ -1,6 +1,12 @@
 {
   "globalNews": [
     {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 30 Dec 2026 21:03:27 GMT",
+      "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
+    {
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026 16:12:12 GMT",
@@ -11,12 +17,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026 18:49:24 GMT",
       "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
-    },
-    {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 17:46:28 GMT",
-      "desc": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
     },
     {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -33,22 +33,10 @@
   ],
   "koreaNews": [
     {
-      "title": "Korean economy in contraction phase after peaking in September 2022: Data Ministry - Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGU5ZUdyZDY3Z0pRbXVIdlBPTXY3ODZkeW9iWVIwQlBJaDhvdnlmX0prRkZ5OE1QT25qbENVa0NHMkdkZ1hrWS1GdS1EMVdSbXRSR1AzazZaLVV3UXBQYWRPVV9jRXFkTHg4ckNtZ3lJOTNmOGNLSnh3Y0ZhVFlrVXRtZ2pfZjI2SlJUajFYZFoydEFKbm40NnlHaDZVTUVZMkd4MzhrUW45YUlPTlowRUZiakRPTEN4VnBEVW8wam8zd1hWSkxfQmlRSkh3Ulk?oc=5",
-      "date": "Wed, 30 Dec 2026 01:30:26 GMT",
-      "desc": "Korean economy in contraction phase after peaking in September 2022: Data Ministry&nbsp;&nbsp;Korea JoongAng Daily"
-    },
-    {
-      "title": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors - Businesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYTdXWURlaklhLUF5b2I5X25TcUl5Ml9oYms0c1BQT0ZXaWd4eGxvaWpkamtpdmNSTTRTczIxaExjNnVFUVBVQVNjY3htTVkwQXJYNTNzZ05meXpEb21vckhpa012WHB6Tl9FaFhob0tQekUy?oc=5",
-      "date": "Wed, 30 Dec 2026 03:35:01 GMT",
-      "desc": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors&nbsp;&nbsp;Businesskorea"
-    },
-    {
-      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3Zjbk9TZkpIR1JCclFhSEZoeDhJeUJJaGFCUmdtZGtGTERSZjM3VlptV2stZnJxUkhwemx1Mms2MGxNWEk0TXJPTUpSbkcweHVyck1BLU13M2k3aHgzMkg4RnJ2dlNuMFpfZkRNQjFhRTZZZlpPUlVmQzNKbnRRZVhZN2oxQkt1d1Fmemp0MlJEbGpkb2tSZ29MLW1jQQ?oc=5",
-      "date": "Wed, 30 Dec 2026 14:18:12 GMT",
-      "desc": "Kim Signals Goodwill to Trump and Total Rejection of South Korea&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
+      "title": "South Korea’s Annual Inflation Accelerates in 2026 - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlFrNGp4V290dFhBSldKb2lUUjFtTGxfWUxtMHRWVUJzNDNZd0JieVJ3MTB2RDJad0IyZEdJUXlnRDZnM1BaUlpJR0dUai1BTGV4NVdrbXJnREtNWjVIbWdtVDBfb2ZaN0w0bFZqX3huZ2F1RWlsQUJjTmJQbHRnTy1vOTlwdlJ0R1llWlZnWQ?oc=5",
+      "date": "Wed, 30 Dec 2026 23:40:00 GMT",
+      "desc": "South Korea’s Annual Inflation Accelerates in 2026&nbsp;&nbsp;WSJ"
     },
     {
       "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
@@ -57,22 +45,34 @@
       "desc": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy&nbsp;&nbsp;Korea Economic Institute of America -"
     },
     {
-      "title": "South Korea’s Economic Miracle - Cato Institute",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlJCUk5TbjNpYTFHZDZkaWdsVm9UR0VCclhvWG9kcWV4N2QyUDRtd0kydGJ2R2ZBVDl6RXg5VXFoQVhId2RhTFVEMldJMEpuMFVod3FuS0J2UkJmWEFSSXNESUNpejUzeVBVekFya3psWXpCOEhMd21IaEc4YWV1MS13?oc=5",
-      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "desc": "South Korea’s Economic Miracle&nbsp;&nbsp;Cato Institute"
+      "title": "Korean economy in contraction phase after peaking in September 2022: Data Ministry - Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGU5ZUdyZDY3Z0pRbXVIdlBPTXY3ODZkeW9iWVIwQlBJaDhvdnlmX0prRkZ5OE1QT25qbENVa0NHMkdkZ1hrWS1GdS1EMVdSbXRSR1AzazZaLVV3UXBQYWRPVV9jRXFkTHg4ckNtZ3lJOTNmOGNLSnh3Y0ZhVFlrVXRtZ2pfZjI2SlJUajFYZFoydEFKbm40NnlHaDZVTUVZMkd4MzhrUW45YUlPTlowRUZiakRPTEN4VnBEVW8wam8zd1hWSkxfQmlRSkh3Ulk?oc=5",
+      "date": "Wed, 30 Dec 2026 01:30:26 GMT",
+      "desc": "Korean economy in contraction phase after peaking in September 2022: Data Ministry&nbsp;&nbsp;Korea JoongAng Daily"
     },
     {
-      "title": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race - TrendForce",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5",
-      "date": "Wed, 30 Dec 2026 07:02:43 GMT",
-      "desc": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race&nbsp;&nbsp;TrendForce"
+      "title": "Kim Signals Goodwill to Trump and Total Rejection of South Korea - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3Zjbk9TZkpIR1JCclFhSEZoeDhJeUJJaGFCUmdtZGtGTERSZjM3VlptV2stZnJxUkhwemx1Mms2MGxNWEk0TXJPTUpSbkcweHVyck1BLU13M2k3aHgzMkg4RnJ2dlNuMFpfZkRNQjFhRTZZZlpPUlVmQzNKbnRRZVhZN2oxQkt1d1Fmemp0MlJEbGpkb2tSZ29MLW1jQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 14:18:12 GMT",
+      "desc": "Kim Signals Goodwill to Trump and Total Rejection of South Korea&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine"
+    },
+    {
+      "title": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors - Businesskorea",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYTdXWURlaklhLUF5b2I5X25TcUl5Ml9oYms0c1BQT0ZXaWd4eGxvaWpkamtpdmNSTTRTczIxaExjNnVFUVBVQVNjY3htTVkwQXJYNTNzZ05meXpEb21vckhpa012WHB6Tl9FaFhob0tQekUy?oc=5",
+      "date": "Wed, 30 Dec 2026 03:35:01 GMT",
+      "desc": "South Korea Forecasts 3.9% Growth in 2027, but Rate Falls to Just 1.6% Without Semiconductors&nbsp;&nbsp;Businesskorea"
     },
     {
       "title": "Samsung, SK Hynix Miss Year-End Deadline for China Plant Equipment Permits; Case-by-Case Approval Starts in January - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lTVdrMklmZ1FzVmpmRXFCTjJzZkxUXzdMalNTQUF1N0tnUFk2cVc4Yms5SjQ1VDdKOFVFSlVmV25RVHhzb000WmItbm1DUmhMZWJFaHFadXVmZDBGdUtVRlZ4dmhRSVFyYnI2MWpMNzNyUGJlOGc?oc=5",
       "date": "Wed, 30 Dec 2026 09:25:00 GMT",
       "desc": "Samsung, SK Hynix Miss Year-End Deadline for China Plant Equipment Permits; Case-by-Case Approval Starts in January&nbsp;&nbsp;BigGo Finance"
+    },
+    {
+      "title": "Samsung, SK hynix Face Steep Target Price Cuts as Memory Market Outlook Deteriorates - Businesskorea",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zSW5QVloyR2MtcjNVdFNxcU50elRFOUQwZm5pUzdsZEpLNVpUNzhSZlFEcjRvZ1NCelBablE2UjQwd1BSXzJMYzVsNlBpSzhrRTlLSFJCRW1SSXFicVFJNWh6TjlINWFHUWJGZW9XM25FZm8w?oc=5",
+      "date": "Wed, 30 Dec 2026 03:52:04 GMT",
+      "desc": "Samsung, SK hynix Face Steep Target Price Cuts as Memory Market Outlook Deteriorates&nbsp;&nbsp;Businesskorea"
     },
     {
       "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027 - digitimes",
@@ -85,89 +85,89 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 136.25,
-      "change": -5.6,
-      "pct": -3.95,
+      "price": 136.67,
+      "change": -5.18,
+      "pct": -3.65,
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "symbol": "TSM",
       "label": "TSMC",
-      "price": 341.49,
-      "change": -6.54,
-      "pct": -1.88,
+      "price": 341.38,
+      "change": -6.65,
+      "pct": -1.91,
       "url": "https://finance.yahoo.com/quote/TSM"
     },
     {
       "symbol": "AMD",
       "label": "AMD",
-      "price": 473.22,
-      "change": -10.91,
-      "pct": -2.25,
+      "price": 473.05,
+      "change": -11.08,
+      "pct": -2.29,
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "symbol": "INTC",
       "label": "Intel",
-      "price": 56.76,
-      "change": -1.68,
-      "pct": -2.88,
+      "price": 56.57,
+      "change": -1.87,
+      "pct": -3.2,
       "url": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "symbol": "QCOM",
       "label": "Qualcomm",
-      "price": 160.59,
-      "change": -3.81,
-      "pct": -2.32,
+      "price": 160.38,
+      "change": -4.03,
+      "pct": -2.45,
       "url": "https://finance.yahoo.com/quote/QCOM"
     },
     {
       "symbol": "ARM",
       "label": "ARM",
-      "price": 175.15,
-      "change": -11.97,
-      "pct": -6.4,
+      "price": 175.4,
+      "change": -11.72,
+      "pct": -6.26,
       "url": "https://finance.yahoo.com/quote/ARM"
     },
     {
       "symbol": "GOOGL",
       "label": "Google",
-      "price": 281.69,
-      "change": -8.47,
-      "pct": -2.92,
+      "price": 282.05,
+      "change": -8.11,
+      "pct": -2.8,
       "url": "https://finance.yahoo.com/quote/GOOGL"
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 339.24,
-      "change": -4.52,
-      "pct": -1.31,
+      "price": 339.98,
+      "change": -3.78,
+      "pct": -1.1,
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 460.15,
-      "change": -3.58,
-      "pct": -0.77,
+      "price": 462.17,
+      "change": -1.56,
+      "pct": -0.34,
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "price": 7322.21,
-      "change": -96.76,
-      "pct": -1.3,
+      "price": 7331.44,
+      "change": -87.53,
+      "pct": -1.18,
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     {
       "symbol": "^IXIC",
       "label": "NASDAQ",
-      "price": 24677.66,
-      "change": -412.97,
-      "pct": -1.65,
+      "price": 24729.82,
+      "change": -360.81,
+      "pct": -1.44,
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     }
   ],
@@ -223,11 +223,11 @@
     {
       "symbol": "USDKRW=X",
       "label": "USD/KRW",
-      "price": 1335.07,
-      "change": -2.07,
-      "pct": -0.15,
+      "price": 1331.88,
+      "change": 1.33,
+      "pct": 0.1,
       "url": "https://finance.yahoo.com/quote/USDKRW%3DX"
     }
   ],
-  "updatedAt": "2026-12-30 20:29 UTC"
+  "updatedAt": "2026-12-31 02:06 UTC"
 }
