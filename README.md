@@ -1,7 +1,9 @@
  # Seoul Inside 2026 — Posts by Category
 
 ## 1. Math, Science & Technology (108 posts)
-
+- [What Is a Gravity Assist (Swing-by)? [S.18]](https://seoulinside.substack.com/p/what-is-a-gravity-assist-swing-by)
+- [Orbits That Bob Through the Plane: The Story of Vertical Oscillations [S.17]](https://seoulinside.substack.com/p/orbits-that-bob-through-the-plane)
+- [Why Are Orbits Elliptical? Kepler, Newton, and the Proof [S.16]](https://seoulinside.substack.com/p/why-are-orbits-elliptical-kepler)
 - [Two Moons That Swap Orbits - Janus and Epimetheus [S.15]](https://seoulinside.substack.com/p/two-moons-that-swap-orbits-janus)
 - [Can Two Earths Share One Orbit? [S.14]](https://seoulinside.substack.com/p/can-two-earths-share-one-orbit)
 - [Is 0.999… Equal to 1? Then What Is (1 − 0.999…)/(0.999… − 1)? [CL.1]](https://seoulinside.substack.com/p/is-0999-equal-to-1-then-what-is-1)
